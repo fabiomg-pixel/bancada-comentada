@@ -1,0 +1,125 @@
+# Boletim Científico Narrado LUCHM (Stork Cast) — Edição de 27 de novembro de 2026
+# Voz oficial: pt-BR-AntonioNeural (rate=+3%) | Chunking: 8 blocos (≤ 3500 chars)
+# Duração estimada: 23.9 minutos (3466 palavras)
+
+Bancada Comentada do LUCHM. Edição de 27 de novembro de 2026.
+
+Na varredura mais recente triamos 59 publicações e reunimos neste boletim 10 estudos essenciais e 58 trabalhos complementares em Medical and veterinary entomology, Journal of medical entomology, bioRxiv e Research square, articulados em Malária Cerebral, Coagulação & Imunometabolismo, Fisiologia do Vetor, Repasto Sanguíneo & Eixo Intestino-Cérebro, Biologia Celular de Plasmodium & Bloqueio de Transmissão e Bioinseticidas Bt, Bioimagem 3D & Horizonte Lateral. Vamos direto ao primeiro artigo.
+
+Iniciamos pelo bloco de malária cerebral, biologia celular de Plasmodium e bloqueio de transmissão.
+
+Biologia Celular de Plasmodium & Bloqueio de Transmissão. bioRxiv, DOI 10.64898/2026.11.24.768957. Nanoscale architecture of malaria sporozoite formation.
+
+No intestino médio do mosquito vetor, cada oocisto de Plasmodium falciparum produz rapidamente entre 5.000 e 10.000 esporozoítos infecciosos a partir de um volume citoplasmático gigantesco de aproximadamente 113.000 µm³ no pico da segmentação. Ainda era pouco compreendido como o parasito coordena e compartimentaliza com precisão essa enorme quantidade de células-filhas e organelas, justamente pelas limitações técnicas de reconstruir volumes tão amplos em resolução nanométrica.
+
+Na bancada e no desenho experimental, microscopia eletrônica de feixe de íons focado e varredura (FIB-SEM) em plataforma pré-comercial acoplada a modelos customizados de aprendizado profundo para segmentação 3D, aplicada à reconstrução ultraestrutural em resolução nanométrica de dois oocistos inteiros de Plasmodium falciparum nos estágios intermediário e tardio de formação de esporozoítos.
+
+As reconstruções revelaram que a segmentação dos esporozoítos ocorre de forma altamente sincrônica e precisa, sustentada por interações passo a passo reproduzíveis entre organelas-chave nas diferentes fases de crescimento para assegurar a segregação organelar fiel. Os autores descobriram que os esporozoítos em formação liberam gotículas citoplasmáticas delimitadas por membrana, possivelmente para refinar o formato celular antes da motilidade infectiva, e demonstraram conclusivamente que, ao contrário do modelo clássico de múltiplos centros separados, ambos os estágios apresentam um esporoblasto único e interconectado capaz de coordenar sinais ao longo da gênese das células-filhas.
+
+Por que importa na bancada: Estudo paradigmático que une exatamente duas frentes centrais do LUCHM — Biologia Celular de Plasmodium no vetor e Microscopia Eletrônica de Volume (FIB-SEM) com segmentação por deep learning — fornecendo mapa anatômico 3D de referência para oocistos maduros e segregação organelar. Próximo passo no LUCHM: Usar o protocolo de segmentação 3D de interações interorganelares descrito para investigar, em volumes FIB-SEM de estágios de Plasmodium no vetor no CENABIO/UFRJ, contatos entre acidocalcisomas, mitocôndria e retículo durante a esporogonia.
+
+Biologia Celular de Plasmodium & Bloqueio de Transmissão. bioRxiv, PMID 43100745. The ACDC domains of AP2-O3 and FD3 contribute to protein interactions and ookinete development.
+
+A família ApiAP2 de fatores de transcrição governa as transições do ciclo de vida de Plasmodium, e nove dessas proteínas contêm, além dos domínios AP2 de ligação ao DNA, um domínio ACDC específico de apicomplexos cuja função biológica permanecia amplamente desconhecida. Elucidar se o domínio ACDC dos reguladores femininos AP2-O3 e FD3 media interações proteicas essenciais à transição no vetor pode revelar novos alvos para bloqueio de transmissão.
+
+Na bancada e no desenho experimental, deleção genética do domínio ACDC de AP2-O3 e FD3 em Plasmodium yoelii e do domínio ACDC de FD3 em Plasmodium falciparum, associada à localização nuclear, análise fenotípica do crescimento assexuado, gametocitogênese e conversão a oocinetos, proteômica de interação, ensaios bioquímicos, transcriptômica e triagem virtual baseada em estrutura de 283 compostos seguida de simulações de dinâmica molecular.
+
+Em Plasmodium yoelii, a deleção do domínio ACDC manteve a estabilidade proteica e a localização nuclear de AP2-O3 e FD3 sem afetar o crescimento assexuado ou a produção de gametócitos, mas reduziu a eficiência da conversão de gametócito em oocineto. Ensaios proteômicos e bioquímicos mostraram que o domínio ACDC de AP2-O3 interage com FD3 e o domínio ACDC de FD3 associa-se preferencialmente à proteína FD3 íntegra; no transcriptoma, mais de 80% dos transcritos elevados após a perda do ACDC de FD3 também aumentaram após perda de AP2-O3, preservando marcadores de gametócito feminino. Em P. falciparum, a deleção do ACDC de FD3 não alterou expressão linhagem-específica, localização nuclear nem maturação de gametócitos, enquanto a triagem virtual de 283 compostos identificou sete ligantes prioritários para a interface ACDC, com os dois principais avaliados por dinâmica molecular.
+
+Por que importa na bancada: Define o domínio conservado ACDC como módulo de interação proteína-proteína entre fatores ApiAP2 femininos crítico para o desenvolvimento de oocinetos, fornecendo um alvo estrutural concreto e candidatos iniciais para ensaios experimentais de bloqueio de transmissão no mosquito. Próximo passo no LUCHM: Submeter os sete compostos candidatos selecionados in silico contra a interface ACDC de PfAP2-O3/PfFD3 a ensaios de conversão de oocinetos e infecção de Anopheles/Aedes (alimentação em membrana) para validar atividade real de bloqueio de transmissão.
+
+Biologia Celular de Plasmodium & Bloqueio de Transmissão. Research square, PMID 43100610. Mining-driven Forest Fragmentation Shapes Malaria Vector Ecology in the Venezuelan Amazon.
+
+A persistência e o recrudescimento da malária nas Américas acompanham o desmatamento amazônico acelerado, destacando-se o sul da Amazônia venezuelana, onde garimpo de ouro e perda florestal alimentam epidemias graves. Compreender como a fragmentação da paisagem e as escavações de mineração remodelam a composição de espécies de anofelinos antropofílicos e suas taxas de infecção natural por Plasmodium é crucial para o controle vetorial regional.
+
+Na bancada e no desenho experimental, levantamento ecológico de anofelinos antropofílicos ao longo de gradientes de fragmentação florestal induzida por mineração no sul da Amazônia venezuelana, avaliando efeitos de borda, cobertura florestal, presença de poças de garimpo, sazonalidade (transição seca-chuvosa), identificação taxonômica das assembleias e detecção de infecção por espécies de Plasmodium.
+
+A riqueza e a abundância de anofelinos atingiram pico nas bordas florestais sob fragmentação intermediária, enquanto poças criadas pela mineração expandiram localmente as populações vetoriais; paisagens mineradas de degradação antiga concentraram as maiores densidade e diversidade de vetores primários, com risco elevado na transição seca-chuvosa. As assembleias foram dominadas por Nyssorhynchus albitarsis s.l. (Ny. albitarsis F e Ny. janconnae), Ny. goeldii e Ny. darlingi. O estudo registra pela primeira vez na Venezuela Ny. janconnae (encontrado infectado com ambas as espécies de Plasmodium) e Ny. rondoniensis (carregando Plasmodium falciparum).
+
+Por que importa na bancada: Amplia o repertório de vetores amazônicos do subgênero Nyssorhynchus naturalmente infectados por Plasmodium vivax e P. falciparum além de Ny. darlingi, relevante para interpretação ecoepidemiológica e escolha de modelos neotropicais de competência vetorial e bloqueio de transmissão. Próximo passo no LUCHM: Comparar o perfil de suscetibilidade e resposta epitelial intestinal de espécies do complexo Nyssorhynchus albitarsis frente a Plasmodium em relação aos modelos clássicos de Anopheles.
+
+Passamos agora ao bloco de vetores, fisiologia do repasto sanguíneo, bioinseticidas e arboviroses.
+
+Imunidade de Vetores & RNAi. Medical and veterinary entomology, PMID 43100030. Detection of Wolbachia (Rickettsiales: Anaplasmataceae) strain in Aedes albopictus (Diptera: Culicidae) from diverse breeding habitats in Sarawak, Malaysian Borneo: First report on baseline data for dengue vector control strategies.
+
+A febre dengue permanece como problema crítico de saúde pública na Malásia, com crescimento anual de casos em Sarawak. Embora a liberação de mosquitos Aedes infectados pela bactéria endossimbionte Wolbachia (Rickettsiales: Anaplasmataceae) ofereça uma estratégia promissora de bloqueio vetorial, faltavam dados de linha de base sobre a infecção natural por Wolbachia e a circulação viral nas populações locais de vetores antes de intervenções em campo.
+
+Na bancada e no desenho experimental, estudo transversal conduzido entre março e maio de 2025 em 21 pontos de um campus universitário em Sarawak, no Bornéu malaio, com coleta de larvas e pupas em 32 criadouros ativos e criação até a fase adulta para identificação morfológica por chaves taxonômicas. O rastreamento de Wolbachia foi realizado por PCR direcionada ao gene da proteína de superfície wsp (cepas A e B) em 14 amostras em pool de Aedes albopictus, paralelamente à detecção de vírus dengue por RT-PCR.
+
+Foram coletados 277 imaturos em 15 tipos de criadouros, predominando pneus (28,9%) e recipientes descartados (23,5%), com 59,4% dos focos em água limpa, 34,4% turva e 6,3% poluída. Dos 119 adultos emergidos, 93,3% (n = 111) eram Aedes albopictus e 6,7% (n = 8) Culex quinquefasciatus, sem registro de Aedes aegypti. A triagem de Wolbachia revelou positividade em 42,9% dos pools (6/14, interpretada como limite superior por ausência de contagem exata por pool), com infecção simples pela cepa B em dois pools, superinfecção pelas cepas A e B em quatro pools e nenhuma infecção isolada pela cepa A; todas as amostras foram negativas para dengue por RT-PCR.
+
+Por que importa na bancada: Fornece parâmetros de linha de base sobre prevalência natural de cepas A e B de Wolbachia em Aedes albopictus e tipologia de criadouros urbanos, orientando estudos sobre interação endossimbionte-vetor, incompatibilidade citoplasmática e exclusão competitiva de arbovírus em programas de imunidade de vetores. Próximo passo no LUCHM: Avaliar nas linhagens de laboratório e coletas regionais acompanhadas pelo LUCHM se a superinfecção natural por Wolbachia A+B modula a resposta antiviral via RNAi (Dicer-2/AGO2) e a carga basal de arbovírus no intestino médio.
+
+Imunidade de Vetores & RNAi. Journal of medical entomology, PMID 43097721. Molecular genetics of Aedes aegypti: historical advances and oversights.
+
+Embora Aedes aegypti possua uma longa trajetória na genética molecular, o avanço genômico nessa espécie ficou historicamente atrás de Anopheles devido à complexidade estrutural de seu genoma altamente repetitivo e ao foco aplicado das ações de controle. Com a disponibilidade crescente de genomas completos individuais em bancos públicos, torna-se necessário diagnosticar como as restrições técnicas anteriores moldaram vieses persistentes nos estudos de genética populacional e resistência a inseticidas.
+
+Na bancada e no desenho experimental, revisão histórico-conceitual integrando a evolução das tecnologias de genética molecular aplicadas a Aedes aegypti à análise crítica dos conjuntos atuais de sequenciamento completo de genoma (WGS), contrastando a cobertura geográfica global frente à carga epidemiológica de dengue e os gargalos bioinformáticos de alinhamento em loci duplicados.
+
+A análise identifica duas lacunas estruturais principais na literatura genômica de Aedes aegypti: primeiro, a sub-representação acentuada de populações da região Indo-Pacífica nos acervos de genomas completos, apesar de a região concentrar elevada carga de transmissão de dengue; segundo, a subestimação sistemática de variações no número de cópias (CNVs) em estudos de resistência a inseticidas devido às dificuldades de alinhamento de leituras curtas em regiões genômicas duplicadas, com destaque crítico para o agrupamento gênico das glutationa S-transferases da classe épsilon.
+
+Por que importa na bancada: Alerta diretamente a frente de genética e imunidade de vetores do LUCHM para vieses de alinhamento em famílias multigênicas detoxificantes e imunes de Aedes aegypti, reforçando a necessidade de incluir CNVs e populações geograficamente diversas ao interpretar marcadores moleculares de competência e resistência. Próximo passo no LUCHM: Incorporar análise de variação no número de cópias (CNVs) em clusters duplicados, além de SNPs isolados, ao investigar loci de resistência metabólica ou efetores imunes em populações brasileiras e linhagens experimentais de Aedes aegypti.
+
+Repasto Sanguíneo HFHS & Metabolismo do Vetor. bioRxiv, PMID 43100525. Expanded representation and function of PDF neurons in the mosquito circadian network.
+
+A busca por hospedeiros humanos e a transmissão de patógenos por fêmeas de Aedes aegypti são rigorosamente moduladas pela hora do dia, dependendo do relógio molecular circadiano e da comunicação entre neurônios marca-passo. Contudo, a organização anatômica da rede circadiana cerebral de mosquitos e a contribuição funcional de suas populações neuropeptidérgicas ainda eram pouco resolvidas em comparação a outros insetos como Drosophila.
+
+Na bancada e no desenho experimental, mapeamento imuno-histoquímico da rede de neurônios de relógio em cérebros de Aedes aegypti utilizando anticorpo anti-PERIOD específico de mosquito, combinado ao silenciamento elétrico dirigido dos neurônios que expressam o neuropeptídeo Pigment-Dispersing Factor (PDF), com monitoramento de atividade locomotora e dos ritmos de proteínas do relógio sob ciclos claro-escuro.
+
+O mapeamento com anti-PERIOD específico revelou que os neurônios positivos para o neuropeptídeo PDF compõem uma proporção substancialmente maior da rede circadiana em Aedes aegypti do que a descrita em outros insetos, indicando uma arquitetura neuroanatômica divergente. Funcionalmente, o silenciamento elétrico desses neurônios PDF aboliu a segregação da atividade diária nos picos característicos da manhã e do entardecer e dessincronizou os ritmos de proteínas do relógio entre os diferentes grupamentos neuronais circadianos, mesmo na presença de ciclos ambientais claro-escuro sincronizadores.
+
+Por que importa na bancada: Estabelece âncora neuroanatômica e ferramenta de manipulação funcional para neuropeptídeos centrais em Aedes aegypti, dialogando diretamente com os estudos do LUCHM sobre controle neuropeptidérgico (como leucocinina e TrpA1), sono pós-prandial e integração entre metabolismo e comportamento do vetor. Próximo passo no LUCHM: Testar no LUCHM se a ingestão de sangue de camundongos em dieta HFHS altera a expressão ou o padrão rítmico de PDF nos neurônios circadianos de Aedes aegypti em paralelo às alterações de sono pós-repasto e busca por hospedeiro.
+
+Avançamos para o bloco de eixo intestino-cérebro, imunometabolismo, ultraestrutura e métodos de fronteira.
+
+Microscopia Eletrônica de Volume & Bioimagem. bioRxiv, PMID 43100293. Artifact-guided restoration improves visualization of cellular ultrastructure in cryo-FIB-SEM volumes.
+
+A microscopia eletrônica de feixe de íons focado e varredura em condições criogênicas (cryo-FIB-SEM) permite obter volumes 3D de espécimes vitrificados em estado próximo ao nativo, mas sofre com artefatos severos de carregamento elétrico, alto ruído e baixo contraste de membranas, o que inviabiliza o uso direto de ferramentas de segmentação treinadas em FIB-SEM convencional à temperatura ambiente (RT-FIB-SEM).
+
+Na bancada e no desenho experimental, desenvolvimento de um arcabouço computacional em duas etapas baseado em aprendizado profundo (deep learning) para tradução de domínio pós-aquisição, convertendo volumes de cryo-FIB-SEM para a aparência estatística de RT-FIB-SEM mediante supressão de artefatos de carga em larga escala e realce local de sinais de membrana, avaliado em testes sintéticos retidos e em quatro conjuntos experimentais de cryo-FIB-SEM com aplicação de modelo de segmentação pré-treinado.
+
+Nos testes sintéticos, o pipeline de duas etapas elevou a concordância com alvos de referência construídos; nos quatro conjuntos experimentais de cryo-FIB-SEM, reduziu visivelmente os artefatos de carregamento e tornou o contraste de membranas mais nítido sem qualquer alteração de hardware. Os volumes processados puderam ser analisados diretamente por ferramentas desenhadas para RT-FIB-SEM, permitindo que um modelo de segmentação pré-treinado gerasse predições extensas e coerentes de estruturas membranosas.
+
+Por que importa na bancada: Metodologia pós-aquisição diretamente aproveitável pelos fluxos de análise de bioimagem 3D do LUCHM/CENABIO, permitindo reaproveitar redes de segmentação de membranas e organelas já treinadas em RT-FIB-SEM (protocolo OTO) sobre séries com baixo contraste ou ruído de carga. Próximo passo no LUCHM: Testar a etapa de realce local de membranas e remoção de artefatos de carga em pilhas FIB-SEM de parasitos ou intestino de vetores adquiridas no CENABIO com menor impregnação metálica ou regiões de charging residual.
+
+Imunidade de Vetores & RNAi. Parasites & vectors, PMID 43079506. A national geocoded inventory of Aedes mosquitoes in Kenya: integrating published, archival, and digital sources across 124 years.
+
+Na ausência de vacinas amplamente licenciadas contra dengue e chikungunya na África, o controle vetorial direcionado depende criticamente de mapas precisos de ocorrência de mosquitos Aedes. Até então, repositórios globais sub-representavam severamente o Quênia, registrando menos de 200 localidades únicas.
+
+Na bancada e no desenho experimental, integração de três fontes complementares entre 1901 e 2024: (i) revisão sistemática de literatura revisada por pares, teses e resumos de congressos; (ii) digitalização de relatórios arquivísticos inéditos do Ministério da Saúde queniano (DIBD/DVBD) e conselhos regionais/municipais; e (iii) cruzamento com GBIF e VectorMap (WRBU). Os registros foram padronizados, deduplicados e geocodificados via GPS, Google Earth ou malhas censitárias, classificando vetores principais e potenciais secundários pela detecção confirmada de DENV e/ou CHIKV.
+
+Foram consolidados 1.802 registros espaço-temporais em 855 localidades únicas, documentando 104 espécies de Aedes, com 51% dos dados oriundos de arquivos inéditos e 43% de artigos publicados. Aedes aegypti foi a espécie mais amplamente registrada (522 localidades únicas), acompanhada de oito potenciais vetores secundários com detecção viral confirmada de DENV e/ou CHIKV — com destaque para Ae. mcintoshi, Ae. ochraceus e Ae. tricholabis — além de revelar concentração de amostragem na costa e oeste e lacunas críticas de vigilância no norte e nordeste do país.
+
+Por que importa na bancada: Fornece base empírica de referência para modelagem de nicho ecológico e seleção de espécies secundárias de Aedes (como Ae. mcintoshi e Ae. ochraceus) com detecção viral natural, relevante para estudos comparativos de competência vetorial no LUCHM. Próximo passo no LUCHM: Comparar o perfil de vias antivirais (siRNA/piRNA) e microbiota intestinal entre Aedes aegypti urbano e espécies silvestres/secundárias listadas com detecção natural de DENV e CHIKV.
+
+Controle de Pragas & Bioinseticidas. Toxins (Basel), PMID 43083712. Down-Regulation of eIF3L Is Associated with Decreased Susceptibility of Helicoverpa armigera to Cry1Ac.
+
+O cultivo extensivo de culturas transgênicas Bt selecionou resistência à toxina Cry1Ac em populações de campo e laboratório de Helicoverpa armigera. Após identificar expressão diferencial do fator de iniciação traducional eIF3L em dados prévios de RNA-seq entre linhagens suscetíveis e resistentes, os autores investigaram o papel funcional de eIF3L na toxicidade de Cry1Ac.
+
+Na bancada e no desenho experimental, quantificação de mRNA de eIF3L em larvas de H. armigera sobreviventes à exposição a Cry1Ac, expressão heteróloga de eIF3L em células Sf9 (Spodoptera frugiperda) desafiadas com Cry1Ac, silenciamento gênico (knockdown) de eIF3L in vivo em larvas expostas à toxina e análise de expressão dos genes receptores CAD, ABCC2 e ABCC3.
+
+Os transcritos de eIF3L mostraram-se significativamente reduzidos nas larvas sobreviventes ao tratamento com Cry1Ac. A expressão heteróloga de eIF3L aumentou a suscetibilidade das células Sf9 à Cry1Ac, enquanto o knockdown de eIF3L reduziu a mortalidade das larvas de H. armigera expostas à toxina. Adicionalmente, eIF3L modulou a expressão dos receptores de Cry1Ac CAD, ABCC2 e ABCC3, ligando a maquinaria de tradução à densidade de receptores de toxina na membrana intestinal.
+
+Por que importa na bancada: Revela um mecanismo pós-transcricional/traducional (via eIF3L) controlando múltiplos receptores clássicos de Cry1Ac (CAD, ABCC2 e ABCC3), de interesse imediato para o programa de Controle de Pragas & Bioinseticidas do LUCHM em lepidópteros-praga. Próximo passo no LUCHM: Verificar se a sub-regulação de eIF3L em Spodoptera frugiperda ou Anticarsia gemmatalis co-regula ABCC2/CAD durante a resposta de defesa intestinal às toxinas Cry1 e Vip3Aa.
+
+Passamos agora ao bloco Horizonte Lateral. Pontos cegos conceituais e técnicas fora da linha direta da parasitologia.
+
+Ensaio da edição mensal. A Física Oculta da Transmissão: Separação de Fases, Bioeletricidade e a Mecânica Invisível entre o Vetor e o Patógeno. Por que olhar apenas para receptores clássicos e transcrição gênica nos cegou para os gradientes bioelétricos e as forças físicas que decidem a infecção.
+
+Dois pesquisadores de referência lateral ancoram esta edição. Prof. Maya Schuldiner, PhD, de Department of Molecular Genetics, Weizmann Institute of Science, Rehovot, Israel, destaca contactoma Celular & Comunicação Não-Vesicular de Organelas. No LUCHM, nossos estudos ultraestruturais com FIB-SEM e acidocalcisomos revelam constantemente sítios de estreita aposição entre vacúolos contendo polifosfato e a membrana plasmática ou mitocôndrias. Compreender os tethers moleculares elucidados por Schuldiner permite mapear como o parasito mobiliza cálcio e fosfato sob choque osmótico.
+
+Em complemento, Prof. Michael Levin, PhD, de Allen Discovery Center, Tufts University & Wyss Institute at Harvard University, USA, demonstra bioeletricidade Morfogenética & Software Biológico de Tecidos. Ao investigarmos as barreiras biológicas (hematoencefálica e peritrófica), a abordagem bioelétrica oferece uma perspectiva não-genética fundamental: moduladores de canais iônicos e restauradores de potencial de membrana podem ser usados para blindar endotélios contra dano endotelial na malária cerebral e repelir a adesão de patógenos.
+
+Nos temas em expansão lateral, destacamos Contactoma de Organelas & Homeostase de Hemo no Inseto. Como os sítios de contato membrana-membrana desviam a toxicidade do hemo livre no intestino de mosquitos hematófagos durante o repasto sanguíneo. Ao lado de Bioeletricidade de Epitélios & Permissividade de Barreira. Como os gradientes elétricos trans-epiteliais e potenciais de membrana mantêm a ancoragem das junções oclusivas antes de danos estruturais.
+
+Por que importa na bancada: as técnicas emergentes da edição — Espectroscopia AFM-IR em Nanoescala (Photo-Thermal Induced Resonance) e Optogenética Não-Invasiva em Insetos Vivos (Canais CsChrimson) — no LUCHM, podemos levar seções criogênicas ou cortes secos de intestino de Aedes/Anopheles ou de esporozoítos e mapear diretamente os anéis de polifosfato de cadeia longa e as espécies lipídicas nos acidocalcisomos e grânulos secretores, com resolução de 15 nm e sem qualquer artefato de fixação com ósmio ou glutaraldeído!
+
+Encerramos o boletim com três diretrizes objetivas para a bancada do LUCHM.
+
+Diretriz número 1, baseada em bioRxiv, DOI 10.64898/2026.11.24.768957. Usar o protocolo de segmentação 3D de interações interorganelares descrito para investigar, em volumes FIB-SEM de estágios de Plasmodium no vetor no CENABIO/UFRJ, contatos entre acidocalcisomas, mitocôndria e retículo durante a esporogonia.
+
+Diretriz número 2, baseada em bioRxiv, PMID 43100745. Submeter os sete compostos candidatos selecionados in silico contra a interface ACDC de PfAP2-O3/PfFD3 a ensaios de conversão de oocinetos e infecção de Anopheles/Aedes (alimentação em membrana) para validar atividade real de bloqueio de transmissão.
+
+Diretriz número 3, baseada em Research square, PMID 43100610. Comparar o perfil de suscetibilidade e resposta epitelial intestinal de espécies do complexo Nyssorhynchus albitarsis frente a Plasmodium em relação aos modelos clássicos de Anopheles.
+
+Todas as fichas detalhadas em cinco blocos, PMIDs clicáveis e os quatro eixos transversais desta edição de 27 de novembro de 2026 estão disponíveis na aba Pauta da Bancada Comentada. Boa jornada experimental no LUCHM.
