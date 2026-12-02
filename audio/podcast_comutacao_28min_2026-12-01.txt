@@ -1,0 +1,135 @@
+# Boletim Científico Narrado LUCHM (Stork Cast) — Edição de 1 de dezembro de 2026
+# Voz oficial: pt-BR-AntonioNeural (rate=+3%) | Chunking: 7 blocos (≤ 3500 chars)
+# Duração estimada: 21.4 minutos (3107 palavras)
+
+Bancada Comentada do LUCHM. Edição de 1 de dezembro de 2026.
+
+Na varredura mais recente triamos 45 publicações e reunimos neste boletim 5 estudos essenciais e 15 trabalhos complementares em Frontiers in immunology, Current research in parasitology & vector-borne diseases, Medical and veterinary entomology e Gates open research, articulados em Malária Cerebral, Coagulação & Imunometabolismo, Fisiologia do Vetor, Repasto Sanguíneo & Eixo Intestino-Cérebro, Biologia Celular de Plasmodium & Bloqueio de Transmissão e Bioinseticidas Bt, Bioimagem 3D & Horizonte Lateral. Vamos direto ao primeiro artigo.
+
+Iniciamos pelo bloco de malária cerebral, biologia celular de Plasmodium e bloqueio de transmissão.
+
+Malária Cerebral & Neuroinflamação. Microbial pathogenesis, PMID 43112974. Cerebral Malaria Revisited: Clinical Spectrum, Molecular Mechanisms, and Emerging Management Strategies.
+
+Revisão narrativa sobre malária cerebral: espectro clínico, sequelas neurológicas, patogênese molecular (sequestro de hemácias infectadas, disfunção endotelial, inflamação, coagulação, metabolismo) e falha de adjuvantes clínicos. Separa evidência humana de modelos murinos (ECM).
+
+Na bancada e no desenho experimental, critério de comparação humano × ECM murino; biomarcadores e retinopatia como desfechos.
+
+Síntese da curadoria v6: Revisão narrativa sobre malária cerebral: espectro clínico, sequelas neurológicas, patogênese molecular (sequestro de hemácias infectadas, disfunção endotelial, inflamação, coagulação, metabolismo) e falha de adjuvantes clínicos. Separa evidência humana de modelos murinos (ECM).
+
+Por que importa na bancada: Malária / Plasmodium (malaria-cerebral): serve de moldura para decidir quais leituras do ECM do laboratório têm contrapartida humana; atenção à discussão da limitação do modelo murino. Próximo passo no LUCHM: Avaliar na reunião de grupo se os parâmetros experimentais deste estudo se aplicam aos protocolos ativos de Malária Cerebral & Neuroinflamação.
+
+Biologia Celular de Plasmodium & Bloqueio de Transmissão. NPJ vaccines, PMID 43113747. mRNA delivery of Plasmodium vivax circumsporozoite protein fused to HBsAg virus-like particles elicits protective immunity in a malaria mouse model.
+
+mRNA que codifica PvCSP fundida a HBsAg forma VLPs e protege camundongos contra esporozoítos P. berghei transgênicos para PvCSP; IgG2b, IgA e IgG contra a repetição vk210 correlacionam com proteção.
+
+Na bancada e no desenho experimental, seleção de variáveis e regressão para correlatos de proteção.
+
+Síntese da curadoria v6: mRNA que codifica PvCSP fundida a HBsAg forma VLPs e protege camundongos contra esporozoítos P. berghei transgênicos para PvCSP; IgG2b, IgA e IgG contra a repetição vk210 correlacionam com proteção.
+
+Por que importa na bancada: Trabalho monitorado na frente de Biologia Celular de Plasmodium & Bloqueio de Transmissão do LUCHM para cruzamento metodológico e conceitual. Próximo passo no LUCHM: Avaliar na reunião de grupo se os parâmetros experimentais deste estudo se aplicam aos protocolos ativos de Biologia Celular de Plasmodium & Bloqueio de Transmissão.
+
+Malária Cerebral & Neuroinflamação. Nature communications, PMID 43113648. Chemoreceptor TRPγ coordinates locomotor activity via regulating intracellular Ca^2+^ homeostasis in Drosophila.
+
+Estruturas crio-EM de TRPγ de Drosophila (2,18 Å nativa e 3,44 Å com cânfora) revelam dois sítios de Ca2+ e controle bidirecional do comprimento e da velocidade da passada.
+
+Na bancada e no desenho experimental, crio-EM de canal em dois estados, mutantes sem regulação por Ca2+ e cinemática de locomoção.
+
+Síntese da curadoria v6: Estruturas crio-EM de TRPγ de Drosophila (2,18 Å nativa e 3,44 Å com cânfora) revelam dois sítios de Ca2+ e controle bidirecional do comprimento e da velocidade da passada.
+
+Por que importa na bancada: Trabalho monitorado na frente de Malária Cerebral & Neuroinflamação do LUCHM para cruzamento metodológico e conceitual. Próximo passo no LUCHM: Avaliar na reunião de grupo se os parâmetros experimentais deste estudo se aplicam aos protocolos ativos de Malária Cerebral & Neuroinflamação.
+
+Biologia Celular de Plasmodium & Bloqueio de Transmissão. Bioinformatics (Oxford, England), PMID 43108449. PlasmoRhythm: A comprehensive database for malaria-associated rhythmic transcripts, proteins, and metabolites.
+
+Banco PlasmoRhythm integra 67 conjuntos de transcriptoma, proteoma e metaboloma rítmicos de 15 estudos (Plasmodium, hospedeiro mamífero e Anopheles), com JTK_CYCLE, ARSER, Lomb-Scargle e meta2d.
+
+Na bancada e no desenho experimental, consulta interativa por módulo, com metadados harmonizados.
+
+Síntese da curadoria v6: Banco PlasmoRhythm integra 67 conjuntos de transcriptoma, proteoma e metaboloma rítmicos de 15 estudos (Plasmodium, hospedeiro mamífero e Anopheles), com JTK_CYCLE, ARSER, Lomb-Scargle e meta2d.
+
+Por que importa na bancada: Trabalho monitorado na frente de Biologia Celular de Plasmodium & Bloqueio de Transmissão do LUCHM para cruzamento metodológico e conceitual. Próximo passo no LUCHM: Avaliar na reunião de grupo se os parâmetros experimentais deste estudo se aplicam aos protocolos ativos de Biologia Celular de Plasmodium & Bloqueio de Transmissão.
+
+Passamos agora ao bloco de vetores, fisiologia do repasto sanguíneo, bioinseticidas e arboviroses.
+
+Repasto Sanguíneo HFHS & Metabolismo do Vetor. Frontiers in immunology, PMID 43105365. Trained immunity versus innate immune tolerance in endometriosis: macrophage memory, lesion persistence, and therapeutic reprogramming.
+
+Na endometriose, macrófagos peritoneais acumulam-se em grande número ao redor do tecido ectópico, mas exibem capacidade fagocítica relativamente reduzida frente à carga tecidual, sustentando inflamação crônica e fibrose. Ainda não estava esclarecido por que essas células se estabilizam nesses estados disfuncionais, levantando a hipótese de que programas antagônicos de memória imune inata — imunidade treinada versus tolerância inata — moldem a persistência das lesões. Esta revisão avalia criticamente as evidências mecanísticas e translacionais dessa dicotomia em macrófagos.
+
+Na bancada e no desenho experimental, revisão crítica integrando literatura de imunidade treinada, tolerância imune inata, transcriptômica de célula única e fisiopatologia da endometriose, confrontando dados de prova de conceito em modelo murino (transferência adotiva de macrófagos treinados com BCG versus tolerizados com LPS), associações retrospectivas em coortes humanas e estratégias candidatas de reprogramação metabólica e epigenética.
+
+Em modelo murino de prova de conceito, a transferência adotiva de macrófagos treinados com BCG acelerou o crescimento das lesões, ao passo que macrófagos tolerizados com LPS suprimiram a progressão por via dependente de sinalização de IL-10 via STAT3 e indução de SOCS3 nas células endometrióticas. Em humanos, nenhum estudo demonstrou diretamente memória treinada ou tolerizada em macrófagos peritoneais endógenos, embora análises retrospectivas sugiram doença mais branda após infecções por Gram-negativos ricos em LPS e maior dor ou endometriomas após exposição a Gram-positivos que ativam TLR2 como o BCG. Dados de transcriptômica unicelular mostram que as lesões abrigam múltiplos subtipos macrofágicos além da dicotomia M1/M2, modulados por estrogênio, vesículas extracelulares, DAMPs e sinais microbianos, apontando intervenções como metformina, derivados de itaconato, fármacos epigenéticos e bloqueio CD47-SIRPα ainda em grande parte não testadas no modelo.
+
+Por que importa na bancada: Refina a leitura funcional entre imunidade treinada e tolerância inata em macrófagos além do esquema M1/M2, destacando eixos que se cruzam diretamente com o LUCHM como derivados de itaconato, TLR2/LPS, vesículas extracelulares, DAMPs e sinalização IL-10/STAT3/SOCS3. Próximo passo no LUCHM: Contrastar assinaturas transcricionais e metabólicas de macrófagos treinados versus tolerizados — incluindo derivados de itaconato e eixo IL-10/STAT3 — em ensaios com hemo livre ou desafio parasitário.
+
+Imunidade de Vetores & RNAi. Current research in parasitology & vector-borne diseases, PMID 43105287. Shifts in mosquito communities from diversity to dominance of potential arbovirus bridge vectors in the urban forest parks within arboviral foci in Abidjan, Côte d'Ivoire.
+
+Parques florestais urbanos oferecem benefícios ecológicos e climáticos dentro de grandes metrópoles, mas podem abrigar comunidades complexas de culicídeos na interface urbano-silvestre em focos ativos de arboviroses. O estudo investigou como diferentes ecozonas de parques florestais em Abidjan, na Costa do Marfim, moldam a composição de espécies de mosquitos, a colonização de criadouros larvais e o comportamento de busca por hospedeiros de potenciais vetores-ponte.
+
+Na bancada e no desenho experimental, amostragem de mosquitos adultos e inspeção de criadouros larvais nas ecozonas urbana e silvestre de três parques florestais localizados em focos arbovirais de Abidjan (Costa do Marfim), conduzida entre janeiro e setembro de 2024, com quantificação de riqueza, abundância relativa, tipologia de criadouros (artificiais versus naturais) e perfil de busca e picada em hospedeiros humanos.
+
+As coletas somaram 8.034 mosquitos distribuídos em 31 espécies, incluindo os primeiros registros locais de Eretmapodites grenieri e Toxorhynchites separatus. A abundância total de mosquitos foi maior nas ecozonas urbanas, ao passo que a riqueza específica foi duas vezes maior nas ecozonas silvestres; Aedes aegypti dominou todas as ecozonas com pico urbano, enquanto a espécie recém-estabelecida Aedes albopictus e espécies silvestres predominaram na zona florestal. Fêmeas de Ae. aegypti e Culex quinquefasciatus buscaram sobretudo hospedeiros humanos na zona urbana, Ae. albopictus e Ae. dendrophilus foram mais agressivas no setor silvestre e Aedes vittatus e Eretmapodites chrysogaster picaram em ambos os ambientes, com larvas colonizando principalmente recipientes artificiais na área urbana e repartindo-se igualmente entre criadouros artificiais e naturais na mata.
+
+Por que importa na bancada: Exemplifica em focos tropicais urbanos a transição ecológica de alta diversidade silvestre para dominância antropofílica de Aedes aegypti e coexistência com vetores-ponte como Ae. albopictus e Ae. vittatus, cenário análogo a parques urbanos brasileiros próximos a fragmentos de Mata Atlântica. Próximo passo no LUCHM: Considerar gradientes urbano-florestais e plasticidade de criadouros entre Aedes aegypti e Ae. albopictus ao planejar coletas regionais e estudos comparativos de competência vetorial para arbovírus no Rio de Janeiro.
+
+Imunidade de Vetores & RNAi. Medical and veterinary entomology, PMID 43103825. Winter survival and hatching dynamics of Aedes aegypti and Aedes albopictus eggs in Puerto Iguazú, Argentina: Implications for vector persistence.
+
+Ovos de Aedes aegypti e Aedes albopictus conferem resistência a períodos desfavoráveis e sustentam a persistência sazonal de vetores de dengue, chikungunya e Zika em regiões subtropicais. Contudo, faltavam comparações quantitativas diretas sob condições seminaturais de inverno no nordeste da Argentina sobre a sobrevivência diferencial e o padrão escalonado de eclosão após múltiplas imersões.
+
+Na bancada e no desenho experimental, exposição externa durante 90 dias de inverno em Puerto Iguazú (nordeste da Argentina) de 6.262 ovos F2 de Aedes aegypti e 5.944 ovos F2 de Aedes albopictus provenientes de populações coletadas localmente, seguida em laboratório por oito imersões sucessivas em água para quantificar sobrevivência embrionária e dinâmica cumulativa de eclosão por espécie.
+
+A sobrevivência invernal dos ovos diferiu significativamente entre as duas espécies, com Aedes aegypti apresentando sobrevida muito superior (69,7%) à de Aedes albopictus (27,2%) após 90 dias em ambiente seminatural. Em ambas as espécies, a resposta de eclosão variou ao longo das oito imersões, sendo mais baixa na primeira imersão e atingindo picos na segunda e na oitava imersões, com mais de 75% dos ovos viáveis eclodindo até a sexta imersão. Comparativamente, os ovos de A. albopictus exibiram maior propensão relativa à eclosão em imersões mais tardias, indicando estratégias espécie-específicas de persistência invernal em clima subtropical.
+
+Por que importa na bancada: Fornece parâmetros empíricos diretos de campo-laboratório da tríplice fronteira sul-americana sobre quiescência embrionária e eclosão em pulsos (mais de 75% até a sexta imersão), úteis para manejo de colônias F2 e interpretação da dinâmica sazonal de Aedes na região. Próximo passo no LUCHM: Avaliar se diferenças metabólicas e de estoque lipídico embrionário materno — moduladas pela dieta ou repasto sanguíneo — explicam a maior resistência de ovos de Aedes aegypti frente a Ae. albopictus sob estresse térmico e múltiplas imersões.
+
+Avançamos para o bloco de eixo intestino-cérebro, imunometabolismo, ultraestrutura e métodos de fronteira.
+
+Controle de Pragas & Bioinseticidas. BMC genomics, PMID 43104326. Integrated whole‑transcriptome analysis reveals ceRNA regulatory networks underlying Tuta absoluta (Meyrick) (Lepidoptera: Gelechiidae) adaptation to starvation stress.
+
+A traça-do-tomateiro Tuta absoluta (Lepidoptera: Gelechiidae) é uma praga agrícola altamente invasiva dotada de notável plasticidade adaptativa frente ao estresse nutricional. Redes de RNAs endógenos competidores (ceRNA), integrando miRNAs, lncRNAs, circRNAs e mRNAs, modulam a expressão gênica pós-transcricional, mas sua participação na resposta de lepidópteros-praga à inanição permanecia amplamente desconhecida.
+
+Na bancada e no desenho experimental, sequenciamento de transcriptoma completo (whole-transcriptome sequencing) comparando indivíduos de Tuta absoluta alimentados em tomate fresco versus submetidos a estresse por inanição, seguido da identificação de RNAs diferencialmente expressos (DEmiRNAs, DEmRNAs, DElncRNAs e DEcircRNAs), construção computacional e por correlação de expressão de redes regulatórias putativas ceRNA e análise de enriquecimento funcional e de vias KEGG.
+
+Foram identificados 46 miRNAs, 2.143 mRNAs, 391 lncRNAs e 1.635 circRNAs diferencialmente expressos sob inanição em comparação à alimentação em tomate fresco, permitindo estruturar redes putativas DElncRNA-DEmiRNA-DEmRNA e DEcircRNA-DEmiRNA-DEmRNA. O enriquecimento funcional apontou predominância de genes ligados ao metabolismo de quitina, catabolismo lipídico, biossíntese de ácidos graxos e vias de detoxificação, com enriquecimento significativo no KEGG das vias de sinalização de AMPK, sinalização de insulina e biossíntese de ácidos graxos insaturados. Na topologia da rede, miR-6497a e miR-6498-5p destacaram-se como nós regulatórios centrais interagindo com múltiplos lncRNAs, circRNAs e mRNAs.
+
+Por que importa na bancada: Relevante diretamente para o eixo de Controle de Pragas em lepidópteros do LUCHM ao revelar redes de ncRNAs acoplando metabolismo de quitina, lipólise, AMPK/insulina e detoxificação sob restrição alimentar — apontando nós centrais como miR-6497a e miR-6498-5p como alvos moleculares potenciais para estratégias de RNAi. Próximo passo no LUCHM: Investigar se homólogos de miR-6497a, miR-6498-5p e da via AMPK e metabolismo de quitina modulam a integridade da matriz peritrófica e a tolerância fisiológica em lepidópteros como Anticarsia gemmatalis ou Spodoptera frugiperda desafiados por Bt.
+
+Repasto Sanguíneo HFHS & Metabolismo do Vetor. Developmental and comparative immunology, PMID 43103550. Nutritional regulation of innate immunity in Galleria mellonella: a model for studying diet-host-pathogen interactions.
+
+O estado nutricional condiciona diretamente a competência imune porque respostas de defesa competem por recursos metabólicos, vias de sinalização sensíveis a nutrientes e manutenção da homeostase fisiológica. Embora larvas do lepidóptero Galleria mellonella sejam amplamente adotadas como modelo experimental de interação hospedeiro-patógeno, faltava uma síntese estruturada sobre como fatores dietéticos regulam sua imunidade inata sob um arcabouço quantitativo de nutrição.
+
+Na bancada e no desenho experimental, revisão integrativa da literatura sobre regulação nutricional da imunidade inata e da suscetibilidade a infecções em Galleria mellonella, articulando dados sobre balanço de macronutrientes, disponibilidade de micronutrientes, modulação do microbioma e bioativos dietéticos dentro do arcabouço quantitativo do Geometric Framework of Nutrition (GFN).
+
+A síntese propõe um modelo multieixo no qual a competência imune em Galleria mellonella emerge da integração dinâmica entre alocação de recursos metabólicos, sinalização endócrina, dinâmica do microbioma e mediadores imunes derivados de nutrientes, e não do efeito isolado de nutrientes individuais. Os autores delineiam como previsões quantitativas do Geometric Framework of Nutrition (GFN) podem ser testadas experimentalmente nesse lepidóptero para mapear compromissos fisiológicos entre dieta e defesa. Concluem que G. mellonella constitui plataforma in vivo tratável para estudos mecanísticos de imunonutrição e triagem pré-clínica de imunomoduladores dietéticos, ressalvadas as limitações fisiológicas próprias de invertebrados.
+
+Por que importa na bancada: Dialoga com duas linhas do LUCHM ao mesmo tempo: fornece desenho experimental quantitativo (Geometric Framework of Nutrition) aplicável tanto ao impacto do balanço de macronutrientes, glicose e lipídios (dieta HFHS) sobre imunidade e microbiota quanto ao estudo de imunidade inata em lepidópteros. Próximo passo no LUCHM: Aplicar superfícies de resposta do Geometric Framework of Nutrition (razão proteína, carboidrato e lipídio) para mapear o compromisso entre reserva energética, microbioma intestinal e imunidade inata em insetos modelos do LUCHM.
+
+Repasto Sanguíneo HFHS & Metabolismo do Vetor. Archives of insect biochemistry and physiology, PMID 43116840. Fungal Infection Impacts Oviposition and Lipid Dynamics in Aedes aegypti.
+
+Metarhizium anisopliae CG153 aplicado antes ou depois do repasto reduz a oviposição de Aedes aegypti, desorganiza o ovário e acumula triacilglicerol no corpo gorduroso (histopatologia + cromatografia em camada fina), sem afetar o repasto.
+
+Na bancada e no desenho experimental, exposição a papel impregnado de fungo em janelas relativas ao repasto; histopatologia de ovário/corpo gorduroso; TLC de lipídios em 24, 48 e 72 h.
+
+Síntese da curadoria v6: Metarhizium anisopliae CG153 aplicado antes ou depois do repasto reduz a oviposição de Aedes aegypti, desorganiza o ovário e acumula triacilglicerol no corpo gorduroso (histopatologia + cromatografia em camada fina), sem afetar o repasto.
+
+Por que importa na bancada: Alimentação sanguínea de Aedes / Imunometabolismo (repasto-hfhs): primeiro dado de que infecção fúngica redireciona lipídio no corpo gorduroso pós-repasto; ponto de comparação para o fenótipo lipídico do repasto HFHS. Próximo passo no LUCHM: Avaliar na reunião de grupo se os parâmetros experimentais deste estudo se aplicam aos protocolos ativos de Repasto Sanguíneo HFHS & Metabolismo do Vetor.
+
+Passamos agora ao bloco Horizonte Lateral. Pontos cegos conceituais e técnicas fora da linha direta da parasitologia.
+
+Ensaio da edição mensal. A Física Oculta da Transmissão: Separação de Fases, Bioeletricidade e a Mecânica Invisível entre o Vetor e o Patógeno. Por que olhar apenas para receptores clássicos e transcrição gênica nos cegou para os gradientes bioelétricos e as forças físicas que decidem a infecção.
+
+Dois pesquisadores de referência lateral ancoram esta edição. Prof. Maya Schuldiner, PhD, de Department of Molecular Genetics, Weizmann Institute of Science, Rehovot, Israel, destaca contactoma Celular & Comunicação Não-Vesicular de Organelas. No LUCHM, nossos estudos ultraestruturais com FIB-SEM e acidocalcisomos revelam constantemente sítios de estreita aposição entre vacúolos contendo polifosfato e a membrana plasmática ou mitocôndrias. Compreender os tethers moleculares elucidados por Schuldiner permite mapear como o parasito mobiliza cálcio e fosfato sob choque osmótico.
+
+Em complemento, Prof. Michael Levin, PhD, de Allen Discovery Center, Tufts University & Wyss Institute at Harvard University, USA, demonstra bioeletricidade Morfogenética & Software Biológico de Tecidos. Ao investigarmos as barreiras biológicas (hematoencefálica e peritrófica), a abordagem bioelétrica oferece uma perspectiva não-genética fundamental: moduladores de canais iônicos e restauradores de potencial de membrana podem ser usados para blindar endotélios contra dano endotelial na malária cerebral e repelir a adesão de patógenos.
+
+Nos temas em expansão lateral, destacamos Contactoma de Organelas & Homeostase de Hemo no Inseto. Como os sítios de contato membrana-membrana desviam a toxicidade do hemo livre no intestino de mosquitos hematófagos durante o repasto sanguíneo. Ao lado de Bioeletricidade de Epitélios & Permissividade de Barreira. Como os gradientes elétricos trans-epiteliais e potenciais de membrana mantêm a ancoragem das junções oclusivas antes de danos estruturais.
+
+Por que importa na bancada: as técnicas emergentes da edição — Espectroscopia AFM-IR em Nanoescala (Photo-Thermal Induced Resonance) e Optogenética Não-Invasiva em Insetos Vivos (Canais CsChrimson) — no LUCHM, podemos levar seções criogênicas ou cortes secos de intestino de Aedes/Anopheles ou de esporozoítos e mapear diretamente os anéis de polifosfato de cadeia longa e as espécies lipídicas nos acidocalcisomos e grânulos secretores, com resolução de 15 nm e sem qualquer artefato de fixação com ósmio ou glutaraldeído!
+
+Encerramos o boletim com três diretrizes objetivas para a bancada do LUCHM.
+
+Diretriz número 1, baseada em Microbial pathogenesis, PMID 43112974. Avaliar na reunião de grupo se os parâmetros experimentais deste estudo se aplicam aos protocolos ativos de Malária Cerebral & Neuroinflamação.
+
+Diretriz número 2, baseada em NPJ vaccines, PMID 43113747. Avaliar na reunião de grupo se os parâmetros experimentais deste estudo se aplicam aos protocolos ativos de Biologia Celular de Plasmodium & Bloqueio de Transmissão.
+
+Diretriz número 3, baseada em Nature communications, PMID 43113648. Avaliar na reunião de grupo se os parâmetros experimentais deste estudo se aplicam aos protocolos ativos de Malária Cerebral & Neuroinflamação.
+
+Todas as fichas detalhadas em cinco blocos, PMIDs clicáveis e os quatro eixos transversais desta edição de 1 de dezembro de 2026 estão disponíveis na aba Pauta da Bancada Comentada. Boa jornada experimental no LUCHM.
