@@ -1,5 +1,21 @@
 {
-  "artigos": [],
-  "atualizado_em": "2026-12-02T10:09:00-03:00",
+  "artigos": [
+    {
+      "_id": "43118987",
+      "pmid": "43118987",
+      "doi": "10.1016/S1473-3099(26)00528-1",
+      "titulo": "Global, regional, and national dengue burden, 1990–2023: a systematic analysis from the Global Burden of Disease Study 2023",
+      "autores": "Ewerton Cousin, Joanna L Whisnant, Oliver J Brady, Madineh Abbasi, Mohammed Altigani Abdalla, Reda Abdel-Hameed … (1038 autores)",
+      "revista": "The Lancet Infectious Diseases",
+      "ano": "2026",
+      "programa": "Vigilância Bibliográfica Geral",
+      "nota": "",
+      "resumo": "<h2>Summary</h2><h3>Background</h3><p>Dengue is the most prevalent arboviral infection, yet its true global burden and temporal trends remain poorly characterised, with burden rising in some settings but stable or declining in others. We aimed to estimate dengue disease burden from 1990 to 2023 by age, sex, and location, compare trends with other communicable diseases, and evaluate progress against the goals of the WHO road map for neglected tropical diseases 2021–30.</p><h3>Methods</h3><p>Within the Global Burden of Diseases, Injuries, and Risk Factors Study (GBD) 2023, we estimated dengue mortality using Cause of Death Ensemble models (CODEms) incorporating outbreak shocks (specific events with externally estimated death counts) and imported-case components, and symptomatic incidence using spatiotemporal statistical models with under-reporting adjustments, age-sex splitting, and allocation to moderate, severe, and post-dengue chronic fatigue states. We derived years of life lost (YLLs), years lived with disability (YLDs), and disability-adjusted life-years (DALYs); compared age-standardised DALY rates against other communicable, maternal, neonatal, and nutritional causes; and evaluated progress towards the WHO goals of reducing dengue burden by 25% and dengue mortality by 75% by 2030.</p><h3>Findings</h3><p>In 2023, dengue caused 37·5 million (95% uncertainty interval [UI] 28·3–49·4) symptomatic infections, 2·06 million (1·37–3·13) severe cases, 52 700 (25 200–109 000) deaths, and 3·02 million (1·56–5·91) DALYs. Children younger than 5 years accounted for 775 000 (329 000–1 630 000) DALYs, and post-dengue chronic fatigue for 88·8% (82·2–93·1) of non-fatal burden, including 217 000 (96 000–404 000) YLDs in working-age adults. South Asia and southeast Asia, east Asia, and Oceania together accounted for 2·46 million (1·21–5·04) DALYs. Dengue's global impact has, on average, increased considerably since 1990; symptomatic infections rose by 1209·6% (734·3 to 1843·0), deaths increased non-significantly by 259·1% (–13·9 to 912·1), and DALYs increased non-significantly by 182·0% (–30·6 to 672·3). Symptomatic infections have consistently risen in every GBD super-region over the study period, most notably in Latin America and the Caribbean (annual rate of change: 9·7% [8·6–11·1]), which reached 71·6% (68·4–73·9) of global symptomatic cases in 2023 (26·9 million). No super-region is on track to achieve either road map goal by 2030; however, large-burden countries appear on pace, most notably the Philippines, which is already below the burden target and on track for mortality reduction.</p><h3>Interpretation</h3><p>Dengue imposes a substantial and increasing burden, particularly among young children and working-age adults in tropical regions, in contrast to the declining per capita burden of most other communicable diseases since 2000. Because post-dengue chronic fatigue dominates the non-fatal burden, dengue represents a major and growing economic challenge. Mortality and burden declines in several high-burden southeast Asian countries show that meaningful reductions are achievable. These findings highlight the need for equitable deployment of new vaccines and vector-control tools within climate-informed and urbanisation-informed strategies focused on the highest burden countries.</p><h3>Funding</h3><p>Gates Foundation and Johnson & Johnson Innovative Medicine.</p>",
+      "url": "https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(26)00528-1/fulltext",
+      "importado_em": "2026-12-02T14:31:09.744Z",
+      "importado_por": "fabio-luchm"
+    }
+  ],
+  "atualizado_em": "2026-12-02T14:31:10.253Z",
   "origem": "bancada-chrome-extension"
 }
