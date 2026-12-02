@@ -1,10 +1,15 @@
 name: Rotina Diária da Bancada Comentada
 
-# Desde 20/11/2026 a curadoria em português e a síntese de áudio rodam localmente
-# via automação agendada no Antigravity (Gemini 4 Neon, tentativas às 23h00 e 08h00 BRT).
-# Este workflow fica mantido apenas para disparo manual de emergência (workflow_dispatch),
-# evitando commits duplicados ou publicação sem enriquecimento às 18h45.
+# Desde 09/11/2026 este repositório é espelho da revista do claude.ai e não faz captura própria.
+# A rotina dispara quando a tarefa "Espelho da Bancada no GitHub" grava o depósito do dia da v6
+# em data/captura_v6/ (dias úteis, por volta das 18h45 de Brasília).
+# Entre 20/11 e 01/12/2026 ficou restrita a disparo manual (curadoria na automação local Neon);
+# o gatilho por push foi restaurado em 02/12/2026 a pedido do Prof. Fábio, gravando no branch edicao-github.
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/captura_v6/**'
   workflow_dispatch: # Permite disparar manualmente pelo botão "Run workflow" no GitHub
 
 permissions:
@@ -35,9 +40,22 @@ jobs:
         run: |
           python3 scripts/rotina_diaria_completa.py
 
-      - name: Commitar e Publicar no GitHub Pages
+      # Desde 02/12/2026 a edição gerada aqui vai para o branch edicao-github, e não para a main.
+      # A main e o site (GitHub Pages) ficam com a automação local Neon; as duas não disputam commits.
+      # Cada commit no branch tem dois pais (a main do dia e a edição anterior), o que preserva o histórico.
+      - name: Commitar no branch edicao-github
         run: |
           git config --global user.name "GitHub Actions Bot"
           git config --global user.email "actions@github.com"
           git add data/ index.html audio/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(auto): edicao diaria e audio da Bancada Comentada [skip ci]" && git push)
+          if git diff --staged --quiet; then
+            echo "Nada novo para gravar."
+            exit 0
+          fi
+          PARENTS="-p HEAD"
+          if git fetch -q origin edicao-github:refs/remotes/origin/edicao-github 2>/dev/null; then
+            PARENTS="$PARENTS -p origin/edicao-github"
+          fi
+          TREE=$(git write-tree)
+          COMMIT=$(git commit-tree "$TREE" $PARENTS -m "chore(auto): edicao diaria e audio da Bancada Comentada ($(TZ=America/Sao_Paulo date '+%d/%m/%Y'))")
+          git push origin "$COMMIT:refs/heads/edicao-github"
