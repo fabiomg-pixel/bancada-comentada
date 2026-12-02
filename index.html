@@ -481,6 +481,15 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .badge-tecnica { background: #e6f4ea; border: 1px solid #ceead6; color: #137333; }
 .fronteira-card-cta { margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--rule); display: flex; align-items: center; justify-content: space-between; font: 600 11px var(--f-mono); text-transform: uppercase; letter-spacing: .04em; color: var(--t); }
 .fronteira-card:hover .fronteira-card-cta { color: var(--ink); font-weight: 700; }
+.fronteira-edicoes-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--rule); }
+.fronteira-edicoes-bar label { font: 700 10.5px var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.fronteira-edicoes-bar select { font: 500 13.5px var(--f-body); color: var(--ink); background: var(--card); border: var(--bw) solid var(--ink); border-radius: 2px; padding: 5px 10px; cursor: pointer; }
+.fronteira-ed-pills { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.fronteira-ed-pill { border: 1.5px solid var(--rule); background: var(--card); color: var(--ink); padding: 4px 10px; border-radius: var(--pill); cursor: pointer; font: 600 11px var(--f-mono); text-transform: uppercase; letter-spacing: .04em; transition: all .12s ease; }
+.fronteira-ed-pill:hover { border-color: var(--ink); }
+.fronteira-ed-pill[aria-pressed="true"] { background: var(--sinal); border-color: var(--sinal); color: var(--on-sinal); }
+.fronteira-arquivo-aviso { background: var(--card); border: 1.5px solid var(--sinal); border-left-width: 4px; padding: 10px 14px; margin-top: var(--sp-2); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; font-size: var(--fs-s); }
+.fronteira-acervo-card.ativa { border-color: var(--sinal); border-left: 4px solid var(--sinal); }
 
 /* Modal de Dossiê Expandido */
 dialog.ed.dossie-dialog { width: min(940px, calc(100% - 32px)); height: min(90vh, 860px); max-height: calc(100% - 32px); margin: auto; padding: 0; border: var(--bw) solid var(--ink); background: var(--paper); border-radius: 4px; overflow: hidden; box-shadow: 0 24px 64px rgba(0, 0, 0, .45); }
@@ -945,7 +954,7 @@ body { padding-bottom: 78px; }
     artigos: [], pauta: null, sessoes: [], edicoesRadar: [], indicadores: [], sisRadar: null, sisPainel: null,
     selDia: null, meusSinais: {}, verTudoDia: false,
     lendo: null, texto: {}, meta: {}, anotMinhas: {}, anotTodas: [], pergunta: "", resposta: "", perguntando: false,
-    radarCultural: null,
+    radarCultural: null, selEdicaoFronteira: null,
     catalogoTodos: [], meuCatalogo: {}, diaTema: {}, verTudoTema: {},
     estado: { marcas: {}, fichas: {} }, triagem: {},
     carregou: {}, aba: "pauta", rasc: null, msg: "",
@@ -1719,25 +1728,59 @@ body { padding-bottom: 78px; }
       bloco("já discutidos", "Ficam aqui para quem entrou depois.", 2, passadas.reverse())];
   }
   /* ---------- Horizonte Lateral: Fronteiras, Ponto Cego & Dossiês ---------- */
+  function edicoesFronteira() {
+    const raw = S.radarCultural || (window.__EMBEDDED_DATA__ && window.__EMBEDDED_DATA__.radar_cultural) || null;
+    if (!raw) return [];
+    if (Array.isArray(raw.edicoes) && raw.edicoes.length > 0) return raw.edicoes;
+    return raw.ensaio ? [raw] : [];
+  }
+
+  function idEdicaoFronteira(ed) {
+    return str((ed && (ed.edicao_id || ed.edicao)) || "");
+  }
+
+  function fronteiraAtual() {
+    const lista = edicoesFronteira();
+    if (!lista.length) return null;
+    if (S.selEdicaoFronteira) {
+      const achou = lista.find(e => idEdicaoFronteira(e) === S.selEdicaoFronteira || str(e.edicao) === S.selEdicaoFronteira);
+      if (achou) return achou;
+    }
+    return lista[0];
+  }
+
+  function selecionarEdicaoFronteira(edId, rolarTopo = false) {
+    S.selEdicaoFronteira = str(edId) || null;
+    render();
+    if (rolarTopo) window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   function abrirDossieFronteira(tipo, id) {
-    const c = S.radarCultural || (window.__EMBEDDED_DATA__ && window.__EMBEDDED_DATA__.radar_cultural) || null;
-    if (!c) return;
+    const atual = fronteiraAtual();
+    const candidatas = [atual, ...edicoesFronteira().filter(e => e !== atual)].filter(Boolean);
+    if (!candidatas.length) return;
     let item = null;
-    let categoria = "";
-    if (tipo === "ensaio") {
-      item = c.ensaio;
-      categoria = "Grande Ensaio de Fundo & Ponto Cego";
-    } else if (tipo === "pesquisador") {
-      item = arr(c.grandes_pesquisadores).find(p => p.id === id);
-      categoria = "Pesquisador de Referência Lateral";
-    } else if (tipo === "tema") {
-      item = arr(c.temas_expansao).find(t => t.id === id);
-      categoria = "Grande Tema em Expansão Lateral";
-    } else if (tipo === "tecnica") {
-      item = arr(c.tecnicas_emergentes).find(tc => tc.id === id);
-      categoria = "Técnica Emergente Não-Invasiva";
+    let edRef = atual;
+    let categoriaBase = "";
+    for (const c of candidatas) {
+      if (tipo === "ensaio" && c.ensaio && (!id || c.ensaio.id === id)) {
+        item = c.ensaio;
+        edRef = c;
+        categoriaBase = "Grande Ensaio de Fundo & Ponto Cego";
+        break;
+      } else if (tipo === "pesquisador") {
+        const achou = arr(c.grandes_pesquisadores).find(p => p.id === id);
+        if (achou) { item = achou; edRef = c; categoriaBase = "Pesquisador de Referência Lateral"; break; }
+      } else if (tipo === "tema") {
+        const achou = arr(c.temas_expansao).find(t => t.id === id);
+        if (achou) { item = achou; edRef = c; categoriaBase = "Grande Tema em Expansão Lateral"; break; }
+      } else if (tipo === "tecnica") {
+        const achou = arr(c.tecnicas_emergentes).find(tc => tc.id === id);
+        if (achou) { item = achou; edRef = c; categoriaBase = "Técnica Emergente Não-Invasiva"; break; }
+      }
     }
     if (!item) return;
+    const categoria = edRef && edRef.edicao ? `${categoriaBase} · ${edRef.edicao}` : categoriaBase;
 
     renderDossieModal(item, categoria, tipo);
     const d = document.getElementById("dlg-dossie");
@@ -1822,21 +1865,59 @@ body { padding-bottom: 78px; }
   }
 
   function blocoFronteira() {
-    const c = S.radarCultural || (window.__EMBEDDED_DATA__ && window.__EMBEDDED_DATA__.radar_cultural) || null;
+    const todasEdicoes = edicoesFronteira();
+    const c = fronteiraAtual();
     if (!c || !c.ensaio) {
       return [estado("Horizonte Lateral", "Carregando a edição de Fronteiras & Ponto Cego...")];
     }
+    const edAtualId = idEdicaoFronteira(c);
+    const edMaisRecente = todasEdicoes[0] || c;
+    const ehMaisRecente = idEdicaoFronteira(edMaisRecente) === edAtualId;
+
+    const seletorEdicoes = todasEdicoes.length > 1 ? h("div", { class: "fronteira-edicoes-bar" },
+      h("label", { for: "sel-edicao-fronteira" }, `Edições disponíveis (${todasEdicoes.length}):`),
+      h("select", {
+        id: "sel-edicao-fronteira",
+        onchange: (e) => selecionarEdicaoFronteira(e.target.value, false)
+      }, todasEdicoes.map((ed, idx) => {
+        const eid = idEdicaoFronteira(ed);
+        return h("option", { value: eid, selected: eid === edAtualId ? true : null },
+          `${ed.edicao || eid}${idx === 0 ? " (Edição Atual)" : " (Acervo)"}`);
+      })),
+      h("div", { class: "fronteira-ed-pills" },
+        todasEdicoes.map((ed, idx) => {
+          const eid = idEdicaoFronteira(ed);
+          return h("button", {
+            type: "button",
+            class: "fronteira-ed-pill",
+            "aria-pressed": String(eid === edAtualId),
+            onclick: () => selecionarEdicaoFronteira(eid, false)
+          }, `${ed.edicao || eid}${idx === 0 ? " · Atual" : ""}`);
+        }))) : null;
+
+    const avisoArquivo = !ehMaisRecente ? h("div", { class: "wrap" },
+      h("div", { class: "fronteira-arquivo-aviso" },
+        h("span", null,
+          h("strong", { class: "mono", style: "color:var(--sinal); margin-right:6px;" }, "Acervo Histórico ·"),
+          `Você está lendo a edição de ${c.edicao}. Todas as fichas e dossiês permanecem interativos.`),
+        h("button", {
+          type: "button",
+          class: "mk",
+          onclick: () => selecionarEdicaoFronteira(idEdicaoFronteira(edMaisRecente), false)
+        }, `Voltar para ${edMaisRecente.edicao} (Atual) →`))) : null;
 
     const cabeca = h("section", { class: "wrap cabeca", "data-tema": "fronteira" },
       h("div", { style: "min-width:0" },
-        h("p", { class: "kick mono" }, `Revista Mensal · ${c.edicao || "Novembro 2026"}`),
+        h("p", { class: "kick mono" }, `Revista Mensal · ${c.edicao || "Dezembro 2026"}${ehMaisRecente ? " · Edição Atual" : " · Edição de Acervo"}`),
         h("h2", null, c.titulo || "Horizonte Lateral — Revista de Fronteiras & Ponto Cego"),
-        h("p", { class: "lede" }, c.subtitulo || "Descobertas inesperadas, bioeletricidade tecidual, contactoma de organelas, separação de fases e mecânica invisível")),
+        h("p", { class: "lede" }, c.subtitulo || "Descobertas inesperadas, bioeletricidade tecidual, contactoma de organelas, separação de fases e mecânica invisível"),
+        seletorEdicoes),
       h("div", { class: "placar" },
-        h("p", { class: "mono", style: "color:var(--muted)" }, "Dossiê Interativo"),
+        h("p", { class: "mono", style: "color:var(--muted)" }, `Dossiê · ${c.edicao || ""}`),
         h("div", null, h("span", null, "Ensaio Principal"), h("b", null, "1")),
         h("div", null, h("span", null, "Pesquisadores Laterais"), h("b", null, arr(c.grandes_pesquisadores).length || 2)),
-        h("div", null, h("span", null, "Fronteiras & Métodos"), h("b", null, (arr(c.temas_expansao).length + arr(c.tecnicas_emergentes).length) || 4))));
+        h("div", null, h("span", null, "Fronteiras & Métodos"), h("b", null, (arr(c.temas_expansao).length + arr(c.tecnicas_emergentes).length) || 4)),
+        todasEdicoes.length > 1 ? h("div", null, h("span", null, "Edições no Acervo"), h("b", null, todasEdicoes.length)) : null));
 
     // Grande Ensaio Card
     const ensaioSec = h("section", { class: "wrap secao" },
@@ -1914,7 +1995,32 @@ body { padding-bottom: 78px; }
             h("span", null, `${arr(m.papers_marco || m.artigos_chave).length} papers marco · 3 perguntas de bancada`),
             h("span", null, "Abrir Dossiê ↗"))))));
 
-    return [cabeca, ensaioSec, pesqSec, fronteirasSec];
+    const acervoSec = todasEdicoes.length > 1 ? h("section", { class: "wrap secao" },
+      h("div", { class: "sec-head" },
+        h("span", { class: "num", "aria-hidden": "true" }, "04"),
+        h("h3", null, "acervo de edições mensais"),
+        h("p", null, "Todas as edições anteriores permanecem integralmente consultáveis com seus ensaios, pesquisadores e dossiês interativos.")),
+      h("div", { class: "fronteira-grid-2" },
+        todasEdicoes.map((ed, idx) => {
+          const eid = idEdicaoFronteira(ed);
+          const aberta = eid === edAtualId;
+          const pesqNomes = arr(ed.grandes_pesquisadores).map(p => str(p.nome).replace(/^Prof\.\s*/i, "").replace(/,\s*PhD$/i, "")).filter(Boolean).join(" · ");
+          return h("div", {
+            class: `fronteira-card fronteira-acervo-card${aberta ? " ativa" : ""}`,
+            onclick: () => selecionarEdicaoFronteira(eid, true)
+          },
+            h("div", { style: "display:flex; justify-content:space-between; align-items:flex-start; gap:8px;" },
+              h("span", { class: "fronteira-badge badge-ensaio" }, `${ed.edicao || eid}${idx === 0 ? " · Edição Atual" : " · Arquivo"}`),
+              aberta ? h("span", { class: "selo essencial" }, "Em leitura") : null),
+            h("h4", { style: "font:800 var(--fs-l)/1.2 var(--f-display); margin:0;" }, (ed.ensaio && ed.ensaio.titulo) || ed.titulo || ed.edicao),
+            h("p", { style: "font-size:var(--fs-s); color:var(--muted); margin:0;" }, ed.subtitulo || (ed.ensaio && ed.ensaio.subtitulo) || ""),
+            pesqNomes ? h("p", { class: "mono", style: "font-size:11px; color:var(--ink); margin:2px 0 0;" }, `Pesquisadores: ${pesqNomes}`) : null,
+            h("div", { class: "fronteira-card-cta" },
+              h("span", null, `Publicada em ${dataExtensa(ed.data_publicacao || "")}`),
+              h("span", null, aberta ? "Edição aberta ↑" : "Abrir esta edição →")));
+        }))) : null;
+
+    return [cabeca, avisoArquivo, ensaioSec, pesqSec, fronteirasSec, acervoSec];
   }
   const blocoCultural = blocoFronteira;
 
@@ -2724,7 +2830,7 @@ body { padding-bottom: 78px; }
     document.body.dataset.tema = S.aba === "pauta" ? "" : S.aba;
     const p = S.pauta;
     document.getElementById("edline").textContent = S.aba === "pauta" && p ? `Semana de ${periodo(p.inicio, p.fim)}`
-      : (S.aba === "fronteira" || S.aba === "cultural") ? "Horizonte Lateral — Revista de Fronteiras & Ponto Cego" : S.aba === "clube" ? "Clube de leitura" : S.aba === "fila" ? "Sua fila"
+      : (S.aba === "fronteira" || S.aba === "cultural") ? `Horizonte Lateral · ${(fronteiraAtual() || {}).edicao || "Revista Mensal"}` : S.aba === "clube" ? "Clube de leitura" : S.aba === "fila" ? "Sua fila"
       : S.aba === "radar" ? "Radar diário" : S.aba === "painel" ? "Painel do laboratório"
       : `Tema: ${TEMAS[S.aba] ? TEMAS[S.aba].nome : S.aba}`;
     const quem = document.getElementById("quem");

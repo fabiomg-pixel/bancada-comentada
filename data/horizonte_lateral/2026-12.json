@@ -1,0 +1,274 @@
+{
+  "edicao_id": "2026-12",
+  "edicao": "Dezembro 2026",
+  "rotulo_pauta": "Mecanobiologia, PIEZO & Condensados (Horizonte Lateral · Dez 2026)",
+  "secao_slug": "fronteira",
+  "titulo": "Horizonte Lateral — Revista de Fronteiras & Ponto Cego",
+  "subtitulo": "Forças invisíveis na bancada: mecanotransdução por canais PIEZO, forças capilares de condensados, elastografia óptica Brillouin e microscopia de expansão ultrarresolutiva",
+  "data_publicacao": "2026-12-01",
+  "ensaio": {
+    "id": "ensaio-dezembro-2026",
+    "titulo": "Sob Pressão: Mecanotransdução Vascular, Forças Capilares de Condensados e a Mecânica que Decide o Colapso de Barreiras",
+    "subtitulo": "Por que tratar a barreira hematoencefálica e o epitélio intestinal do mosquito apenas como alvos bioquímicos oculta o cisalhamento, o estiramento parietal e a molhabilidade de membranas que governam a lesão.",
+    "autor_ensaio": "Curadoria de Fronteiras · LUCHM",
+    "tempo_leitura": "15 min de leitura imersiva",
+    "artigo_base": {
+      "titulo": "Discoveries in structure and physiology of mechanically activated ion channels",
+      "autores": "Kefauver JM, Ward AB, Patapoutian A. (Nature, 2020)",
+      "doi": "10.1038/s41586-020-2933-1",
+      "pmid": "33239794",
+      "resumo_analitico": "Síntese estrutural e fisiológica demonstrando como hélices transmembranares em forma de hélice tripla nos canais PIEZO deformam localmente a bicamada lipídica em domo e convertem tensão mecânica direta de piconewtons em influxo de cálcio em milissegundos, controlando o tônus endotelial, o volume eritrocitário e a ativação imune."
+    },
+    "historia": "Na biologia da relação patógeno-hospedeiro, acostumamo-nos a desenhar cascatas como se a célula operasse em repouso mecânico absoluto dentro de um tubo de ensaio isotônico. Quando explicamos a ruptura da barreira hematoencefálica na malária cerebral ou a travessia do epitélio intestinal de Aedes e Anopheles após o repasto, buscamos quase exclusivamente ligantes solúveis: TNF, interferon-gama, espécies reativas de oxigênio, metaloproteinases ou fatores de transcrição.\n\n### O Ponto Cego Hidromecânico\nO que escapa a esse recorte puramente químico é que os dois microambientes centrais do nosso laboratório estão submetidos a regimes mecânicos extremos no instante exato em que o desfecho biológico é decidido:\n\n1. Nos capilares cerebrais do camundongo C57BL/6J infectado por Plasmodium berghei ANKA, o sequestro de eritrócitos rígidos, leucócitos e microtrombos plaquetários altera abruptamente a tensão de cisalhamento luminar: regiões obstruídas entram em estase quase nula com aumento de pressão hidrostática transmural a montante, enquanto vasos colaterais sofrem jatos hiperdinâmicos de cisalhamento elevado.\n2. No intestino médio da fêmea de mosquito recém-ingurgitada, o volume luminal expande várias vezes em poucos minutos. Os enterócitos são achatados contra a lâmina basal sob estiramento biaxial severo, enquanto a digestão de hemácias transforma o bolo sanguíneo em um fluido não-newtoniano cuja viscosidade muda continuamente ao longo de 24 a 48 horas.\n\n### Da Tensão de Bicamada às Forças Capilares Intracelulares\nNos últimos anos, duas frentes independentes da biofísica celular derrubaram a fronteira entre força física e sinalização molecular. De um lado, a elucidação estrutural dos canais mecanossensíveis PIEZO1 e PIEZO2 provou que a própria curvatura e tensão lateral dos fosfolipídios abrem diretamente um poro seletivo a cálcio antes de qualquer segundo mensageiro químico. O endotélio vascular e os macrófagos leem o regime mecânico do tecido em tempo real através de PIEZO1, decidindo entre estabilizar ou desmontar junções de claudina-5 e caderina endotelial.\n\nDe outro lado, a termodinâmica de condensados biomoleculares demonstrou que gotas intracelulares sem membrana não são apenas reservatórios passivos de enzimas ou RNA: elas exercem forças capilares capazes de curvar túbulos, pinçar membranas e até tamponar fisicamente rupturas em compartimentos endolisossomais e vacuolares como verdadeiros adesivos viscoelásticos de emergência.\n\n### O Salto Conceitual para a Bancada do LUCHM\nOlhar nossas preparações pela lente da mecanobiologia e da capilaridade intracelular muda as perguntas experimentais. Uma dieta hiperlipídica (HFHS) que enriquece membranas em colesterol e ácidos graxos saturados não altera apenas vias metabólicas: ela modifica a rigidez de flexão da membrana plasmática do enterócito e do endotélio, deslocando o limiar mecânico de abertura de canais PIEZO/TRP e alterando a molhabilidade de condensados ricos em polifosfato ou proteínas de estresse sobre organelas danificadas.",
+    "artigos_marco": [
+      {
+        "titulo": "Piezo1, a mechanically activated ion channel, is required for vascular development in mice",
+        "revista": "Proceedings of the National Academy of Sciences",
+        "ano": "2014",
+        "doi": "10.1073/pnas.1409233111",
+        "pmid": "24958852",
+        "por_que_marco": "Demonstrou que o canal mecanossensível PIEZO1 no endotélio é o sensor primário da tensão de cisalhamento do fluxo sanguíneo, acoplando diretamente forças hemodinâmicas ao influxo de cálcio, ativação de calpaína e remodelamento do citoesqueleto e das junções endoteliais."
+      },
+      {
+        "titulo": "Capillary forces generated by biomolecular condensates",
+        "revista": "Nature",
+        "ano": "2022",
+        "doi": "10.1038/s41586-022-05138-6",
+        "pmid": "36071192",
+        "por_que_marco": "Quantificou e sistematizou como a tensão interfacial de condensados intracelulares gera forças capilares na escala de piconewtons capazes de deformar o citoesqueleto, remodelar cromatina e curvar membranas biológicas sem motores moleculares dependentes de ATP."
+      },
+      {
+        "titulo": "Stress granules plug and stabilize damaged endolysosomal membranes",
+        "revista": "Nature",
+        "ano": "2023",
+        "doi": "10.1038/s41586-023-06726-w",
+        "pmid": "37968398",
+        "por_que_marco": "Revelou que condensados biomoleculares nucleiam seletivamente sobre poros nanoscópicos em membranas vacuolares/endolisossomais lesionadas, funcionando como tampões físicos viscoelásticos que estancam o vazamento luminal e viabilizam o reparo membranar."
+      }
+    ],
+    "intersecoes_luchm": [
+      {
+        "programa": "Malária Cerebral & Neuroinflamação",
+        "ponto_cego": "Atribuímos o desmonte de claudina-5 e a ferroptose endotelial apenas a citocinas, linfócitos CD8+ e hemo livre, desconsiderando o choque hemodinâmico local causado pela oclusão parcial de microvasos cerebrais.",
+        "hipotese_lateral": "A alternância abrupta entre estase microvascular e hiperfluxo colateral hiperativa ou dessensibiliza PIEZO1 endotelial, disparando sobrecarga de cálcio e clivagem juncional dependente de calpaína que precede o extravasamento maciço na BHE."
+      },
+      {
+        "programa": "Repasto Sanguíneo HFHS & Controle de Pragas Bt",
+        "ponto_cego": "Analisamos a degeneração intestinal pós-repasto HFHS e os poros de toxinas Cry/Vip3Aa apenas como toxicidade bioquímica ou osmótica, ignorando a mecânica de reparo de membrana.",
+        "hipotese_lateral": "O excesso de colesterol e lipídios peroxidados altera a rigidez da borda em escova e impede que condensados reparadores tamponem microfissuras induzidas pela distensão pós-repasto ou por poros de toxinas Bt."
+      },
+      {
+        "programa": "Polifosfato Inorgânico & Acidocalcisomas",
+        "ponto_cego": "Tratamos o polifosfato inorgânico (polyP) e cátions divalentes no acidocalcisomo apenas como estoque osmótico e fosfagênio linear.",
+        "hipotese_lateral": "Complexos coacervados de polyP-Ca2+/Mg2+ operam como condensados com tensão interfacial sintonizável que estabilizam mecanicamente a membrana do acidocalcisomo durante choques hiposmóticos na transição vetor-hospedeiro."
+      }
+    ],
+    "pontos_aprofundamento": [
+      "O agonista farmacológico Yoda1 ou o bloqueador GsMTx4 de canais mecanossensíveis alteram a permeabilidade de monocamadas endoteliais cerebrais (bEnd.3) expostas a hemina e eritrócitos infectados por PbA sob fluxo laminar versus fluxo turbulento?",
+      "A rigidez mecânica da membrana de enterócitos de Aedes aegypti alimentados com sangue HFHS desloca o limiar de mecanotransdução durante o pico de distensão abdominal pós-repasto?",
+      "Coacervados sintéticos de polifosfato de cadeia longa e íons cálcio conseguem molhar e selar vesículas lipídicas gigantes (GUVs) submetidas a estresse osmótico in vitro?"
+    ]
+  },
+  "grandes_pesquisadores": [
+    {
+      "id": "ardem-patapoutian",
+      "nome": "Prof. Ardem Patapoutian, PhD",
+      "instituicao": "Department of Neuroscience, Scripps Research & Howard Hughes Medical Institute, La Jolla, EUA",
+      "foto_icone": "⚙️",
+      "area_primaria": "Mecanobiologia Molecular & Canais PIEZO",
+      "conceito_chave": "Tradução Direta de Força Mecânica e Tensão de Membrana em Sinalização de Cálcio",
+      "por_que_nao_obvia": "Embora laureado com o Nobel pela fisiologia sensorial do tato e propriocepção, o impacto mais disruptivo de Patapoutian para nossa bancada está fora dos neurônios: canais PIEZO1 governam a integridade vascular, o volume de hemácias, o metabolismo de ferro em macrófagos e a resposta inflamatória à pressão hidrostática.",
+      "historia": "Durante décadas, a biologia sabia como células enxergavam fótons (rodopsinas) e reconheciam ligantes químicos (GPCRs), mas desconhecia a identidade molecular dos sensores que convertem força mecânica pura em corrente iônica em vertebrados.\n\nCombinando eletrofisiologia por patch-clamp acoplada a indentação mecânica micrométrica e silenciamento sistemático de dezenas de genes candidatos de membrana, o grupo de Ardem Patapoutian identificou em 2010 as proteínas gigantes PIEZO1 e PIEZO2, com mais de 2.500 aminoácidos e estrutura trimérica em hélice curva. Nos anos seguintes, seu laboratório revelou que PIEZO1 é indispensável para o alinhamento endotelial ao fluxo sanguíneo, regula a desidratação eritrocitária e controla a fagocitose esplênica e o tráfego sistêmico de ferro.",
+      "papers_marco": [
+        {
+          "titulo": "Piezo1 and Piezo2 are essential components of distinct mechanically activated cation channels",
+          "revista": "Science",
+          "ano": "2010",
+          "doi": "10.1126/science.1193270",
+          "pmid": "20813920"
+        },
+        {
+          "titulo": "Piezo1, a mechanically activated ion channel, is required for vascular development in mice",
+          "revista": "Proceedings of the National Academy of Sciences",
+          "ano": "2014",
+          "doi": "10.1073/pnas.1409233111",
+          "pmid": "24958852"
+        },
+        {
+          "titulo": "Discoveries in structure and physiology of mechanically activated ion channels",
+          "revista": "Nature",
+          "ano": "2020",
+          "doi": "10.1038/s41586-020-2933-1",
+          "pmid": "33239794"
+        }
+      ],
+      "intersecao_luchm": "No LUCHM, tanto o colapso endotelial na malária cerebral murina (PbA) quanto a distensão extrema do intestino médio do mosquito após o repasto sanguíneo envolvem deformações agudas da bicamada lipídica. Investigar PIEZO1 no endotélio cerebral e o ortólogo DmPiezo/Piezo em culicídeos conecta diretamente a composição lipídica da membrana (alterada no modelo HFHS e na ferroptose) à homeostase de cálcio e ruptura de barreiras.",
+      "por_que_importa_luchm": "No LUCHM, tanto o colapso endotelial na malária cerebral murina (PbA) quanto a distensão extrema do intestino médio do mosquito após o repasto sanguíneo envolvem deformações agudas da bicamada lipídica. Investigar PIEZO1 no endotélio cerebral e o ortólogo Piezo em culicídeos conecta diretamente a composição lipídica da membrana (alterada no modelo HFHS e na ferroptose) à homeostase de cálcio e ruptura de barreiras.",
+      "pontos_aprofundamento": [
+        "A peroxidação de fosfolipídios poli-insaturados durante a ferroptose endotelial na malária cerebral altera a rigidez da bicamada a ponto de travar PIEZO1 em estado aberto ou inativado?",
+        "Qual é a expressão e localização subcelular do canal ortólogo Piezo em enterócitos e células enteroendócrinas do intestino médio de Aedes aegypti antes e após o ingurgitamento sanguíneo?",
+        "O remodelamento lipídico induzido pelo sangue de camundongos HFHS modifica a sensibilidade mecânica do epitélio intestinal do vetor?"
+      ]
+    },
+    {
+      "id": "clifford-brangwynne",
+      "nome": "Prof. Clifford P. Brangwynne, PhD",
+      "instituicao": "Department of Chemical and Biological Engineering, Princeton University & HHMI, Princeton, EUA",
+      "foto_icone": "💧",
+      "area_primaria": "Biofísica da Matéria Mole & Condensados Celulares",
+      "conceito_chave": "Termodinâmica de Separação de Fases e Forças Capilares Intracelulares",
+      "por_que_nao_obvia": "Vindo da engenharia de materiais moles e física de fluidos, Brangwynne mostrou que o interior da célula obedece às mesmas leis de nucleação, coalescência, envelhecimento viscoelástico e capilaridade que emulsões poliméricas — inclusive gerando trabalho mecânico sobre membranas e cromatina.",
+      "historia": "Clifford Brangwynne transformou a biologia celular contemporânea ao demonstrar, primeiro em grânulos P de Caenorhabditis elegans com Anthony Hyman em 2009 e depois no nucléolo e na cromatina em Princeton, que compartimentos sem membrana comportam-se como gotas líquidas governadas por transições de fase termodinâmicas.\n\nIndo além da descrição qualitativa, seu grupo introduziu ferramentas optogenéticas quantitativas (OptoDroplets, Corelets) para mapear diagramas de fase dentro de células vivas e demonstrou em 2022 que a tensão superficial desses condensados gera forças capilares capazes de remodelar fisicamente membranas, microtúbulos e domínios nucleares.",
+      "papers_marco": [
+        {
+          "titulo": "Germline P granules are liquid droplets that localize by controlled dissolution/condensation",
+          "revista": "Science",
+          "ano": "2009",
+          "doi": "10.1126/science.1172046",
+          "pmid": "19460965"
+        },
+        {
+          "titulo": "Liquid phase condensation in cell physiology and disease",
+          "revista": "Science",
+          "ano": "2017",
+          "doi": "10.1126/science.aaf4382",
+          "pmid": "28935776"
+        },
+        {
+          "titulo": "Capillary forces generated by biomolecular condensates",
+          "revista": "Nature",
+          "ano": "2022",
+          "doi": "10.1038/s41586-022-05138-6",
+          "pmid": "36071192"
+        }
+      ],
+      "intersecao_luchm": "Polifosfato inorgânico (polyP) é um poliânion altamente carregado que forma coacervados complexos com cátions divalentes e proteínas básicas. Sob a ótica de Brangwynne, os domínios elétron-densos que observamos por microscopia eletrônica em acidocalcisomos de Trypanosoma cruzi e Plasmodium, bem como grânulos ribonucleoproteicos pós-repasto em Aedes, podem operar via transições líquido-gel que exercem forças capilares diretas sobre organelas vizinhas.",
+      "por_que_importa_luchm": "Polifosfato inorgânico (polyP) é um poliânion altamente carregado que forma coacervados complexos com cátions divalentes e proteínas básicas. Sob a ótica de Brangwynne, os domínios elétron-densos que observamos por microscopia eletrônica em acidocalcisomos de Trypanosoma cruzi e Plasmodium podem operar via transições líquido-gel que exercem forças capilares diretas sobre membranas vacuolares.",
+      "pontos_aprofundamento": [
+        "A matriz interna do acidocalcisomo sofre transição reversível entre fase líquida coacervada e estado vítreo conforme a razão molar entre polifosfato, cálcio, magnésio e pH luminal?",
+        "Em reconstruções 3D por FIB-SEM no CENABIO, ângulos de contato agudos entre gotas lipídicas, acidocalcisomos e vacúolos refletem molhabilidade capilar ativa entre fases imiscíveis?",
+        "A estabilidade de complexos ribonucleoproteicos pós-repasto (como o eixo EF1A2-PABP) em Aedes depende de separação de fase sensível ao estresse oxidativo por hemo?"
+      ]
+    }
+  ],
+  "temas_expansao": [
+    {
+      "id": "mecanotransducao-piezo-barreiras",
+      "tema": "Mecanotransdução Vascular & Imunomecânica via PIEZO1",
+      "icone": "🌊",
+      "o_que_e": "Como células endoteliais e fagócitos convertem pressão hidrostática cíclica, estase capilar e rigidez tecidual em influxo de cálcio, reprogramação metabólica via HIF-1α e abertura de junções intercelulares.",
+      "historia": "A imunologia clássica assumiu por décadas que macrófagos, monócitos e células endoteliais respondem apenas a PAMPs, DAMPs e citocinas difusíveis. Entretanto, experimentos em câmaras de pressão hidrostática controlada e microfluídica vascular provaram que forças físicas cíclicas bastam, por si sós, para disparar transcrição pró-inflamatória.\n\nA ativação mecânica de PIEZO1 promove influxo de cálcio que estabiliza HIF-1α em fagócitos e ativa proteases dependentes de cálcio no endotélio, explicando por que distúrbios hemodinâmicos locais amplificam a inflamação mesmo quando a carga sistêmica do patógeno já começa a cair após tratamento antiparasitário.",
+      "papers_marco": [
+        {
+          "titulo": "Mechanosensation of cyclical force by PIEZO1 is essential for innate immunity",
+          "revista": "Nature",
+          "ano": "2019",
+          "doi": "10.1038/s41586-019-1485-8",
+          "pmid": "31435009"
+        },
+        {
+          "titulo": "Piezo1, a mechanically activated ion channel, is required for vascular development in mice",
+          "revista": "Proceedings of the National Academy of Sciences",
+          "ano": "2014",
+          "doi": "10.1073/pnas.1409233111",
+          "pmid": "24958852"
+        }
+      ],
+      "intersecao_luchm": "Conecta diretamente a obstrução microvascular na malária cerebral experimental (PbA) ao eixo glicolítico HIF-1α de micróglia/macrófagos perivasculares e ao colapso das tight junctions endoteliais, oferecendo uma hipótese testável para o fracasso de terapias puramente anti-inflamatórias quando a obstrução mecânica capilar persiste.",
+      "pontos_aprofundamento": [
+        "O bloqueio farmacológico da mecanotransdução endotelial durante o resgate com artesunato reduz o edema cerebral residual em camundongos C57BL/6J infectados com PbA?",
+        "Macrófagos expostos a hemozoína sob pressão hidrostática pulsátil exibem estabilização sinérgica de HIF-1α via PIEZO1?",
+        "É possível medir em câmaras microfluídicas de baixo custo o limiar de cisalhamento que rompe claudina-5 em endotélio pré-tratado com soro de animais com malária cerebral?"
+      ]
+    },
+    {
+      "id": "molhabilidade-membranas-condensados",
+      "tema": "Molhabilidade de Membranas & Tamponamento de Lesões por Condensados",
+      "icone": "🛡️",
+      "o_que_e": "O fenômeno físico pelo qual condensados proteicos e polianiônicos aderem ('molham') bicamadas lipídicas, induzem curvatura/cisão sem ATP e vedam fisicamente poros nanoscópicos em organelas e membranas lesionadas.",
+      "historia": "Até muito recentemente, o reparo de membranas celulares rompidas por patógenos, cristais ou toxinas formadoras de poros era atribuído quase exclusivamente à exocitose de lisossomos e ao recrutamento enzimático do complexo ESCRT-III.\n\nEstudos biofísicos e ultraestruturais publicados na Nature entre 2023 e 2024 revelaram uma camada de defesa física anterior e mais rápida: assim que um poro se abre em uma membrana endolisossomal ou vacuolar, a mudança local de pH, força iônica e exposição de lipídios nucleia condensados biomoleculares exatamente sobre o defeito. Por molhabilidade interfacial (wetting), a gota sela o orifício em segundos, estancando o colapso iônico enquanto a maquinaria de reparo é recrutada, além de gerar forças capilares suficientes para dobrar e cindir membranas endossomais.",
+      "papers_marco": [
+        {
+          "titulo": "Stress granules plug and stabilize damaged endolysosomal membranes",
+          "revista": "Nature",
+          "ano": "2023",
+          "doi": "10.1038/s41586-023-06726-w",
+          "pmid": "37968398"
+        },
+        {
+          "titulo": "Biomolecular condensates mediate bending and scission of endosome membranes",
+          "revista": "Nature",
+          "ano": "2024",
+          "doi": "10.1038/s41586-024-07990-0",
+          "pmid": "39385023"
+        }
+      ],
+      "intersecao_luchm": "Toca três frentes simultâneas da nossa bancada: (1) como enterócitos de lepidópteros (Spodoptera e Anticarsia) resistentes a toxinas Bt tamponam poros de Cry1 e Vip3Aa mesmo quando a ligação da toxina às microvilosidades permanece intacta; (2) como a membrana do vacúolo parasitóforo (PVM) de Plasmodium resiste ou cede a rupturas; e (3) se grânulos de polifosfato/proteínas estabilizam vacúolos sob estresse oxidativo por hemo.",
+      "pontos_aprofundamento": [
+        "Linhagens de lepidópteros resistentes a Vip3Aa sem perda de ligação ao receptor exibem recrutamento acelerado de condensados de estresse junto à membrana apical do intestino médio?",
+        "Podemos detectar em tomografia eletrônica ou FIB-SEM densidades amorfas sem membrana tamponando microdescontinuidades da membrana do vacúolo parasitóforo ou de acidocalcisomos?",
+        "A peroxidação lipídica induzida por hemo altera o ângulo de contato (wetting) entre condensados proteicos e bicamadas fosfolipídicas?"
+      ]
+    }
+  ],
+  "tecnicas_emergentes": [
+    {
+      "id": "microscopia-brillouin-estimulada",
+      "tecnica": "Elastografia Óptica 3D Sem Contato por Microscopia Brillouin",
+      "icone": "🌈",
+      "o_que_e": "Mapeamento tridimensional da rigidez mecânica e viscosidade subcelular em amostras vivas intactas, sem contato físico e sem sondas fluorescentes, medindo o deslocamento de frequência de fótons espalhados por ondas acústicas térmicas.",
+      "historia": "A microscopia de força atômica (AFM) revolucionou a mecanobiologia, mas sofre de uma limitação intrínseca: exige tocar fisicamente a superfície exposta da célula com uma ponteira rígida, sendo incapaz de medir a elasticidade no interior de um tecido intacto, de um vaso cerebral fechado ou do lúmen intestinal de um inseto.\n\nA microscopia de espalhamento Brillouin — e sua evolução recente para o regime estimulado pulsado de baixa fototoxicidade — contornou essa barreira ao usar apenas um feixe laser confocal para ler fônons acústicos espontâneos em gigahertz dentro de cada voxel óptico. Isso gera mapas 3D quantitativos de viscoelasticidade do núcleo, nucléolo, gotas lipídicas, matriz extracelular e endotélio vivo com resolução submicrométrica.",
+      "papers_marco": [
+        {
+          "titulo": "Noncontact three-dimensional mapping of intracellular hydromechanical properties by Brillouin microscopy",
+          "revista": "Nature Methods",
+          "ano": "2015",
+          "doi": "10.1038/nmeth.3616",
+          "pmid": "26436482"
+        },
+        {
+          "titulo": "Pulsed stimulated Brillouin microscopy enables high-sensitivity mechanical imaging of live and fragile biological specimens",
+          "revista": "Nature Methods",
+          "ano": "2023",
+          "doi": "10.1038/s41592-023-02054-z",
+          "pmid": "37884795"
+        }
+      ],
+      "aplicacao_luchm": "Abre caminho para parcerias com grupos de óptica e fotônica do Instituto de Física da UFRJ/PUC-Rio para medir sem contato mecânico: (1) o enrijecimento ou amolecimento da matriz peritrófica e do epitélio intestinal dissecado vivo de Aedes aegypti pós-repasto HFHS; (2) a transição viscoelástica de acidocalcisomos sob choque osmótico; e (3) a rigidez microvascular em fatias organotípicas cerebrais de camundongos PbA.",
+      "pontos_aprofundamento": [
+        "Qual é a assinatura de deslocamento Brillouin da matriz peritrófica íntegra de Aedes aegypti e Spodoptera frugiperda antes e após exposição a quitinases ou toxinas Bt?",
+        "É possível distinguir variações de viscosidade interna em gotas lipídicas do corpo gorduroso de mosquitos alimentados com sangue controle versus sangue HFHS?",
+        "Que potência laser no infravermelho próximo evita absorção térmica pela hemozoína e melanina em tecidos de vetores e fatias cerebrais infectadas?"
+      ]
+    },
+    {
+      "id": "microscopia-expansao-uexm",
+      "tecnica": "Microscopia de Expansão Ultrarresolutiva (U-ExM & ChromExM)",
+      "icone": "🔭",
+      "o_que_e": "Ampliação física isotrópica de células, protozoários e tecidos em hidrogel intumescível (4x a 16x linear), atingindo resolução efetiva de 15 a 50 nm com marcadores moleculares específicos em microscópios confocais convencionais.",
+      "historia": "Entre a microscopia confocal convencional (limitada pela difração em ~250 nm) e a microscopia eletrônica de transmissão/FIB-SEM (~1-5 nm, porém cega para a identidade molecular sem imunomarcação trabalhosa com ouro), existia um abismo metodológico na rotina dos laboratórios de biologia celular.\n\nA Microscopia de Expansão de Ultraestrutura (U-ExM), refinada por Paul Guichard e Virginie Hamel a partir do conceito original de Boyden, ancorou proteínas nativas preservadas em uma malha densa de acrilamida/acrilato de sódio que expande isotropicamente em água pura após desnaturação branda. Combinada à marcação pan-proteica (NHS-éster, que gera contraste análogo a uma micrografia eletrônica invertida) mais imunofluorescência específica e versões para cromatina (ChromExM), a técnica transformou qualquer confocal padrão em um nanoscópio molecular 3D de baixo custo.",
+      "papers_marco": [
+        {
+          "titulo": "Imaging cellular ultrastructures using expansion microscopy (U-ExM)",
+          "revista": "Nature Methods",
+          "ano": "2019",
+          "doi": "10.1038/s41592-018-0238-1",
+          "pmid": "30559430"
+        },
+        {
+          "titulo": "Chromatin expansion microscopy reveals nanoscale organization of transcription and chromatin",
+          "revista": "Science",
+          "ano": "2023",
+          "doi": "10.1126/science.ade5308",
+          "pmid": "37410825"
+        }
+      ],
+      "aplicacao_luchm": "É provavelmente a técnica de fronteira com melhor relação custo-benefício imediato para implantação direta na bancada do LUCHM/IBCCF/CENABIO: requer apenas reagentes comuns de bancada (acrilamida, acrilato de sódio, bis-acrilamida, NHS-éster fluorescente) e os microscópios confocais já instalados no instituto! Permite resolver em 3D o complexo apical de oocinetos e esporozoítos de Plasmodium, nanodomínios de claudina-5/ZO-1 em capilares cerebrais PbA e sítios de contato entre gotas lipídicas e mitocôndrias em Aedes.",
+      "pontos_aprofundamento": [
+        "Podemos padronizar um POP de U-ExM com marcação pan-proteica por NHS-éster no LUCHM para mapear simultaneamente citoesqueleto subpelicular, roptrias e micronemas em esporozoítos e oocinetos de Plasmodium berghei no confocal do CENABIO?",
+        "A combinação de U-ExM com anticorpos anti-claudina-5 e anti-occludina permite quantificar nanodescontinuidades de junções oclusivas em microvasos isolados de cérebro murino PbA antes de levar amostras ao FIB-SEM?",
+        "Qual protocolo de permeabilização/digestão preserva a isotropia de expansão em tecidos quitinizados ou revestidos por lâmina basal espessa do intestino médio de Aedes aegypti?"
+      ]
+    }
+  ]
+}

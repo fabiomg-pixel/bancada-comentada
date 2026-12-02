@@ -342,6 +342,7 @@ def construir_conexoes_transversais(destaques_recentes, cultural):
 
     usados = set()
     ensaio = (cultural or {}).get("ensaio") or {}
+    rotulo_hl = (cultural or {}).get("rotulo_pauta") or f"Horizonte Lateral ({(cultural or {}).get('edicao', 'Edição Mensal')})"
 
     for rotulo_frente, candidatos in por_frente:
         disp = [a for a in candidatos if a["_id"] not in usados]
@@ -362,7 +363,7 @@ def construir_conexoes_transversais(destaques_recentes, cultural):
             "artigos_ref": [{"id": a["_id"], "rotulo": f"{_rev_curta(a.get('revista'))} · {a['_id']}"} for a in grp],
         }
         if "Horizonte Lateral" in rotulo_frente and ensaio.get("titulo"):
-            eixo_obj["horizonte_lateral"] = "Bioeletricidade & Contactoma (Horizonte Lateral)"
+            eixo_obj["horizonte_lateral"] = rotulo_hl
         eixos.append(eixo_obj)
 
     # Completar até 4 eixos caso alguma frente estivesse vazia
@@ -382,7 +383,7 @@ def construir_conexoes_transversais(destaques_recentes, cultural):
             "artigos_ref": [{"id": a["_id"], "rotulo": f"{_rev_curta(a.get('revista'))} · {a['_id']}"} for a in grp],
         }
         if add_hl:
-            eixo_obj["horizonte_lateral"] = "Bioeletricidade & Contactoma (Horizonte Lateral)"
+            eixo_obj["horizonte_lateral"] = rotulo_hl
         eixos.append(eixo_obj)
 
     return eixos[:4]
