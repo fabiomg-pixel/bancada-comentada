@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Bancada Comentada → Obsidian",
+  "version": "1.0.0",
+  "description": "Captura artigos científicos (PubMed, bioRxiv, Nature, Science, Cell, etc.) e envia simultaneamente para o Obsidian (LUCHM_Brain) e para a aba Importados da Bancada Comentada.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.github.com/*",
+    "https://api.crossref.org/*",
+    "https://eutils.ncbi.nlm.nih.gov/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Enviar artigo para Bancada Comentada + Obsidian",
+    "default_icon": {
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "128": "icon128.png"
+  }
+}

@@ -106,10 +106,10 @@ def sincronizar(arquivo_custom=None, sem_push=False):
 
     if not alvo_ids:
         print("\nℹ️ Nenhuma nova anotação ou artigo catalogado no momento.")
-        # Sincronizar apenas uma vez o Obsidian Vault com a edição vigente
-        vault_sync_script = "/Users/fabiogomes/.gemini/antigravity/scratch/sync_bancada_to_vault.py"
+        # Sincronizar o Obsidian Vault com a edição vigente (apenas essenciais + bookmarks)
+        vault_sync_script = os.path.join(REPO_DIR, "scripts", "sync_obsidian.py")
         if os.path.exists(vault_sync_script):
-            ok_v, out_v, _ = run_cmd(f"python3 {vault_sync_script}")
+            ok_v, out_v, _ = run_cmd(f'"{sys.executable}" "{vault_sync_script}"')
             if ok_v:
                 print(f"   ✅ Obsidian Vault sincronizado: {out_v.splitlines()[-1] if out_v else 'OK'}")
         return
@@ -256,10 +256,10 @@ def sincronizar(arquivo_custom=None, sem_push=False):
 
     # 6. Sincronização com o Obsidian Vault (LUCHM_Brain)
     try:
-        vault_sync_script = "/Users/fabiogomes/.gemini/antigravity/scratch/sync_bancada_to_vault.py"
+        vault_sync_script = os.path.join(REPO_DIR, "scripts", "sync_obsidian.py")
         if os.path.exists(vault_sync_script):
             print("\n6. Sincronizando artigos no Obsidian Vault (LUCHM_Brain)...")
-            ok_v, out_v, err_v = run_cmd(f"python3 {vault_sync_script}")
+            ok_v, out_v, err_v = run_cmd(f'"{sys.executable}" "{vault_sync_script}"')
             if ok_v:
                 print(f"   ✅ Obsidian Vault atualizado: {out_v.splitlines()[-1] if out_v else 'OK'}")
             else:

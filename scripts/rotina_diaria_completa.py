@@ -45,33 +45,38 @@ def executar():
     print(f"🚀 INICIANDO ROTINA DIÁRIA OTIMIZADA DO LUCHM — {hoje}")
     print("=" * 70)
 
-    # PASSO 1: Second Brain & Obsidian
+    # PASSO 1: Second Brain (Logseq legado, se existir)
     sync_script = os.path.join(SCRIPTS_DIR, "sync_lab.py")
+    obsidian_script = os.path.join(SCRIPTS_DIR, "sync_obsidian.py")
     sb_dir = get_second_brain_dir()
     if os.path.exists(sync_script) and sb_dir:
-        print(f"\n[Passo 1/5] Sincronizando marcações com Second Brain ({sb_dir})...")
+        print(f"\n[Passo 1/6] Sincronizando marcações com Second Brain ({sb_dir})...")
         code, _, err = run_step([sys.executable, sync_script])
         if code == 0:
-            print("   ✅ Second Brain & Obsidian sincronizados.")
+            print("   ✅ Second Brain sincronizado.")
         else:
             print(f"   ⚠️ Aviso na sincronização: {err}")
     else:
-        print("\n[Passo 1/5] Ambiente sem Second Brain local: pulando etapa de disco.")
+        print("\n[Passo 1/6] Ambiente sem Second Brain local: pulando etapa Logseq.")
 
     # PASSO 2: Importar janela rolante de 14 dias da captura v6
-    print("\n[Passo 2/5] Importando depósitos da revista do claude.ai (data/captura_v6/, janela 14d)...")
+    print("\n[Passo 2/6] Importando depósitos da revista do claude.ai (data/captura_v6/, janela 14d)...")
     import_script = os.path.join(SCRIPTS_DIR, "importar_v6.py")
     code, out, err = run_step([sys.executable, import_script])
     print("   " + (out or err).replace("\n", "\n   "))
     if code == 10:
         print("\n🛑 Nada novo da v6 desde a última edição: a revista e o podcast permanecem atuais.")
+        if os.path.exists(obsidian_script) and os.path.exists("/Users/fabiogomes/Documents/LUCHM_Brain"):
+            print("\n[Obsidian] Verificando novos bookmarks/essenciais para o LUCHM_Brain...")
+            _, out_o, err_o = run_step([sys.executable, obsidian_script])
+            print("   " + (out_o or err_o or "OK").replace("\n", "\n   "))
         return
     if code != 0:
         print("\n❌ Falha ao importar o depósito da v6.")
         sys.exit(1)
 
     # PASSO 3: Horizonte Lateral
-    print("\n[Passo 3/5] Atualizando dossiê Horizonte Lateral...")
+    print("\n[Passo 3/6] Atualizando dossiê Horizonte Lateral...")
     cultural_script = os.path.join(SCRIPTS_DIR, "gerar_radar_cultural.py")
     if os.path.exists(cultural_script):
         code, _, err = run_step([sys.executable, cultural_script])
@@ -81,7 +86,7 @@ def executar():
             print(f"   ⚠️ Aviso no Horizonte Lateral: {err}")
 
     # PASSO 4: Triagem Híbrida + Enriquecimento Analítico em 5 Blocos
-    print("\n[Passo 4/5] Executando triagem híbrida (v6 + High-Impact + LUCHM) e enriquecimento em 5 blocos...")
+    print("\n[Passo 4/6] Executando triagem híbrida (v6 + High-Impact + LUCHM) e enriquecimento em 5 blocos...")
     reclass_script = os.path.join(SCRIPTS_DIR, "reclassificar.py")
     code, out, err = run_step([sys.executable, reclass_script])
     if code == 0:
@@ -98,8 +103,19 @@ def executar():
         if code != 0 and err:
             print(f"   ⚠️ Aviso no enriquecimento: {err}")
 
-    # PASSO 5: Síntese Neural Contínua + Backup Drive + Retenção MP3
-    print("\n[Passo 5/5] Sintetizando boletim narrado contínuo (25-28 min)...")
+    # PASSO 5: Sincronização Curada e Não-Destrutiva com Obsidian (LUCHM_Brain)
+    if os.path.exists(obsidian_script) and os.path.exists("/Users/fabiogomes/Documents/LUCHM_Brain"):
+        print("\n[Passo 5/6] Sincronizando artigos essenciais e bookmarks com o Obsidian (LUCHM_Brain)...")
+        code, out, err = run_step([sys.executable, obsidian_script])
+        if code == 0:
+            print("   ✅ " + (out or "Obsidian atualizado.").replace("\n", "\n   "))
+        else:
+            print(f"   ⚠️ Aviso no sync Obsidian: {err}")
+    else:
+        print("\n[Passo 5/6] Ambiente sem LUCHM_Brain local: pulando sync Obsidian.")
+
+    # PASSO 6: Síntese Neural Contínua + Backup Drive + Retenção MP3
+    print("\n[Passo 6/6] Sintetizando boletim narrado contínuo (25-28 min)...")
     podcast_script = os.path.join(SCRIPTS_DIR, "gerar_podcast_28min.py")
     code, out, err = run_step([sys.executable, podcast_script])
     if code == 0:

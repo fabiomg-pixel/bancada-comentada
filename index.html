@@ -938,7 +938,7 @@ body { padding-bottom: 78px; }
     metodos: { nome: "métodos", titulo: "métodos e relato", sub: "O que entra direto nos nossos POPs: escores clínicos, qPCR, triagem barata e padrões de relato." },
   };
   const ORDEM_TEMAS = ["cerebro", "vetor", "hospedeiro", "ciclo", "metodos"];
-  const ABAS = [["pauta", "pauta"], ...ORDEM_TEMAS.map((k) => [k, TEMAS[k].nome]), ["fronteira", "horizonte lateral"], ["radar", "radar"], ["painel", "painel"], ["clube", "clube"], ["fila", "minha fila"]];
+  const ABAS = [["pauta", "pauta"], ...ORDEM_TEMAS.map((k) => [k, TEMAS[k].nome]), ["fronteira", "horizonte lateral"], ["radar", "radar"], ["importados", "importados"], ["painel", "painel"], ["clube", "clube"], ["fila", "minha fila"]];
   const ESTADOS = { ok: ["ok", "●"], atencao: ["atenção", "▲"], critico: ["crítico", "■"], neutro: ["sem meta", "–"] };
   // Ciclo de vida: tudo o que o radar traz circula duas semanas nas abas de tema; depois vai para o
   // vault (se importa) ou é apagado. "Importa" = alta importância, ou alguém do grupo avaliou.
@@ -955,7 +955,7 @@ body { padding-bottom: 78px; }
     selDia: null, meusSinais: {}, verTudoDia: false,
     lendo: null, texto: {}, meta: {}, anotMinhas: {}, anotTodas: [], pergunta: "", resposta: "", perguntando: false,
     radarCultural: null, selEdicaoFronteira: null,
-    catalogoTodos: [], meuCatalogo: {}, diaTema: {}, verTudoTema: {},
+    catalogoTodos: [], meuCatalogo: {}, diaTema: {}, verTudoTema: {}, importados: [],
     estado: { marcas: {}, fichas: {} }, triagem: {},
     carregou: {}, aba: "pauta", rasc: null, msg: "",
   };
@@ -2292,10 +2292,14 @@ body { padding-bottom: 78px; }
     const itens = { ...(S.meuCatalogo || {}) };
     if (itens[id]) delete itens[id]; else itens[id] = { em: new Date().toISOString() };
     S.meuCatalogo = itens;
+    const idxCat = S.catalogoTodos.findIndex((c) => c._id === S.uid);
+    if (idxCat >= 0) S.catalogoTodos[idxCat] = { _id: S.uid, itens, atualizado: new Date().toISOString() };
+    else S.catalogoTodos.push({ _id: S.uid, itens, atualizado: new Date().toISOString() });
     render(); renderLeitor();
     gravando = gravando
       .then(() => S.db.doc(`catalogo/${S.uid}`).set({ itens, atualizado: new Date().toISOString() }))
       .then(() => gravarSinal(id, itens[id] ? "catalogo" : ""))
+      .then(() => { if (typeof agendarAutoSyncGitHub === "function") agendarAutoSyncGitHub(); })
       .catch(() => { S.msg = "Não consegui salvar no catálogo. Tente de novo."; render(); });
   }
   function botaoCatalogo(id, compacto) {
@@ -2508,6 +2512,7 @@ body { padding-bottom: 78px; }
     gravando = gravando
       .then(() => S.db.doc(`anotacoes/${S.uid}`).set({ porArtigo: novo, atualizado: new Date().toISOString() }))
       .then(() => gravarSinal(artigoId, "ficha"))
+      .then(() => { if (typeof agendarAutoSyncGitHub === "function") agendarAutoSyncGitHub(); })
       .catch(() => { S.msg = "Não consegui salvar a marcação. Tente de novo."; render(); });
   }
   function apagarAnotacao(artigoId, em) {
@@ -2805,12 +2810,102 @@ body { padding-bottom: 78px; }
       h("div", { class: "lt-corpo", "data-tema": str(a.tema) }, blocoTextoLeitor(a), blocoLadoLeitor(a)));
   }
 
+  /* ---------- Importados (Extensão Chrome/Dia -> Bancada + Obsidian) ---------- */
+  async function removerImportado(id) {
+    const token = (localStorage.getItem("bancada_gh_token") || "").trim();
+    S.importados = S.importados.filter((a) => str(a._id || a.doi || a.pmid || a.url) !== str(id));
+    render();
+    if (!token) {
+      S.msg = "Removido localmente. Configure o Token GitHub em Sync para persistir no repositório.";
+      render();
+      return;
+    }
+    const url = "https://api.github.com/repos/fabiomg-pixel/bancada-comentada/contents/data/importados.json";
+    try {
+      const getRes = await fetch(url, { headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github.v3+json" } });
+      let sha = null;
+      let remote = { artigos: [] };
+      if (getRes.ok) {
+        const gj = await getRes.json();
+        sha = gj.sha;
+        try { remote = JSON.parse(decodeURIComponent(escape(atob(gj.content)))); } catch(e) {}
+      }
+      remote.artigos = (remote.artigos || []).filter((a) => str(a._id || a.doi || a.pmid || a.url) !== str(id));
+      remote.atualizado_em = new Date().toISOString();
+      const body = {
+        message: `chore(importados): remover artigo ${id} [skip ci]`,
+        content: btoa(unescape(encodeURIComponent(JSON.stringify(remote, null, 2)))),
+        branch: "main",
+        ...(sha ? { sha } : {}),
+      };
+      const putRes = await fetch(url, {
+        method: "PUT",
+        headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github.v3+json", "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      if (putRes.ok) {
+        S.msg = "☁️ Artigo removido de data/importados.json.";
+        render();
+      }
+    } catch(e) {
+      console.warn("Erro ao remover importado:", e);
+    }
+  }
+
+  function blocoImportados() {
+    const lista = [...(S.importados || [])].sort((a, b) => str(b.importado_em).localeCompare(str(a.importado_em)));
+    const cab = h("section", { class: "sec" },
+      h("div", { class: "sec-h" },
+        h("div", null,
+          h("span", { class: "kicker" }, "captura direta · extensão chrome / dia"),
+          h("h2", null, `Artigos Importados (${lista.length})`),
+          h("p", { class: "sub" }, "Artigos enviados pela extensão do navegador. Todos entram automaticamente no Obsidian (LUCHM_Brain/02_Fontes/Papers) e ficam reunidos aqui.")
+        )
+      )
+    );
+    if (!lista.length) {
+      return [cab, h("section", { class: "sec" },
+        h("div", { class: "card", style: "padding:22px; border:1px dashed var(--rule);" },
+          h("p", { style: "margin:0 0 8px; font-weight:600;" }, "Nenhum artigo importado ainda."),
+          h("p", { style: "margin:0; color:var(--ink-2); font-size:14px;" },
+            "Instale a pasta extension/ no Dia (chrome://extensions → Modo do desenvolvedor → Carregar sem compactação), abra qualquer artigo no PubMed, bioRxiv, Nature, Science ou Cell e clique no ícone da Bancada Comentada.")
+        )
+      )];
+    }
+    const cards = lista.map((a) => {
+      const aid = str(a._id || a.pmid || a.doi || a.url);
+      const linkOrig = safeUrl(a.url) || (a.doi ? `https://doi.org/${a.doi}` : a.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/` : null);
+      const blocos = a.resumo_blocos || null;
+      return h("article", { class: "art", style: "border-left:3px solid var(--ocre-f); padding-left:14px; margin-bottom:18px;" },
+        h("div", { style: "display:flex; justify-content:space-between; gap:10px; align-items:flex-start; flex-wrap:wrap;" },
+          h("div", { style: "font:500 11px var(--f-mono); text-transform:uppercase; color:var(--ink-2);" },
+            [a.programa || "Importação Direta", a.revista, a.ano, a.importado_em ? `importado em ${str(a.importado_em).slice(0, 10)}` : ""].filter(Boolean).join(" · ")
+          ),
+          h("div", { style: "display:flex; gap:6px; align-items:center;" },
+            linkOrig ? h("a", { class: "mk", href: linkOrig, target: "_blank", rel: "noopener noreferrer" }, "Abrir original ↗") : null,
+            h("button", { class: "mk", type: "button", onclick: () => removerImportado(aid), title: "Remover dos importados" }, "Remover")
+          )
+        ),
+        h("h3", { style: "margin:6px 0 4px;" }, linkOrig ? h("a", { href: linkOrig, target: "_blank", rel: "noopener noreferrer" }, str(a.titulo || "Sem título")) : str(a.titulo || "Sem título")),
+        a.autores ? h("p", { style: "margin:0 0 8px; font-size:13px; color:var(--ink-2);" }, str(a.autores)) : null,
+        (a.doi || a.pmid) ? h("p", { style: "margin:0 0 8px; font:500 12px var(--f-mono); color:var(--ink-2);" },
+          [a.pmid ? `PMID: ${a.pmid}` : "", a.doi ? `DOI: ${a.doi}` : ""].filter(Boolean).join("  |  ")
+        ) : null,
+        a.nota ? h("p", { style: "margin:8px 0; padding:8px 10px; background:var(--paper-2, rgba(0,0,0,.04)); border-radius:4px; font-size:14px;" }, h("b", null, "Nota rápida: "), str(a.nota)) : null,
+        blocos && blocos.implicacoes ? h("p", { style: "margin:8px 0; font-size:14px;" }, h("b", null, "Implicações LUCHM: "), str(blocos.implicacoes)) : null,
+        a.resumo ? h("p", { style: "margin:8px 0 0; font-size:14px; line-height:1.55;" }, str(a.resumo)) : null
+      );
+    });
+    return [cab, h("section", { class: "sec" }, ...cards)];
+  }
+
   /* ---------- render ---------- */
   function renderAbas() {
     const w = document.getElementById("abas");
     w.replaceChildren(...ABAS.map(([k, rot]) => {
       const n = k === "pauta" ? 0 : (k === "fronteira" || k === "cultural") ? (S.radarCultural ? "revista" : 0) : k === "clube" ? S.sessoes.filter((s) => !str(s.apresentador) && str(s.data) >= new Date().toISOString().slice(0, 10)).length
         : k === "fila" ? S.artigos.filter((a) => marcaDe(a._id) === "quero").length
+        : k === "importados" ? S.importados.length
         : k === "radar" ? S.artigos.filter((a) => diaDe(a) === diaAtual()).length
         : k === "painel" ? S.indicadores.filter((i) => str(i.estado) === "critico").length
         : doTema(k).filter((a) => a.prioridade === "essencial" && marcaDe(a._id) !== "lido").length;
@@ -2831,6 +2926,7 @@ body { padding-bottom: 78px; }
     const p = S.pauta;
     document.getElementById("edline").textContent = S.aba === "pauta" && p ? `Semana de ${periodo(p.inicio, p.fim)}`
       : (S.aba === "fronteira" || S.aba === "cultural") ? `Horizonte Lateral · ${(fronteiraAtual() || {}).edicao || "Revista Mensal"}` : S.aba === "clube" ? "Clube de leitura" : S.aba === "fila" ? "Sua fila"
+      : S.aba === "importados" ? `Artigos Importados · ${S.importados.length} salvos`
       : S.aba === "radar" ? "Radar diário" : S.aba === "painel" ? "Painel do laboratório"
       : `Tema: ${TEMAS[S.aba] ? TEMAS[S.aba].nome : S.aba}`;
     const quem = document.getElementById("quem");
@@ -2838,6 +2934,7 @@ body { padding-bottom: 78px; }
     const main = document.getElementById("main");
     const y = window.scrollY;
     const partes = S.aba === "pauta" ? blocoPauta() : S.aba === "clube" ? blocoClube() : S.aba === "fila" ? blocoFila()
+      : S.aba === "importados" ? blocoImportados()
       : (S.aba === "fronteira" || S.aba === "cultural") ? blocoFronteira()
       : S.aba === "radar" ? blocoRadar() : S.aba === "painel" ? blocoPainel() : blocoTema(S.aba);
     main.replaceChildren(...partes.filter(Boolean));
@@ -2855,19 +2952,131 @@ body { padding-bottom: 78px; }
   }
 
   /* ---------- Engine de Sincronização e Perfis (GitHub Pages) ---------- */
+  function _readLocalWithFallback(prefix, uid) {
+    const raw = localStorage.getItem(`${prefix}_${uid}`) || localStorage.getItem(`${prefix}_fabio`);
+    if (!raw) return null;
+    try { return JSON.parse(raw); } catch(e) { return null; }
+  }
+
   function getLocalSyncData() {
     let sinais = {}, catalogo = [], anotacoes = [], leitura = {};
     try {
-      const s = localStorage.getItem(`bancada_sinais_${S.uid}`);
-      if (s) sinais[S.uid] = JSON.parse(s);
-      const c = localStorage.getItem(`bancada_catalogo_${S.uid}`);
-      if (c) catalogo.push({ _id: S.uid, ...JSON.parse(c) });
-      const a = localStorage.getItem(`bancada_anotacoes_${S.uid}`);
-      if (a) anotacoes.push({ _id: S.uid, ...JSON.parse(a) });
-      const l = localStorage.getItem(`bancada_leitura_${S.uid}`);
+      const s = _readLocalWithFallback("bancada_sinais", S.uid);
+      if (s) sinais[S.uid] = s.itens ? s : { itens: s, atualizado: new Date().toISOString() };
+      const c = _readLocalWithFallback("bancada_catalogo", S.uid);
+      if (c) catalogo.push({ _id: S.uid, itens: c.itens || {}, atualizado: c.atualizado || new Date().toISOString() });
+      const a = _readLocalWithFallback("bancada_anotacoes", S.uid);
+      if (a) anotacoes.push({ _id: S.uid, porArtigo: a.porArtigo || {}, atualizado: a.atualizado || new Date().toISOString() });
+      const l = localStorage.getItem(`bancada_leitura_${S.uid}`) || localStorage.getItem("bancada_leitura_fabio-luchm");
       if (l) leitura = JSON.parse(l);
     } catch(e) {}
     return { sinais, catalogo, anotacoes, leitura, atualizado_em: new Date().toISOString() };
+  }
+
+  let _autoSyncTimer = null;
+  let _autoSyncInFlight = false;
+
+  async function pushInteracoesToGitHub(token, { silent = false, showStatus = null } = {}) {
+    if (!token) return { ok: false, reason: "no_token" };
+    if (_autoSyncInFlight) return { ok: false, reason: "in_flight" };
+    _autoSyncInFlight = true;
+    const owner = "fabiomg-pixel";
+    const repo = "bancada-comentada";
+    const path = "data/interacoes.json";
+    const url = `https://api.github.com/repos/${owner}/${repo}/contents/${path}`;
+    try {
+      let sha = null;
+      let remoteData = { sinais: {}, catalogo: [], anotacoes: [] };
+      const getRes = await fetch(url, {
+        headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github.v3+json" }
+      });
+      if (getRes.ok) {
+        const getJson = await getRes.json();
+        sha = getJson.sha;
+        try {
+          const decoded = decodeURIComponent(escape(atob(getJson.content)));
+          remoteData = JSON.parse(decoded);
+        } catch(e) {}
+      }
+
+      const local = getLocalSyncData();
+      remoteData.sinais = remoteData.sinais || {};
+      for (const u in local.sinais) {
+        remoteData.sinais[u] = {
+          itens: { ...(local.sinais[u]?.itens || {}) },
+          atualizado: new Date().toISOString()
+        };
+      }
+
+      remoteData.catalogo = remoteData.catalogo || [];
+      for (const lc of local.catalogo) {
+        const idx = remoteData.catalogo.findIndex(rc => rc._id === lc._id);
+        const entry = { _id: lc._id, itens: { ...(lc.itens || {}) }, atualizado: new Date().toISOString() };
+        if (idx >= 0) remoteData.catalogo[idx] = entry;
+        else remoteData.catalogo.push(entry);
+      }
+
+      remoteData.anotacoes = remoteData.anotacoes || [];
+      for (const la of local.anotacoes) {
+        const idx = remoteData.anotacoes.findIndex(ra => ra._id === la._id);
+        if (idx >= 0) {
+          const mergedPorArtigo = { ...(remoteData.anotacoes[idx].porArtigo || {}) };
+          for (const p in la.porArtigo || {}) mergedPorArtigo[p] = la.porArtigo[p];
+          remoteData.anotacoes[idx] = { _id: la._id, porArtigo: mergedPorArtigo, atualizado: new Date().toISOString() };
+        } else {
+          remoteData.anotacoes.push(la);
+        }
+      }
+      remoteData.atualizado_em = new Date().toISOString();
+      remoteData.origem = "bancada-comentada-gh-pages";
+
+      const updatedJsonStr = JSON.stringify(remoteData, null, 2);
+      const encodedContent = btoa(unescape(encodeURIComponent(updatedJsonStr)));
+      const putBody = {
+        message: `chore(sync): interacoes e bookmarks [${S.uid}] [skip ci]`,
+        content: encodedContent,
+        branch: "main"
+      };
+      if (sha) putBody.sha = sha;
+
+      const putRes = await fetch(url, {
+        method: "PUT",
+        headers: {
+          Authorization: `Bearer ${token}`,
+          Accept: "application/vnd.github.v3+json",
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(putBody)
+      });
+      if (!putRes.ok) {
+        const errBody = await putRes.text();
+        throw new Error(`GitHub API error ${putRes.status}: ${errBody}`);
+      }
+      if (showStatus) showStatus("✅ Sincronizado com sucesso no repositório do Lab!", "ok");
+      if (silent) {
+        S.msg = "☁️ Bookmark sincronizado no GitHub (pronto para o Obsidian).";
+        render();
+        setTimeout(() => { if (S.msg && S.msg.startsWith("☁️")) { S.msg = ""; render(); } }, 3500);
+      }
+      updateSyncBadge();
+      return { ok: true };
+    } catch(err) {
+      if (showStatus) showStatus("❌ Erro na sincronização: " + err.message, "err");
+      console.warn("Auto-sync GitHub falhou:", err);
+      return { ok: false, error: err };
+    } finally {
+      _autoSyncInFlight = false;
+    }
+  }
+
+  function agendarAutoSyncGitHub() {
+    updateSyncBadge();
+    const token = (localStorage.getItem("bancada_gh_token") || "").trim();
+    if (!token) return;
+    if (_autoSyncTimer) clearTimeout(_autoSyncTimer);
+    _autoSyncTimer = setTimeout(() => {
+      pushInteracoesToGitHub(token, { silent: true });
+    }, 2500);
   }
 
   function updateSyncBadge() {
@@ -2940,6 +3149,44 @@ body { padding-bottom: 78px; }
       const savedToken = localStorage.getItem("bancada_gh_token");
       if (savedToken && tokenInput) tokenInput.value = savedToken;
     } catch(e) {}
+
+    // Hidratar bookmarks/anotações remotos de data/interacoes.json em background
+    fetch(`data/interacoes.json?t=${Date.now()}`)
+      .then(r => r.ok ? r.json() : null)
+      .then(remote => {
+        if (!remote || typeof remote !== "object") return;
+        let mudou = false;
+        for (const rc of (remote.catalogo || [])) {
+          if (rc._id === S.uid && rc.itens) {
+            const atual = { ...(S.meuCatalogo || {}) };
+            for (const [aid, meta] of Object.entries(rc.itens)) {
+              if (!atual[aid]) { atual[aid] = meta; mudou = true; }
+            }
+            if (mudou) {
+              S.meuCatalogo = atual;
+              const payload = { itens: atual, atualizado: remote.atualizado_em || new Date().toISOString() };
+              localStorage.setItem(`bancada_catalogo_${S.uid}`, JSON.stringify(payload));
+              localStorage.setItem("bancada_catalogo_fabio", JSON.stringify(payload));
+              const idx = S.catalogoTodos.findIndex(c => c._id === S.uid);
+              if (idx >= 0) S.catalogoTodos[idx] = { _id: S.uid, ...payload };
+              else S.catalogoTodos.push({ _id: S.uid, ...payload });
+            }
+          }
+        }
+        if (mudou) { render(); updateSyncBadge(); }
+      })
+      .catch(() => {});
+
+    // Carregar artigos importados pela extensão Chrome/Dia (data/importados.json)
+    fetch(`data/importados.json?t=${Date.now()}`)
+      .then(r => r.ok ? r.json() : null)
+      .then(imp => {
+        if (imp && Array.isArray(imp.artigos)) {
+          S.importados = imp.artigos;
+          render();
+        }
+      })
+      .catch(() => {});
 
     if (btnSyncOpen && dlgSync) {
       btnSyncOpen.addEventListener("click", () => {
@@ -3039,97 +3286,7 @@ body { padding-bottom: 78px; }
         }
         localStorage.setItem("bancada_gh_token", token);
         showStatus("⏳ Conectando ao GitHub...", "ok");
-
-        const owner = "fabiomg-pixel";
-        const repo = "bancada-comentada";
-        const path = "data/interacoes.json";
-        const url = `https://api.github.com/repos/${owner}/${repo}/contents/${path}`;
-
-        try {
-          // 1. Obter arquivo atual do GitHub para pegar SHA e mesclar
-          let sha = null;
-          let remoteData = { sinais: {}, catalogo: [], anotacoes: [] };
-          const getRes = await fetch(url, {
-            headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github.v3+json" }
-          });
-          if (getRes.ok) {
-            const getJson = await getRes.json();
-            sha = getJson.sha;
-            try {
-              const decoded = decodeURIComponent(escape(atob(getJson.content)));
-              remoteData = JSON.parse(decoded);
-            } catch(e) {}
-          }
-
-          // 2. Mesclar dados locais com remotos
-          const local = getLocalSyncData();
-          remoteData.sinais = remoteData.sinais || {};
-          for (const u in local.sinais) {
-            remoteData.sinais[u] = {
-              itens: { ...(remoteData.sinais[u]?.itens || {}), ...(local.sinais[u]?.itens || {}) },
-              atualizado: new Date().toISOString()
-            };
-          }
-
-          remoteData.catalogo = remoteData.catalogo || [];
-          for (const lc of local.catalogo) {
-            const idx = remoteData.catalogo.findIndex(rc => rc._id === lc._id);
-            if (idx >= 0) {
-              remoteData.catalogo[idx] = {
-                _id: lc._id,
-                itens: { ...(remoteData.catalogo[idx]?.itens || {}), ...(lc.itens || {}) },
-                atualizado: new Date().toISOString()
-              };
-            } else {
-              remoteData.catalogo.push(lc);
-            }
-          }
-
-          remoteData.anotacoes = remoteData.anotacoes || [];
-          for (const la of local.anotacoes) {
-            const idx = remoteData.anotacoes.findIndex(ra => ra._id === la._id);
-            if (idx >= 0) {
-              const mergedPorArtigo = { ...(remoteData.anotacoes[idx].porArtigo || {}) };
-              for (const p in la.porArtigo || {}) {
-                mergedPorArtigo[p] = la.porArtigo[p];
-              }
-              remoteData.anotacoes[idx] = { _id: la._id, porArtigo: mergedPorArtigo };
-            } else {
-              remoteData.anotacoes.push(la);
-            }
-          }
-          remoteData.atualizado_em = new Date().toISOString();
-
-          // 3. Fazer PUT com novo conteúdo
-          const updatedJsonStr = JSON.stringify(remoteData, null, 2);
-          const encodedContent = btoa(unescape(encodeURIComponent(updatedJsonStr)));
-          const putBody = {
-            message: `Bancada Comentada: sincronização de interações [${S.uid}]`,
-            content: encodedContent,
-            branch: "main"
-          };
-          if (sha) putBody.sha = sha;
-
-          const putRes = await fetch(url, {
-            method: "PUT",
-            headers: {
-              Authorization: `Bearer ${token}`,
-              Accept: "application/vnd.github.v3+json",
-              "Content-Type": "application/json"
-            },
-            body: JSON.stringify(putBody)
-          });
-
-          if (!putRes.ok) {
-            const errBody = await putRes.text();
-            throw new Error(`GitHub API error ${putRes.status}: ${errBody}`);
-          }
-
-          showStatus("✅ Sincronizado com sucesso no repositório do Lab!", "ok");
-          updateSyncBadge();
-        } catch(err) {
-          showStatus("❌ Erro na sincronização: " + err.message, "err");
-        }
+        await pushInteracoesToGitHub(token, { silent: false, showStatus });
       });
     }
 
@@ -3226,12 +3383,22 @@ body { padding-bottom: 78px; }
     }
     if (data.radar_cultural) S.radarCultural = data.radar_cultural;
     try {
-      const savedSinais = localStorage.getItem("bancada_sinais_fabio");
-      if (savedSinais) data.sinais = { "fabio-luchm": JSON.parse(savedSinais) };
-      const savedCatalogo = localStorage.getItem("bancada_catalogo_fabio");
-      if (savedCatalogo) data.catalogo = [{ _id: "fabio-luchm", ...JSON.parse(savedCatalogo) }];
-      const savedAnotacoes = localStorage.getItem("bancada_anotacoes_fabio");
-      if (savedAnotacoes) data.anotacoes = [{ _id: "fabio-luchm", ...JSON.parse(savedAnotacoes) }];
+      const uid = localStorage.getItem("bancada_current_uid") || "fabio-luchm";
+      const savedSinais = localStorage.getItem(`bancada_sinais_${uid}`) || localStorage.getItem("bancada_sinais_fabio");
+      if (savedSinais) {
+        const parsedS = JSON.parse(savedSinais);
+        data.sinais = { [uid]: parsedS.itens ? parsedS : { itens: parsedS } };
+      }
+      const savedCatalogo = localStorage.getItem(`bancada_catalogo_${uid}`) || localStorage.getItem("bancada_catalogo_fabio");
+      if (savedCatalogo) {
+        const parsedC = JSON.parse(savedCatalogo);
+        data.catalogo = [{ _id: uid, itens: parsedC.itens || {}, atualizado: parsedC.atualizado || "" }];
+      }
+      const savedAnotacoes = localStorage.getItem(`bancada_anotacoes_${uid}`) || localStorage.getItem("bancada_anotacoes_fabio");
+      if (savedAnotacoes) {
+        const parsedA = JSON.parse(savedAnotacoes);
+        data.anotacoes = [{ _id: uid, porArtigo: parsedA.porArtigo || {}, atualizado: parsedA.atualizado || "" }];
+      }
     } catch(e) {}
 
     return {
@@ -3262,7 +3429,10 @@ body { padding-bottom: 78px; }
               target = data.sinais?.[parts[1]] || { itens: {} };
               try {
                 const s = localStorage.getItem(`bancada_sinais_${parts[1]}`) || localStorage.getItem("bancada_sinais_fabio");
-                if (s) target = { itens: JSON.parse(s) };
+                if (s) {
+                  const parsedS = JSON.parse(s);
+                  target = parsedS && parsedS.itens ? parsedS : { itens: parsedS || {} };
+                }
               } catch(e) {}
             } else if (parts[0] === "catalogo") {
               target = (data.catalogo || []).find(c => c._id === parts[1]) || { itens: {} };
@@ -3292,21 +3462,28 @@ body { padding-bottom: 78px; }
               data.sinais = data.sinais || {};
               data.sinais[parts[1]] = val;
               try {
-                localStorage.setItem(`bancada_sinais_${parts[1]}`, JSON.stringify(val.itens || val));
-                localStorage.setItem("bancada_sinais_fabio", JSON.stringify(val.itens || val));
+                const payloadS = val && val.itens ? val : { itens: val || {}, atualizado: new Date().toISOString() };
+                localStorage.setItem(`bancada_sinais_${parts[1]}`, JSON.stringify(payloadS));
+                localStorage.setItem("bancada_sinais_fabio", JSON.stringify(payloadS));
               } catch(e) {}
             } else if (parts[0] === "catalogo") {
               let cat = (data.catalogo = data.catalogo || []);
               let idx = cat.findIndex(c => c._id === parts[1]);
               if (idx >= 0) cat[idx] = { _id: parts[1], ...val };
               else cat.push({ _id: parts[1], ...val });
-              try { localStorage.setItem("bancada_catalogo_fabio", JSON.stringify(val)); } catch(e) {}
+              try {
+                localStorage.setItem(`bancada_catalogo_${parts[1]}`, JSON.stringify(val));
+                localStorage.setItem("bancada_catalogo_fabio", JSON.stringify(val));
+              } catch(e) {}
             } else if (parts[0] === "anotacoes") {
               let ans = (data.anotacoes = data.anotacoes || []);
               let idx = ans.findIndex(a => a._id === parts[1]);
               if (idx >= 0) ans[idx] = { _id: parts[1], ...val };
               else ans.push({ _id: parts[1], ...val });
-              try { localStorage.setItem("bancada_anotacoes_fabio", JSON.stringify(val)); } catch(e) {}
+              try {
+                localStorage.setItem(`bancada_anotacoes_${parts[1]}`, JSON.stringify(val));
+                localStorage.setItem("bancada_anotacoes_fabio", JSON.stringify(val));
+              } catch(e) {}
             } else if (parts[0] === "data" && parts[1] === "users" && parts[3] === "leitura") {
               const uid = parts[2];
               data.leitura = data.leitura || {};

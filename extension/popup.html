@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bancada Comentada → Obsidian</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div>
+      <div class="kicker">LUCHM · IBCCF · UFRJ</div>
+      <h1>Bancada → Obsidian</h1>
+    </div>
+    <button id="btn-cfg" class="icon-btn" type="button" title="Configurações (GitHub Token e Vault)">⚙️</button>
+  </header>
+
+  <section id="cfg-panel" class="cfg hidden">
+    <label>
+      GitHub Token (escopo <code>repo</code>)
+      <input type="password" id="cfg-token" placeholder="ghp_... ou github_pat_..." />
+    </label>
+    <label>
+      Nome do Vault no Obsidian
+      <input type="text" id="cfg-vault" value="LUCHM_Brain" />
+    </label>
+    <div class="row">
+      <button id="btn-save-cfg" type="button" class="btn-secondary">Salvar configurações</button>
+      <span id="cfg-status" class="muted"></span>
+    </div>
+  </section>
+
+  <main class="form">
+    <div id="detect-banner" class="banner">Extraindo metadados da página…</div>
+
+    <label>
+      Título
+      <input type="text" id="f-titulo" placeholder="Título do artigo" />
+    </label>
+
+    <div class="grid2">
+      <label>
+        Autores
+        <input type="text" id="f-autores" placeholder="Sobrenome A, ..." />
+      </label>
+      <label>
+        Periódico / Ano
+        <div class="inline">
+          <input type="text" id="f-revista" placeholder="Periódico" />
+          <input type="text" id="f-ano" placeholder="2026" class="w-ano" />
+        </div>
+      </label>
+    </div>
+
+    <div class="grid2">
+      <label>
+        DOI
+        <input type="text" id="f-doi" placeholder="10.xxxx/..." />
+      </label>
+      <label>
+        PMID
+        <input type="text" id="f-pmid" placeholder="Opcional" />
+      </label>
+    </div>
+
+    <label>
+      Programa LUCHM
+      <select id="f-programa">
+        <option value="Repasto Sanguíneo HFHS & Metabolismo do Vetor">Repasto Sanguíneo HFHS & Metabolismo do Vetor</option>
+        <option value="Imunidade de Vetores & RNAi">Imunidade de Vetores & RNAi</option>
+        <option value="Biologia Celular de Plasmodium & Bloqueio de Transmissão">Biologia Celular de Plasmodium & Bloqueio de Transmissão</option>
+        <option value="Microscopia Eletrônica de Volume & Bioimagem">Microscopia Eletrônica de Volume & Bioimagem</option>
+        <option value="Malária Cerebral & Neuroinflamação">Malária Cerebral & Neuroinflamação</option>
+        <option value="Controle de Pragas & Bioinseticidas">Controle de Pragas & Bioinseticidas</option>
+        <option value="Polifosfato Inorgânico & Acidocalcisomas">Polifosfato Inorgânico & Acidocalcisomas</option>
+        <option value="Neurobiologia, Neuropeptídeos & Eixo Intestino-Cérebro">Neurobiologia, Neuropeptídeos & Eixo Intestino-Cérebro</option>
+        <option value="Imunometabolismo & Reprogramação Celular">Imunometabolismo & Reprogramação Celular</option>
+        <option value="Vigilância Bibliográfica Geral" selected>Vigilância Bibliográfica Geral</option>
+      </select>
+    </label>
+
+    <label>
+      Nota rápida / por que chamou atenção (opcional)
+      <textarea id="f-nota" rows="2" placeholder="Ex.: protocolo útil para experimento de lipídios ou hipótese para discutir no clube..."></textarea>
+    </label>
+
+    <label>
+      Resumo / Abstract
+      <textarea id="f-resumo" rows="3" placeholder="Preenchido automaticamente quando disponível"></textarea>
+    </label>
+
+    <div class="checks">
+      <label class="chk">
+        <input type="checkbox" id="chk-bancada" checked />
+        <span>Enviar para <b>Bancada Comentada</b> (aba Importados)</span>
+      </label>
+      <label class="chk">
+        <input type="checkbox" id="chk-obsidian" checked />
+        <span>Criar nota imediata no <b>Obsidian</b> (<code>02_Fontes/Papers</code>)</span>
+      </label>
+    </div>
+
+    <button id="btn-enviar" type="button" class="btn-primary">Salvar artigo</button>
+    <div id="status-msg" class="status hidden"></div>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
