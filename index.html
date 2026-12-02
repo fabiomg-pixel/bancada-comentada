@@ -2893,7 +2893,7 @@ body { padding-bottom: 78px; }
         ) : null,
         a.nota ? h("p", { style: "margin:8px 0; padding:8px 10px; background:var(--paper-2, rgba(0,0,0,.04)); border-radius:4px; font-size:14px;" }, h("b", null, "Nota rápida: "), str(a.nota)) : null,
         blocos && blocos.implicacoes ? h("p", { style: "margin:8px 0; font-size:14px;" }, h("b", null, "Implicações LUCHM: "), str(blocos.implicacoes)) : null,
-        a.resumo ? h("p", { style: "margin:8px 0 0; font-size:14px; line-height:1.55;" }, str(a.resumo)) : null
+        a.resumo ? h("p", { style: "margin:8px 0 0; font-size:14px; line-height:1.55; white-space:pre-line;" }, str(a.resumo).replace(/<h[1-6][^>]*>\s*/gi, "\n").replace(/\s*<\/h[1-6]>/gi, ": ").replace(/<\/p>\s*/gi, "\n").replace(/<[^>]+>/g, " ").replace(/[ \t]+/g, " ").trim()) : null
       );
     });
     return [cab, h("section", { class: "sec" }, ...cards)];

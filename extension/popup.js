@@ -85,6 +85,17 @@ function extractPageMetadata() {
     getMeta(["citation_abstract", "description", "og:description"]) ||
     (document.querySelector("#eng-abstract, .abstract-content, [id*='abstract' i] p")?.innerText || "").trim();
 
+  // Converter eventuais tags HTML (ex.: The Lancet citation_abstract) para texto limpo
+  if (/<[^>]+>/.test(resumo)) {
+    resumo = resumo
+      .replace(/<h[1-6][^>]*>\s*/gi, "\n**")
+      .replace(/\s*<\/h[1-6]>/gi, ":** ")
+      .replace(/<\/p>\s*/gi, "\n\n")
+      .replace(/<br\s*\/?>/gi, "\n")
+      .replace(/<[^>]+>/g, " ")
+      .replace(/[ \t]+/g, " ")
+      .replace(/\n{3,}/g, "\n\n");
+  }
   // Limpar prefixo "Abstract" comum no PubMed
   resumo = resumo.replace(/^abstract\s*[:.-]?\s*/i, "").trim();
 
@@ -139,7 +150,19 @@ async function enrichFromPubMed(pmid) {
 }
 
 function buildObsidianMarkdown(art) {
-  const mocs = PROGRAMA_TO_MOC[art.programa] || ["[[MOC_03_Epidemiologia_de_Precisao]]"];
+  const mocs = [...(PROGRAMA_TO_MOC[art.programa] || ["[[MOC_03_Epidemiologia_de_Precisao]]"])];
+  const blob = `${art.titulo || ""} ${art.resumo || ""}`.toLowerCase();
+  if (/(dengue|arbovir|zika|chikungunya)/.test(blob)) {
+    for (const m of ["[[MOC_03_Epidemiologia_de_Precisao]]", "[[MOC_06_Xenovigilancia]]"]) {
+      if (!mocs.includes(m)) mocs.push(m);
+    }
+  }
+  const hipoteses = /(dengue|arbovir|zika|chikungunya|burden|suitability)/.test(blob)
+    ? ["[[Plano_Cientifico_Missing_Case_Epidemiologia]]"]
+    : ["[[...]]"];
+  const experimentos = /(dengue|arbovir|zika|chikungunya|burden|suitability)/.test(blob)
+    ? ["[[BRT_Training_Validation_Report_Epidemiologia]]", "[[2026-06-30_Guia_Xenovigilancia_Rio_Portos]]", "[[MOC_Zotero_Wolbachia_BRT]]"]
+    : ["[[...]]"];
   const pmid = sanitizeFilename(art.pmid || art._id || "importado");
   const primeiroAutor = sanitizeFilename((art.autores || "Autor").split(",")[0].split(" ")[0]);
   const pmidLink = /^\d+$/.test(art.pmid || "") ? `[${art.pmid}](https://pubmed.ncbi.nlm.nih.gov/${art.pmid}/)` : (art.pmid || "—");
@@ -194,8 +217,8 @@ function buildObsidianMarkdown(art) {
     "",
     "## 🔗 Conexões com o LUCHM",
     `- **Programas:** ${mocs.join(", ")}`,
-    "- **Hipóteses em Teste:** [[...]]",
-    "- **Experimentos Relacionados:** [[...]]",
+    `- **Hipóteses / Projetos:** ${hipoteses.join(", ")}`,
+    `- **Experimentos / Análises:** ${experimentos.join(", ")}`,
     "",
     "## 📝 Notas Pessoais",
     ""

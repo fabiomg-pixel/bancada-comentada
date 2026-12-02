@@ -189,12 +189,81 @@ def extract_interactions_index(interacoes: dict) -> tuple[dict[str, list[str]], 
     return bookmarks, anotacoes
 
 
+def clean_html_text(text: str) -> str:
+    """Converte HTML simples (ex.: citation_abstract do The Lancet) para texto/Markdown limpo."""
+    s = str(text or "").strip()
+    if not s:
+        return ""
+    if "<" in s and ">" in s:
+        s = re.sub(r"<h[1-6][^>]*>\s*", "\n**", s, flags=re.IGNORECASE)
+        s = re.sub(r"\s*</h[1-6]>", ":** ", s, flags=re.IGNORECASE)
+        s = re.sub(r"</p>\s*", "\n\n", s, flags=re.IGNORECASE)
+        s = re.sub(r"<br\s*/?>", "\n", s, flags=re.IGNORECASE)
+        s = re.sub(r"<[^>]+>", " ", s)
+        s = re.sub(r"[ \t]+", " ", s)
+        s = re.sub(r"\n{3,}", "\n\n", s)
+    return s.strip()
+
+
 def resolve_mocs(art: dict) -> list[str]:
     programa = (art.get("programa") or "").strip()
-    if programa in PROGRAMA_TO_MOC:
-        return PROGRAMA_TO_MOC[programa]
-    tema = (art.get("tema") or "").strip().lower()
-    return TEMA_TO_MOC_FALLBACK.get(tema, ["[[MOC_01_Imunidade_e_Memoria]]"])
+    mocs = list(PROGRAMA_TO_MOC.get(programa) or [])
+    if not mocs:
+        tema = (art.get("tema") or "").strip().lower()
+        mocs = list(TEMA_TO_MOC_FALLBACK.get(tema, ["[[MOC_01_Imunidade_e_Memoria]]"]))
+
+    blob = " ".join([
+        str(art.get("titulo") or ""),
+        str(art.get("resumo") or ""),
+        str(art.get("implicacao") or ""),
+    ]).lower()
+
+    extra_rules = [
+        (("dengue", "arbovir", "zika", "chikungunya", "yellow fever"), ["[[MOC_03_Epidemiologia_de_Precisao]]", "[[MOC_06_Xenovigilancia]]"]),
+        (("aedes", "blood meal", "repasto", "hfhs", "lipoforina"), ["[[MOC_02_Alimentacao_Sanguinea_Aedes]]"]),
+        (("trained immunity", "imunidade treinada", "aag2"), ["[[MOC_01_Imunidade_e_Memoria]]"]),
+        (("plasmodium", "malaria", "malária", "anopheles"), ["[[MOC_04_PlasmoVet_Malaria]]"]),
+        (("polyphosphate", "polifosfato", "acidocalcisom"), ["[[MOC_09_PolyP_Osso_Mesenquimal]]"]),
+        (("anticarsia", "bacillus thuringiensis"), ["[[MOC_10_Hemocitos_Intestino_Anticarsia_Bt]]"]),
+    ]
+    for keywords, targets in extra_rules:
+        if any(k in blob for k in keywords):
+            for t in targets:
+                if t not in mocs:
+                    mocs.append(t)
+    return mocs
+
+
+def resolve_cross_links(art: dict) -> tuple[list[str], list[str]]:
+    """Retorna (hipoteses_ou_projetos, experimentos_ou_analises) vinculados no LUCHM_Brain."""
+    blob = " ".join([
+        str(art.get("titulo") or ""),
+        str(art.get("resumo") or ""),
+        str(art.get("programa") or ""),
+        str(art.get("implicacao") or ""),
+    ]).lower()
+
+    hipoteses: list[str] = []
+    experimentos: list[str] = []
+
+    if any(k in blob for k in ("dengue", "arbovir", "zika", "chikungunya", "epidemiol", "suitability", "burden")):
+        hipoteses.append("[[Plano_Cientifico_Missing_Case_Epidemiologia]]")
+        experimentos.extend([
+            "[[BRT_Training_Validation_Report_Epidemiologia]]",
+            "[[2026-06-30_Guia_Xenovigilancia_Rio_Portos]]",
+            "[[MOC_Zotero_Wolbachia_BRT]]",
+        ])
+    if any(k in blob for k in ("trained immunity", "imunidade treinada", "aag2")):
+        hipoteses.append("[[Hipotese_Trained_Immunity_Aag2_Independente_ROS]]")
+    if any(k in blob for k in ("aedes", "blood meal", "repasto", "hfhs", "triacilglicerol", "lipid")):
+        experimentos.append("[[2026-07-14_PLOS_Pearl_BloodMeal_Annotated_Outline]]")
+    if any(k in blob for k in ("plasmodium", "malaria", "malária", "macrofag", "macrófag")):
+        hipoteses.append("[[Hipotese_Modulacao_Lipidica_e_Clearance_PlasmoVet]]")
+        experimentos.append("[[EXP-2026-10-PlasmoVet-Macrofagos]]")
+    if any(k in blob for k in ("polyphosphate", "polifosfato")):
+        hipoteses.append("[[Hipotese_PolyP_Dicotomia_Mineralizacao_Diferenciacao]]")
+
+    return (hipoteses or ["[[...]]"], experimentos or ["[[...]]"])
 
 
 def index_existing_papers(papers_dir: Path) -> dict[str, Path]:
@@ -227,15 +296,35 @@ def parse_existing_user_fields(text: str) -> tuple[str, str | None]:
         tail = text.split(AUTO_END, 1)[1]
         # Remover separadores '---' excedentes no início da seção manual
         tail = re.sub(r"^(?:\s*---\s*\n)+", "", tail).lstrip("\n")
-        if tail.strip():
+        if tail.strip() and not _is_unmodified_manual_template(tail):
             manual_section = tail
     elif MANUAL_ANCHOR in text:
         idx = text.index(MANUAL_ANCHOR)
         tail = text[idx:].strip()
-        if tail:
+        if tail and not _is_unmodified_manual_template(tail):
             manual_section = tail + "\n"
 
     return status_leitura, manual_section
+
+
+def _is_unmodified_manual_template(tail: str) -> bool:
+    """Retorna True se a seção manual contém apenas placeholders [[...]] sem edições do usuário."""
+    default_prefixes = (
+        MANUAL_ANCHOR,
+        "- **Programas:**",
+        "- **Hipóteses em Teste:** [[...]]",
+        "- **Experimentos Relacionados:** [[...]]",
+        "- **Hipóteses / Projetos:** [[...]]",
+        "- **Experimentos / Análises:** [[...]]",
+        "## 📝 Notas Pessoais",
+    )
+    for line in tail.splitlines():
+        s = line.strip()
+        if not s:
+            continue
+        if not any(s.startswith(p) for p in default_prefixes):
+            return False
+    return True
 
 
 def build_auto_body(art: dict, anotacoes: list[dict], motivos: list[str]) -> str:
@@ -252,12 +341,12 @@ def build_auto_body(art: dict, anotacoes: list[dict], motivos: list[str]) -> str
     visto_em = (art.get("visto_em") or "").strip()
 
     blocos = art.get("resumo_blocos") or {}
-    racional = (blocos.get("racional") or "").strip()
-    metodologia = (blocos.get("metodologia") or art.get("metodo") or "").strip()
-    resultados = (blocos.get("resultados") or art.get("resumo") or "").strip()
-    ancoragem = (blocos.get("ancoragem_luchm") or "").strip()
-    implicacoes = (blocos.get("implicacoes") or art.get("implicacao") or "").strip()
-    faisca = (blocos.get("faisca_lateral") or art.get("faisca_lateral") or "").strip()
+    racional = clean_html_text(blocos.get("racional") or "")
+    metodologia = clean_html_text(blocos.get("metodologia") or art.get("metodo") or "")
+    resultados = clean_html_text(blocos.get("resultados") or art.get("resumo") or "")
+    ancoragem = clean_html_text(blocos.get("ancoragem_luchm") or "")
+    implicacoes = clean_html_text(blocos.get("implicacoes") or art.get("implicacao") or "")
+    faisca = clean_html_text(blocos.get("faisca_lateral") or art.get("faisca_lateral") or "")
 
     pmid_link = f"[{pmid}](https://pubmed.ncbi.nlm.nih.gov/{pmid}/)" if pmid.isdigit() else (pmid or "—")
     doi_link = f"[{doi}](https://doi.org/{doi})" if doi else "—"
@@ -364,10 +453,11 @@ status_leitura: {status_leitura}
     auto_body = build_auto_body(art, anotacoes, motivos)
 
     if manual_section is None:
+        hipoteses, experimentos = resolve_cross_links(art)
         manual_section = f"""{MANUAL_ANCHOR}
 - **Programas:** {", ".join(mocs)}
-- **Hipóteses em Teste:** [[...]]
-- **Experimentos Relacionados:** [[...]]
+- **Hipóteses / Projetos:** {", ".join(hipoteses)}
+- **Experimentos / Análises:** {", ".join(experimentos)}
 
 ## 📝 Notas Pessoais
 """
