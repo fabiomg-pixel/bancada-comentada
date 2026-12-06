@@ -108,6 +108,13 @@
 [data-tema="clube"], [data-tema="fila"] { --t: var(--clube); --tf: var(--clube-f); --on-t: var(--on-tinta); }
 [data-tema="radar"] { --t: var(--radar); --tf: var(--radar-f); --on-t: var(--on-tinta); }
 [data-tema="painel"] { --t: var(--painel); --tf: var(--painel-f); --on-t: var(--on-tinta); }
+[data-tema="mes"] { --t: var(--ocre-t); --tf: var(--ocre-f); --on-t: var(--on-ocre); }
+.mes-filtros { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.mes-filtro-btn { font: 500 11px var(--f-mono); text-transform: uppercase; letter-spacing: .04em; padding: 5px 11px; border-radius: var(--pill); border: 1.5px solid var(--rule); background: var(--card); color: var(--muted); cursor: pointer; transition: all .15s ease; }
+.mes-filtro-btn:hover { border-color: var(--ink); color: var(--ink); }
+.mes-filtro-btn[aria-pressed="true"] { background: var(--tf); color: var(--on-t); border-color: var(--tf); }
+.mes-rank-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; font: 600 11px var(--f-mono); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.mes-rank-badge { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: var(--pill); background: var(--tf); color: var(--on-t); font-weight: 700; }
 
 * { box-sizing: border-box; }
 html { background: var(--paper); }
@@ -938,7 +945,7 @@ body { padding-bottom: 78px; }
     metodos: { nome: "métodos", titulo: "métodos e relato", sub: "O que entra direto nos nossos POPs: escores clínicos, qPCR, triagem barata e padrões de relato." },
   };
   const ORDEM_TEMAS = ["cerebro", "vetor", "hospedeiro", "ciclo", "metodos"];
-  const ABAS = [["pauta", "pauta"], ...ORDEM_TEMAS.map((k) => [k, TEMAS[k].nome]), ["fronteira", "horizonte lateral"], ["radar", "radar"], ["importados", "importados"], ["painel", "painel"], ["clube", "clube"], ["fila", "minha fila"]];
+  const ABAS = [["pauta", "pauta"], ["mes", "destaques do mês"], ...ORDEM_TEMAS.map((k) => [k, TEMAS[k].nome]), ["fronteira", "horizonte lateral"], ["radar", "radar"], ["importados", "importados"], ["painel", "painel"], ["clube", "clube"], ["fila", "minha fila"]];
   const ESTADOS = { ok: ["ok", "●"], atencao: ["atenção", "▲"], critico: ["crítico", "■"], neutro: ["sem meta", "–"] };
   // Ciclo de vida: tudo o que o radar traz circula duas semanas nas abas de tema; depois vai para o
   // vault (se importa) ou é apagado. "Importa" = alta importância, ou alguém do grupo avaliou.
@@ -954,7 +961,7 @@ body { padding-bottom: 78px; }
     artigos: [], pauta: null, sessoes: [], edicoesRadar: [], indicadores: [], sisRadar: null, sisPainel: null,
     selDia: null, meusSinais: {}, verTudoDia: false,
     lendo: null, texto: {}, meta: {}, anotMinhas: {}, anotTodas: [], pergunta: "", resposta: "", perguntando: false,
-    radarCultural: null, selEdicaoFronteira: null,
+    radarCultural: null, selEdicaoFronteira: null, selMes: null, filtroMesTema: "todos", verTudoMes: {},
     catalogoTodos: [], meuCatalogo: {}, diaTema: {}, verTudoTema: {}, importados: [],
     estado: { marcas: {}, fichas: {} }, triagem: {},
     carregou: {}, aba: "pauta", rasc: null, msg: "",
@@ -1617,6 +1624,110 @@ body { padding-bottom: 78px; }
       h("div", { class: "fichas fichas-duas-colunas" }, outrosTrabalhos.map((a) => h("div", null, cardArtigo(a))))) : null;
 
     return [cabeca, topo, faixaAudioSintese, secDestaques, secOutros].filter(Boolean);
+  }
+  function mesDe(a) {
+    const iso = str(a.visto_em || a.entrou_em || a.data_fonte).slice(0, 7);
+    return /^\d{4}-\d{2}$/.test(iso) ? iso : "";
+  }
+  function nomeMesAno(ym) {
+    const m = str(ym).match(/^(\d{4})-(\d{2})$/);
+    if (!m) return str(ym);
+    return `${MESES_EXT[+m[2] - 1]} de ${m[1]}`;
+  }
+  function essenciaisDoMes(ym) {
+    return S.artigos
+      .filter((a) => mesDe(a) === ym && a.programa !== "Aviso Editorial / Retratação" && (str(a.importancia) === "alta" || a.prioridade === "essencial"))
+      .sort((a, b) => ((b.score || 0) - (a.score || 0)) || str(b.visto_em || b.entrou_em).localeCompare(str(a.visto_em || a.entrou_em)));
+  }
+  function blocoDestaquesMes() {
+    const mesesDisp = [...new Set(S.artigos.map(mesDe).filter(Boolean))].sort().reverse();
+    const mesSel = mesesDisp.includes(str(S.selMes)) ? str(S.selMes) : (mesesDisp[0] || "");
+    const todosMes = S.artigos.filter((a) => mesDe(a) === mesSel && a.programa !== "Aviso Editorial / Retratação");
+    const essMes = essenciaisDoMes(mesSel);
+    const filtro = S.filtroMesTema || "todos";
+    const essFiltrados = filtro === "todos" ? essMes : essMes.filter((a) => str(a.tema) === filtro);
+    const progsUnicos = [...new Set(essMes.map((a) => str(a.programa)).filter(Boolean))];
+    const catalogadosMes = todosMes.filter((a) => noCatalogo(a._id)).length;
+
+    const cabeca = h("section", { class: "wrap cabeca", "data-tema": "mes" },
+      h("div", { style: "min-width:0" },
+        h("p", { class: "kick mono" }, `Curadoria Mensal · ${mesSel ? nomeMesAno(mesSel) : "Acervo LUCHM"}`),
+        h("h2", null, "destaques do mês"),
+        h("p", { class: "lede" }, "Síntese mensal dos estudos essenciais (alta prioridade) capturados pela rotina v6 e ancorados nos 7 programas do LUCHM, ordenados por score de relevância experimental."),
+        mesesDisp.length ? h("div", { class: "dias" },
+          h("label", { for: "sel-mes-dest" }, "Mês da curadoria"),
+          h("select", { id: "sel-mes-dest", onchange: (e) => { S.selMes = e.target.value; S.verTudoMes = {}; render(); } },
+            mesesDisp.map((m, i) => {
+              const nEss = essenciaisDoMes(m).length;
+              return h("option", { value: m, selected: m === mesSel ? true : null },
+                `${nomeMesAno(m)}${i === 0 ? " (mês atual)" : ""} — ${plural(nEss, "essencial", "essenciais")}`);
+            })),
+          h("span", { class: "conta" }, `${plural(mesesDisp.length, "mês", "meses")} arquivados`)) : null,
+        h("div", { class: "mes-filtros", role: "group", "aria-label": "Filtrar por eixo temático" },
+          h("button", {
+            type: "button", class: "mes-filtro-btn", "aria-pressed": String(filtro === "todos"),
+            onclick: () => { S.filtroMesTema = "todos"; render(); }
+          }, `Todos (${essMes.length})`),
+          ...ORDEM_TEMAS.map((tk) => {
+            const cnt = essMes.filter((a) => str(a.tema) === tk).length;
+            return h("button", {
+              type: "button", class: "mes-filtro-btn", "aria-pressed": String(filtro === tk),
+              onclick: () => { S.filtroMesTema = tk; render(); }
+            }, `${TEMAS[tk].nome} (${cnt})`);
+          }))),
+      h("div", { class: "placar" },
+        h("p", { class: "mono", style: "color:var(--muted)" }, mesSel ? nomeMesAno(mesSel) : "Resumo"),
+        h("div", null, h("span", null, "Essenciais no mês"), h("b", null, essMes.length)),
+        h("div", null, h("span", null, "Total triado"), h("b", null, todosMes.length)),
+        h("div", null, h("span", null, "Programas ativos"), h("b", null, progsUnicos.length)),
+        h("div", null, h("span", null, "No catálogo"), h("b", null, catalogadosMes))));
+
+    if (!S.carregou.artigos) return [cabeca, estado("carregando destaques do mês", "Os artigos essenciais do mês aparecem aqui assim que o acervo responder.")];
+    if (!essFiltrados.length) return [cabeca, estado("nenhum destaque neste filtro", "Escolha outro eixo temático ou outro mês acima.")];
+
+    const podio = essFiltrados.slice(0, 8);
+    const restantes = essFiltrados.slice(8);
+    const partes = [cabeca];
+
+    partes.push(h("section", { class: "wrap secao", "data-tema": "mes" },
+      h("div", { class: "sec-head" },
+        h("span", { class: "num", "aria-hidden": "true" }, String(podio.length).padStart(2, "0")),
+        h("h3", null, filtro === "todos" ? "pódio do mês — maiores scores LUCHM" : `pódio do mês em ${TEMAS[filtro].nome}`),
+        h("p", null, `Os ${podio.length} artigos de maior impacto e aderência experimental em ${nomeMesAno(mesSel)}.`)),
+      h("div", { class: "fichas fichas-duas-colunas" },
+        podio.map((a, idx) => h("div", null,
+          h("div", { class: "mes-rank-bar" },
+            h("span", { class: "mes-rank-badge" }, `#${idx + 1} · Score ${a.score || "—"}`),
+            h("span", null, [a.visto_em ? dataCurta(a.visto_em) : "", a.programa || ""].filter(Boolean).join(" · "))),
+          cardArtigo(a))))));
+
+    if (restantes.length) {
+      const porPrograma = new Map();
+      for (const a of restantes) {
+        const pNome = str(a.programa) || "Outros Programas LUCHM";
+        if (!porPrograma.has(pNome)) porPrograma.set(pNome, []);
+        porPrograma.get(pNome).push(a);
+      }
+      const gruposProg = [...porPrograma.entries()].sort((a, b) => b[1].length - a[1].length);
+      gruposProg.forEach(([pNome, lista], idx) => {
+        const chave = `${mesSel}-${filtro}-${pNome}`;
+        const mostrarTudo = !!S.verTudoMes[chave];
+        const TETO_MES = 6;
+        const visiveis = mostrarTudo ? lista : lista.slice(0, TETO_MES);
+        partes.push(h("section", { class: "wrap secao", "data-tema": "mes", style: "padding-top:0;" },
+          h("div", { class: "sec-head" },
+            h("span", { class: "num", "aria-hidden": "true" }, String(lista.length).padStart(2, "0")),
+            h("h3", null, pNome),
+            h("p", null, `${plural(lista.length, "estudo essencial adicional", "estudos essenciais adicionais")} em ${nomeMesAno(mesSel)}.`)),
+          h("div", { class: "fichas fichas-duas-colunas" }, visiveis.map((a) => h("div", null, cardArtigo(a)))),
+          !mostrarTudo && lista.length > TETO_MES
+            ? h("button", { class: "mk", type: "button", style: "margin-top:14px", onclick: () => { S.verTudoMes = { ...S.verTudoMes, [chave]: true }; render(); } },
+                `Mostrar todos os ${lista.length} artigos de ${pNome}`)
+            : null));
+      });
+    }
+
+    return partes;
   }
   function blocoTema(k) {
     const t = TEMAS[k], todosDoTema = doTema(k);
@@ -2902,8 +3013,9 @@ body { padding-bottom: 78px; }
   /* ---------- render ---------- */
   function renderAbas() {
     const w = document.getElementById("abas");
+    const mesAtualIso = [...new Set(S.artigos.map(mesDe).filter(Boolean))].sort().reverse()[0] || "";
     w.replaceChildren(...ABAS.map(([k, rot]) => {
-      const n = k === "pauta" ? 0 : (k === "fronteira" || k === "cultural") ? (S.radarCultural ? "revista" : 0) : k === "clube" ? S.sessoes.filter((s) => !str(s.apresentador) && str(s.data) >= new Date().toISOString().slice(0, 10)).length
+      const n = k === "pauta" ? 0 : k === "mes" ? (mesAtualIso ? essenciaisDoMes(mesAtualIso).length : 0) : (k === "fronteira" || k === "cultural") ? (S.radarCultural ? "revista" : 0) : k === "clube" ? S.sessoes.filter((s) => !str(s.apresentador) && str(s.data) >= new Date().toISOString().slice(0, 10)).length
         : k === "fila" ? S.artigos.filter((a) => marcaDe(a._id) === "quero").length
         : k === "importados" ? S.importados.length
         : k === "radar" ? S.artigos.filter((a) => diaDe(a) === diaAtual()).length
@@ -2925,6 +3037,7 @@ body { padding-bottom: 78px; }
     document.body.dataset.tema = S.aba === "pauta" ? "" : S.aba;
     const p = S.pauta;
     document.getElementById("edline").textContent = S.aba === "pauta" && p ? `Semana de ${periodo(p.inicio, p.fim)}`
+      : S.aba === "mes" ? `Destaques do Mês · ${nomeMesAno(S.selMes || [...new Set(S.artigos.map(mesDe).filter(Boolean))].sort().reverse()[0] || "")}`
       : (S.aba === "fronteira" || S.aba === "cultural") ? `Horizonte Lateral · ${(fronteiraAtual() || {}).edicao || "Revista Mensal"}` : S.aba === "clube" ? "Clube de leitura" : S.aba === "fila" ? "Sua fila"
       : S.aba === "importados" ? `Artigos Importados · ${S.importados.length} salvos`
       : S.aba === "radar" ? "Radar diário" : S.aba === "painel" ? "Painel do laboratório"
@@ -2933,7 +3046,7 @@ body { padding-bottom: 78px; }
     quem.textContent = S.msg ? S.msg : S.uid ? `Suas marcas e fichas ficam salvas${S.nomes[S.uid] ? " · " + S.nomes[S.uid] : ""}` : "Leitura sem conta: marcas valem só nesta visita";
     const main = document.getElementById("main");
     const y = window.scrollY;
-    const partes = S.aba === "pauta" ? blocoPauta() : S.aba === "clube" ? blocoClube() : S.aba === "fila" ? blocoFila()
+    const partes = S.aba === "pauta" ? blocoPauta() : S.aba === "mes" ? blocoDestaquesMes() : S.aba === "clube" ? blocoClube() : S.aba === "fila" ? blocoFila()
       : S.aba === "importados" ? blocoImportados()
       : (S.aba === "fronteira" || S.aba === "cultural") ? blocoFronteira()
       : S.aba === "radar" ? blocoRadar() : S.aba === "painel" ? blocoPainel() : blocoTema(S.aba);
