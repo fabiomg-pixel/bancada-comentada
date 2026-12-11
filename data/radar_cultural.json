@@ -4,7 +4,7 @@
   "rotulo_pauta": "Mecanobiologia, PIEZO & Condensados (Horizonte Lateral · Dez 2026)",
   "secao_slug": "fronteira",
   "titulo": "Horizonte Lateral — Revista de Fronteiras & Ponto Cego",
-  "subtitulo": "Forças invisíveis na bancada: mecanotransdução por canais PIEZO, forças capilares de condensados, elastografia óptica Brillouin e microscopia de expansão ultrarresolutiva",
+  "subtitulo": "Forças invisíveis na bancada: mecanotransdução por canais PIEZO, forças capilares de condensados, elastografia óptica Brillouin e microscopia de expansão ultrarresolutiva, epidemiologia de precisão e genômica de transmissão",
   "data_publicacao": "2026-12-01",
   "ensaio": {
     "id": "ensaio-dezembro-2026",
@@ -209,6 +209,118 @@
         "Podemos detectar em tomografia eletrônica ou FIB-SEM densidades amorfas sem membrana tamponando microdescontinuidades da membrana do vacúolo parasitóforo ou de acidocalcisomos?",
         "A peroxidação lipídica induzida por hemo altera o ângulo de contato (wetting) entre condensados proteicos e bicamadas fosfolipídicas?"
       ]
+    },
+    {
+      "id": "epidemiologia-de-precisao",
+      "tema": "Epidemiologia de Precisão & Genômica de Transmissão",
+      "icone": "🧬",
+      "o_que_e": "Uso do genoma do patógeno, sequenciado perto do caso e perto do tempo real, como unidade de vigilância: cada infecção passa a carregar um marcador que permite reconstruir cadeias de transmissão, datar introduções e separar surtos independentes que a contagem de casos registra como um só.",
+      "historia": "A vigilância clássica de arboviroses e de malária trabalha com incidência: casos notificados por semana, por bairro, por faixa etária. Essa série diz quanto está acontecendo e não diz quem infectou quem, de onde veio a linhagem que circula nem há quanto tempo ela está no território.\n\n### A virada de 2016 e 2017\n\nA epidemia de Zika forçou a mudança de escala. Grubaugh e colaboradores sequenciaram genomas virais de pacientes e de fêmeas de Aedes aegypti coletadas na Flórida e mostraram que a transmissão local começou na primavera de 2016, meses antes da primeira detecção oficial, a partir de pelo menos quatro introduções independentes, possivelmente até quarenta, quase todas ligadas ao Caribe (Nature, 2017). Faria e colaboradores percorreram o Nordeste brasileiro com um laboratório móvel e geraram 54 genomas completos ou parciais, reconstruindo a circulação críptica do vírus no Brasil e nas Américas antes da confirmação dos primeiros casos (Nature, 2017).\n\nOs dois trabalhos dependeram de uma mudança de método. Quick e colaboradores publicaram no mesmo ano o protocolo de PCR multiplex que gera genomas codificantes completos direto de amostra clínica, sem isolamento nem cultura, com preparo de biblioteca adaptado ao MinION e análise que roda sem conexão com a internet (Nature Protocols, 2017). O sequenciamento saiu do centro de referência e foi para o campo. Nextstrain deu a camada de visualização e atualização contínua que transformou árvores filogenéticas em instrumento de acompanhamento de surto (Bioinformatics, 2018).\n\n### A formulação do programa\n\nLadner, Grubaugh, Pybus e Andersen reuniram essas tendências sob o nome de epidemiologia de precisão (Nature Medicine, 2019): diagnóstico molecular e conduta terapêutica informados pelo genoma no nível do indivíduo, e desenho de intervenções de saúde pública informado pela genômica no nível populacional. O argumento central é de resolução — a mesma curva epidêmica admite histórias causais diferentes, e o genoma escolhe entre elas.\n\n### O que o campo reconhece como limitação\n\nStockdale e colaboradores apontam que os estudos genômicos permaneceram em larga medida retrospectivos: a informação chega depois que a decisão foi tomada, e a integração com modelos de previsão de emergência e de tamanho de surto ainda é parcial (Nature Microbiology, 2022). A outra limitação é de escopo. A genômica de precisão em doenças transmitidas por vetores é quase toda genômica do patógeno; o mosquito entra como cenário.\n\nO lado do vetor tem seus próprios dados. O consórcio Anopheles gambiae 1000 Genomes sequenciou 765 espécimes de quinze localidades africanas, identificou mais de 50 milhões de SNPs e descreveu estrutura populacional complexa, fluxo gênico, gargalos recentes e sinais fortes de seleção recente nos loci de resistência a inseticidas (Nature, 2017). O genoma de referência AaegL5 de Aedes aegypti mapeou variação de número de cópias em glutationa S-transferases e candidatos novos para competência vetorial para dengue e para resistência a inseticida (Nature, 2018). Os dois conjuntos descrevem populações de vetor que diferem entre si no que importa para transmissão, e essa variação não entra nas reconstruções de cadeia feitas só com genoma viral.\n\n### Um terceiro uso do mosquito\n\nFauver e colaboradores compararam, no norte da Libéria, a detecção de patógenos humanos em sangue obtido por punção digital e em sangue retirado de mosquitos ingurgitados capturados dentro das casas, com sequenciamento metagenômico de RNA e DNA. As duas abordagens produziram leituras equivalentes para GB virus C e para o vírus da hepatite B (PLoS Neglected Tropical Diseases, 2018). O mosquito funciona como instrumento de coleta de sangue humano circulante, o que coloca o insetário dentro do desenho de vigilância, e não apenas na ponta entomológica dele.",
+      "papers_marco": [
+        {
+          "titulo": "Precision epidemiology for infectious disease control",
+          "revista": "Nature Medicine",
+          "ano": "2019",
+          "doi": "10.1038/s41591-019-0345-2",
+          "pmid": "30728537",
+          "por_que_marco": "Perspectiva que nomeia e delimita o programa: genoma como base do diagnóstico e da conduta no indivíduo, e como base do desenho de intervenção na população."
+        },
+        {
+          "titulo": "Genomic epidemiology reveals multiple introductions of Zika virus into the United States",
+          "revista": "Nature",
+          "ano": "2017",
+          "doi": "10.1038/nature22400",
+          "pmid": "28538723",
+          "por_que_marco": "Sequenciou vírus de pacientes e de Aedes aegypti coletados no mesmo surto e datou o início da transmissão local meses antes da detecção, a partir de pelo menos quatro introduções."
+        },
+        {
+          "titulo": "Establishment and cryptic transmission of Zika virus in Brazil and the Americas",
+          "revista": "Nature",
+          "ano": "2017",
+          "doi": "10.1038/nature22401",
+          "pmid": "28538727",
+          "por_que_marco": "Laboratório móvel percorrendo o Nordeste brasileiro: 54 genomas reconstruíram a circulação do ZIKV anterior à confirmação dos primeiros casos."
+        },
+        {
+          "titulo": "Multiplex PCR method for MinION and Illumina sequencing of Zika and other virus genomes directly from clinical samples",
+          "revista": "Nature Protocols",
+          "ano": "2017",
+          "doi": "10.1038/nprot.2017.066",
+          "pmid": "28538739",
+          "por_que_marco": "Protocolo de enriquecimento por PCR multiplex que dispensa isolamento viral e roda em campo sem internet; é a base técnica que tornou a genômica de surto portátil."
+        },
+        {
+          "titulo": "Tracking virus outbreaks in the twenty-first century",
+          "revista": "Nature Microbiology",
+          "ano": "2019",
+          "doi": "10.1038/s41564-018-0296-2",
+          "pmid": "30546099",
+          "por_que_marco": "Mapeia, pergunta a pergunta, o que o sequenciamento e a filogenética respondem em um surto, da caracterização inicial ao rastreio de cadeias."
+        },
+        {
+          "titulo": "Nextstrain: real-time tracking of pathogen evolution",
+          "revista": "Bioinformatics",
+          "ano": "2018",
+          "doi": "10.1093/bioinformatics/bty407",
+          "pmid": "29790939",
+          "por_que_marco": "Banco de genomas, pipeline de filodinâmica e visualização interativa em uma peça só, com integração de dados geográficos e de hospedeiro."
+        },
+        {
+          "titulo": "The potential of genomics for infectious disease forecasting",
+          "revista": "Nature Microbiology",
+          "ano": "2022",
+          "doi": "10.1038/s41564-022-01233-6",
+          "pmid": "36266338",
+          "por_que_marco": "Faz o balanço crítico do campo e registra que os estudos genômicos seguiram majoritariamente retrospectivos, à margem dos modelos de previsão."
+        },
+        {
+          "titulo": "Genetic diversity of the African malaria vector Anopheles gambiae",
+          "revista": "Nature",
+          "ano": "2017",
+          "doi": "10.1038/nature24995",
+          "pmid": "29186111",
+          "por_que_marco": "765 genomas de quinze localidades africanas, mais de 50 milhões de SNPs, estrutura populacional e seleção recente nos loci de resistência: a contraparte vetorial da vigilância genômica."
+        },
+        {
+          "titulo": "Improved reference genome of Aedes aegypti informs arbovirus vector control",
+          "revista": "Nature",
+          "ano": "2018",
+          "doi": "10.1038/s41586-018-0692-z",
+          "pmid": "30429615",
+          "por_que_marco": "AaegL5 trouxe variação de número de cópias em glutationa S-transferases e candidatos de QTL para competência vetorial para dengue e para resistência a inseticida."
+        },
+        {
+          "titulo": "Xenosurveillance reflects traditional sampling techniques for the identification of human pathogens: A comparative study in West Africa",
+          "revista": "PLoS Neglected Tropical Diseases",
+          "ano": "2018",
+          "doi": "10.1371/journal.pntd.0006348",
+          "pmid": "29561834",
+          "por_que_marco": "Primeira comparação sistemática entre xenovigilância e punção digital: o sangue retirado de mosquitos ingurgitados devolveu leituras equivalentes para dois vírus humanos."
+        }
+      ],
+      "intersecao_luchm": "A reconstrução de cadeias de transmissão por genoma viral trata a competência vetorial como constante, enquanto a nossa bancada mede exatamente o que varia nela: população de Aedes, microbiota, estado metabólico do repasto. O cruzamento está em parear linhagem sequenciada com infecção experimental na colônia local, e em usar o mosquito ingurgitado como instrumento de coleta, como na xenovigilância.",
+      "intersecoes_luchm": [
+        {
+          "programa": "Imunidade de Vetores & RNAi",
+          "ponto_cego": "As filogenias de surto atribuem a dinâmica à linhagem viral e à mobilidade humana. A competência da população local de Aedes aegypti entra como constante, embora AaegL5 tenha mapeado candidatos de QTL que a fazem variar entre populações.",
+          "hipotese_lateral": "Infecção experimental da colônia do insetário com isolados das linhagens que circulam no território, sequenciadas no mesmo período, medindo taxa de infecção do intestino médio, disseminação e título em glândula salivar por linhagem, com leitura das vias de siRNA (Dicer-2, Ago-2)."
+        },
+        {
+          "programa": "Repasto Sanguíneo HFHS & Metabolismo do Vetor",
+          "ponto_cego": "Nenhum modelo de transmissão representa o estado metabólico de quem é picado. O sangue hiperlipídico e hiperglicêmico altera peroxidação lipídica mediada por hemo, gotas lipídicas e sobrevida da fêmea, e tudo isso entra na capacidade vetorial pelos termos de sobrevida diária e de período extrínseco de incubação.",
+          "hipotese_lateral": "Estimar, na nossa própria bancada, quanto o repasto HFHS desloca o período extrínseco de incubação e a sobrevida, e levar esses dois parâmetros medidos para dentro de um cálculo de capacidade vetorial, em vez dos valores de literatura obtidos com sangue de doador padrão."
+        },
+        {
+          "programa": "Xenovigilância & Plataforma de Insetos Vetores",
+          "ponto_cego": "A coleta entomológica de rotina trata o mosquito capturado como objeto de identificação de espécie e de teste de resistência. O conteúdo do repasto é descartado.",
+          "hipotese_lateral": "Testar, em Aedes e Anopheles da PIV, o sangue ingurgitado como matriz de detecção de patógeno humano circulante e de anticorpo, com metagenômica e com o protocolo de amplicon multiplex, estabelecendo a janela de tempo pós-repasto em que o sinal ainda é recuperável na nossa condição de insetário."
+        }
+      ],
+      "pontos_aprofundamento": [
+        "Fêmeas de Aedes aegypti da colônia local alimentadas com sangue HFHS alteram o período extrínseco de incubação de DENV o bastante para mudar a capacidade vetorial calculada, mantidas a temperatura e a umidade do insetário?",
+        "Quanto tempo depois do repasto o genoma de um arbovírus ou de Plasmodium ainda é recuperável, por amplicon multiplex, do conteúdo intestinal de fêmeas mantidas nas nossas condições, e qual o limite de detecção por fêmea?",
+        "Linhagens virais separadas por poucas substituições em uma mesma janela epidêmica produzem taxas de disseminação distintas na mesma colônia, ou a variação observada é dominada pela população de mosquito?"
+      ]
     }
   ],
   "tecnicas_emergentes": [
@@ -280,7 +392,7 @@
       "rotulo_pauta": "Mecanobiologia, PIEZO & Condensados (Horizonte Lateral · Dez 2026)",
       "secao_slug": "fronteira",
       "titulo": "Horizonte Lateral — Revista de Fronteiras & Ponto Cego",
-      "subtitulo": "Forças invisíveis na bancada: mecanotransdução por canais PIEZO, forças capilares de condensados, elastografia óptica Brillouin e microscopia de expansão ultrarresolutiva",
+      "subtitulo": "Forças invisíveis na bancada: mecanotransdução por canais PIEZO, forças capilares de condensados, elastografia óptica Brillouin e microscopia de expansão ultrarresolutiva, epidemiologia de precisão e genômica de transmissão",
       "data_publicacao": "2026-12-01",
       "ensaio": {
         "id": "ensaio-dezembro-2026",
@@ -484,6 +596,118 @@
             "Linhagens de lepidópteros resistentes a Vip3Aa sem perda de ligação ao receptor exibem recrutamento acelerado de condensados de estresse junto à membrana apical do intestino médio?",
             "Podemos detectar em tomografia eletrônica ou FIB-SEM densidades amorfas sem membrana tamponando microdescontinuidades da membrana do vacúolo parasitóforo ou de acidocalcisomos?",
             "A peroxidação lipídica induzida por hemo altera o ângulo de contato (wetting) entre condensados proteicos e bicamadas fosfolipídicas?"
+          ]
+        },
+        {
+          "id": "epidemiologia-de-precisao",
+          "tema": "Epidemiologia de Precisão & Genômica de Transmissão",
+          "icone": "🧬",
+          "o_que_e": "Uso do genoma do patógeno, sequenciado perto do caso e perto do tempo real, como unidade de vigilância: cada infecção passa a carregar um marcador que permite reconstruir cadeias de transmissão, datar introduções e separar surtos independentes que a contagem de casos registra como um só.",
+          "historia": "A vigilância clássica de arboviroses e de malária trabalha com incidência: casos notificados por semana, por bairro, por faixa etária. Essa série diz quanto está acontecendo e não diz quem infectou quem, de onde veio a linhagem que circula nem há quanto tempo ela está no território.\n\n### A virada de 2016 e 2017\n\nA epidemia de Zika forçou a mudança de escala. Grubaugh e colaboradores sequenciaram genomas virais de pacientes e de fêmeas de Aedes aegypti coletadas na Flórida e mostraram que a transmissão local começou na primavera de 2016, meses antes da primeira detecção oficial, a partir de pelo menos quatro introduções independentes, possivelmente até quarenta, quase todas ligadas ao Caribe (Nature, 2017). Faria e colaboradores percorreram o Nordeste brasileiro com um laboratório móvel e geraram 54 genomas completos ou parciais, reconstruindo a circulação críptica do vírus no Brasil e nas Américas antes da confirmação dos primeiros casos (Nature, 2017).\n\nOs dois trabalhos dependeram de uma mudança de método. Quick e colaboradores publicaram no mesmo ano o protocolo de PCR multiplex que gera genomas codificantes completos direto de amostra clínica, sem isolamento nem cultura, com preparo de biblioteca adaptado ao MinION e análise que roda sem conexão com a internet (Nature Protocols, 2017). O sequenciamento saiu do centro de referência e foi para o campo. Nextstrain deu a camada de visualização e atualização contínua que transformou árvores filogenéticas em instrumento de acompanhamento de surto (Bioinformatics, 2018).\n\n### A formulação do programa\n\nLadner, Grubaugh, Pybus e Andersen reuniram essas tendências sob o nome de epidemiologia de precisão (Nature Medicine, 2019): diagnóstico molecular e conduta terapêutica informados pelo genoma no nível do indivíduo, e desenho de intervenções de saúde pública informado pela genômica no nível populacional. O argumento central é de resolução — a mesma curva epidêmica admite histórias causais diferentes, e o genoma escolhe entre elas.\n\n### O que o campo reconhece como limitação\n\nStockdale e colaboradores apontam que os estudos genômicos permaneceram em larga medida retrospectivos: a informação chega depois que a decisão foi tomada, e a integração com modelos de previsão de emergência e de tamanho de surto ainda é parcial (Nature Microbiology, 2022). A outra limitação é de escopo. A genômica de precisão em doenças transmitidas por vetores é quase toda genômica do patógeno; o mosquito entra como cenário.\n\nO lado do vetor tem seus próprios dados. O consórcio Anopheles gambiae 1000 Genomes sequenciou 765 espécimes de quinze localidades africanas, identificou mais de 50 milhões de SNPs e descreveu estrutura populacional complexa, fluxo gênico, gargalos recentes e sinais fortes de seleção recente nos loci de resistência a inseticidas (Nature, 2017). O genoma de referência AaegL5 de Aedes aegypti mapeou variação de número de cópias em glutationa S-transferases e candidatos novos para competência vetorial para dengue e para resistência a inseticida (Nature, 2018). Os dois conjuntos descrevem populações de vetor que diferem entre si no que importa para transmissão, e essa variação não entra nas reconstruções de cadeia feitas só com genoma viral.\n\n### Um terceiro uso do mosquito\n\nFauver e colaboradores compararam, no norte da Libéria, a detecção de patógenos humanos em sangue obtido por punção digital e em sangue retirado de mosquitos ingurgitados capturados dentro das casas, com sequenciamento metagenômico de RNA e DNA. As duas abordagens produziram leituras equivalentes para GB virus C e para o vírus da hepatite B (PLoS Neglected Tropical Diseases, 2018). O mosquito funciona como instrumento de coleta de sangue humano circulante, o que coloca o insetário dentro do desenho de vigilância, e não apenas na ponta entomológica dele.",
+          "papers_marco": [
+            {
+              "titulo": "Precision epidemiology for infectious disease control",
+              "revista": "Nature Medicine",
+              "ano": "2019",
+              "doi": "10.1038/s41591-019-0345-2",
+              "pmid": "30728537",
+              "por_que_marco": "Perspectiva que nomeia e delimita o programa: genoma como base do diagnóstico e da conduta no indivíduo, e como base do desenho de intervenção na população."
+            },
+            {
+              "titulo": "Genomic epidemiology reveals multiple introductions of Zika virus into the United States",
+              "revista": "Nature",
+              "ano": "2017",
+              "doi": "10.1038/nature22400",
+              "pmid": "28538723",
+              "por_que_marco": "Sequenciou vírus de pacientes e de Aedes aegypti coletados no mesmo surto e datou o início da transmissão local meses antes da detecção, a partir de pelo menos quatro introduções."
+            },
+            {
+              "titulo": "Establishment and cryptic transmission of Zika virus in Brazil and the Americas",
+              "revista": "Nature",
+              "ano": "2017",
+              "doi": "10.1038/nature22401",
+              "pmid": "28538727",
+              "por_que_marco": "Laboratório móvel percorrendo o Nordeste brasileiro: 54 genomas reconstruíram a circulação do ZIKV anterior à confirmação dos primeiros casos."
+            },
+            {
+              "titulo": "Multiplex PCR method for MinION and Illumina sequencing of Zika and other virus genomes directly from clinical samples",
+              "revista": "Nature Protocols",
+              "ano": "2017",
+              "doi": "10.1038/nprot.2017.066",
+              "pmid": "28538739",
+              "por_que_marco": "Protocolo de enriquecimento por PCR multiplex que dispensa isolamento viral e roda em campo sem internet; é a base técnica que tornou a genômica de surto portátil."
+            },
+            {
+              "titulo": "Tracking virus outbreaks in the twenty-first century",
+              "revista": "Nature Microbiology",
+              "ano": "2019",
+              "doi": "10.1038/s41564-018-0296-2",
+              "pmid": "30546099",
+              "por_que_marco": "Mapeia, pergunta a pergunta, o que o sequenciamento e a filogenética respondem em um surto, da caracterização inicial ao rastreio de cadeias."
+            },
+            {
+              "titulo": "Nextstrain: real-time tracking of pathogen evolution",
+              "revista": "Bioinformatics",
+              "ano": "2018",
+              "doi": "10.1093/bioinformatics/bty407",
+              "pmid": "29790939",
+              "por_que_marco": "Banco de genomas, pipeline de filodinâmica e visualização interativa em uma peça só, com integração de dados geográficos e de hospedeiro."
+            },
+            {
+              "titulo": "The potential of genomics for infectious disease forecasting",
+              "revista": "Nature Microbiology",
+              "ano": "2022",
+              "doi": "10.1038/s41564-022-01233-6",
+              "pmid": "36266338",
+              "por_que_marco": "Faz o balanço crítico do campo e registra que os estudos genômicos seguiram majoritariamente retrospectivos, à margem dos modelos de previsão."
+            },
+            {
+              "titulo": "Genetic diversity of the African malaria vector Anopheles gambiae",
+              "revista": "Nature",
+              "ano": "2017",
+              "doi": "10.1038/nature24995",
+              "pmid": "29186111",
+              "por_que_marco": "765 genomas de quinze localidades africanas, mais de 50 milhões de SNPs, estrutura populacional e seleção recente nos loci de resistência: a contraparte vetorial da vigilância genômica."
+            },
+            {
+              "titulo": "Improved reference genome of Aedes aegypti informs arbovirus vector control",
+              "revista": "Nature",
+              "ano": "2018",
+              "doi": "10.1038/s41586-018-0692-z",
+              "pmid": "30429615",
+              "por_que_marco": "AaegL5 trouxe variação de número de cópias em glutationa S-transferases e candidatos de QTL para competência vetorial para dengue e para resistência a inseticida."
+            },
+            {
+              "titulo": "Xenosurveillance reflects traditional sampling techniques for the identification of human pathogens: A comparative study in West Africa",
+              "revista": "PLoS Neglected Tropical Diseases",
+              "ano": "2018",
+              "doi": "10.1371/journal.pntd.0006348",
+              "pmid": "29561834",
+              "por_que_marco": "Primeira comparação sistemática entre xenovigilância e punção digital: o sangue retirado de mosquitos ingurgitados devolveu leituras equivalentes para dois vírus humanos."
+            }
+          ],
+          "intersecao_luchm": "A reconstrução de cadeias de transmissão por genoma viral trata a competência vetorial como constante, enquanto a nossa bancada mede exatamente o que varia nela: população de Aedes, microbiota, estado metabólico do repasto. O cruzamento está em parear linhagem sequenciada com infecção experimental na colônia local, e em usar o mosquito ingurgitado como instrumento de coleta, como na xenovigilância.",
+          "intersecoes_luchm": [
+            {
+              "programa": "Imunidade de Vetores & RNAi",
+              "ponto_cego": "As filogenias de surto atribuem a dinâmica à linhagem viral e à mobilidade humana. A competência da população local de Aedes aegypti entra como constante, embora AaegL5 tenha mapeado candidatos de QTL que a fazem variar entre populações.",
+              "hipotese_lateral": "Infecção experimental da colônia do insetário com isolados das linhagens que circulam no território, sequenciadas no mesmo período, medindo taxa de infecção do intestino médio, disseminação e título em glândula salivar por linhagem, com leitura das vias de siRNA (Dicer-2, Ago-2)."
+            },
+            {
+              "programa": "Repasto Sanguíneo HFHS & Metabolismo do Vetor",
+              "ponto_cego": "Nenhum modelo de transmissão representa o estado metabólico de quem é picado. O sangue hiperlipídico e hiperglicêmico altera peroxidação lipídica mediada por hemo, gotas lipídicas e sobrevida da fêmea, e tudo isso entra na capacidade vetorial pelos termos de sobrevida diária e de período extrínseco de incubação.",
+              "hipotese_lateral": "Estimar, na nossa própria bancada, quanto o repasto HFHS desloca o período extrínseco de incubação e a sobrevida, e levar esses dois parâmetros medidos para dentro de um cálculo de capacidade vetorial, em vez dos valores de literatura obtidos com sangue de doador padrão."
+            },
+            {
+              "programa": "Xenovigilância & Plataforma de Insetos Vetores",
+              "ponto_cego": "A coleta entomológica de rotina trata o mosquito capturado como objeto de identificação de espécie e de teste de resistência. O conteúdo do repasto é descartado.",
+              "hipotese_lateral": "Testar, em Aedes e Anopheles da PIV, o sangue ingurgitado como matriz de detecção de patógeno humano circulante e de anticorpo, com metagenômica e com o protocolo de amplicon multiplex, estabelecendo a janela de tempo pós-repasto em que o sinal ainda é recuperável na nossa condição de insetário."
+            }
+          ],
+          "pontos_aprofundamento": [
+            "Fêmeas de Aedes aegypti da colônia local alimentadas com sangue HFHS alteram o período extrínseco de incubação de DENV o bastante para mudar a capacidade vetorial calculada, mantidas a temperatura e a umidade do insetário?",
+            "Quanto tempo depois do repasto o genoma de um arbovírus ou de Plasmodium ainda é recuperável, por amplicon multiplex, do conteúdo intestinal de fêmeas mantidas nas nossas condições, e qual o limite de detecção por fêmea?",
+            "Linhagens virais separadas por poucas substituições em uma mesma janela epidêmica produzem taxas de disseminação distintas na mesma colônia, ou a variação observada é dominada pela população de mosquito?"
           ]
         }
       ],
