@@ -149,6 +149,81 @@
         "Em reconstruções 3D por FIB-SEM no CENABIO, ângulos de contato agudos entre gotas lipídicas, acidocalcisomos e vacúolos refletem molhabilidade capilar ativa entre fases imiscíveis?",
         "A estabilidade de complexos ribonucleoproteicos pós-repasto (como o eixo EF1A2-PABP) em Aedes depende de separação de fase sensível ao estresse oxidativo por hemo?"
       ]
+    },
+    {
+      "id": "marcia-castro",
+      "nome": "Profa. Marcia Caldas de Castro, PhD",
+      "instituicao": "Department of Global Health and Population, Harvard T.H. Chan School of Public Health, Boston, EUA",
+      "foto_icone": "🗺️",
+      "area_primaria": "Demografia, Análise Espacial e Epidemiologia de Populações",
+      "conceito_chave": "O Risco de Transmissão como Variável Espacial e Demográfica, Medida em Município e Domicílio",
+      "por_que_nao_obvia": "A unidade de análise dela é o setor censitário, o domicílio e a série temporal de nascimentos, não o intestino médio. Castro é demógrafa de formação, com doutorado em Demografia por Princeton, e chega à malária e às arboviroses por sensoriamento remoto, sistemas de informação geográfica e estatística espacial. O resultado é que ela produz exatamente o termo que falta nos nossos experimentos: o denominador populacional e a estrutura espacial em que a competência vetorial que medimos na bancada se converte, ou não, em transmissão.",
+      "historia": "A trajetória começa na geografia e na demografia, não na parasitologia. Em 2006, com Monte-Mór, Sawyer e Singer, Castro publicou no PNAS o trabalho sobre risco de malária na fronteira amazônica, a partir do projeto de assentamento de Machadinho, em Rondônia. A análise integrou sensoriamento remoto, levantamento de campo e avaliação etnográfica, e descreveu a malária de fronteira como fenômeno que opera em três escalas espaciais simultâneas: o indivíduo, a comunidade e o nível estadual e nacional.\n\nO achado central é uma inversão ao longo do tempo. Nos primeiros anos do assentamento, o risco é dominado por fatores ambientais, pela transformação do ecossistema que cria criadouros de Anopheles darlingi. Com o avanço do desmatamento e a instalação de agricultura, pecuária e perímetro urbano, a transmissão cai de forma substancial, e o risco de infecção nova passa a ser governado por comportamento humano. A mesma paisagem, em dois momentos, exige duas intervenções diferentes.\n\n### A escala urbana e o criadouro como objeto de planejamento\n\nEm Dar es Salaam, Castro participou do trabalho que cruzou levantamento de agricultura urbana com monitoramento larvário de rotina em 16,8 km². A proporção de habitats com larvas de Anopheles foi 1,7 vez maior nas áreas agrícolas do que nas demais, com preditores identificados no nível da horta: tipo de canteiro, tamanho do terreno, irrigação por poço, cultivo de cana ou de hortaliças folhosas. Os criadouros originados pela agricultura urbana responderam por menos de um quinto do total da cidade, o que define o limite do que esse eixo de controle pode entregar (Geospatial Health, 2009).\n\n### Duas emergências e o mesmo instrumento\n\nEm 2018, no PNAS, Castro e colaboradores mediram o efeito demográfico da epidemia de Zika: análise de séries temporais de nascimentos, óbitos fetais e internações por complicações de aborto em estados brasileiros entre 2010 e 2016, com 119.095 nascimentos a menos que o previsto, concentrados após abril de 2016. A epidemia deixou marca na estrutura etária do país, e não só na clínica.\n\nEm 2021, na Science, o mesmo método foi aplicado à covid-19: dados diários municipais de casos e óbitos, com indicadores de agrupamento, trajetória, velocidade e intensidade do deslocamento da epidemia para o interior, cruzados com índices de medidas de política. A conclusão foi de que nenhuma narrativa única explica a diversidade de padrões, e que a falha em implantar resposta pronta, coordenada e equitativa em um contexto de desigualdade local acentuada alimentou a disseminação.\n\n### O sistema que gera o dado\n\nCastro coordenou a análise dos trinta anos do SUS publicada no Lancet em 2019, que discute governança, financiamento e desigualdade geográfica de acesso. É literatura de sistema de saúde, e é também a descrição da máquina que produz a notificação de caso que alimenta toda a vigilância de arbovirose e de malária no país.\n\n### Onde ela encontra a entomologia\n\nNa revisão sobre desafios da eliminação da malária no Brasil, com Marcelo Ferreira, da USP, o argumento é explicitamente entomológico em parte: a prevalência alta de infecções assintomáticas e submicroscópicas, a ausência de droga anti-recaída segura e a necessidade de melhores estratégias de controle vetorial onde o Anopheles apresenta comportamento de picada altamente variável (Malaria Journal, 2016). Em 2022, a síntese do centro de excelência em pesquisa em malária na Amazônia registra que Nyssorhynchus darlingi passou a alimentar-se e repousar predominantemente fora do domicílio, o que reduz a eficiência da borrifação residual e do mosquiteiro impregnado.\n\nHoje ela é Andelot Professor of Demography e chefe do Departamento de Global Health and Population em Harvard, dirige o Brazil Studies Program do David Rockefeller Center for Latin American Studies e atuou como co-chair da consulta técnica da OMS sobre carga e resposta à malária em áreas urbanas.",
+      "papers_marco": [
+        {
+          "titulo": "Malaria risk on the Amazon frontier",
+          "revista": "Proceedings of the National Academy of Sciences",
+          "ano": "2006",
+          "doi": "10.1073/pnas.0510576103",
+          "pmid": "16461902",
+          "por_que_marco": "Formulou a malária de fronteira em três escalas espaciais e mostrou a inversão do risco ao longo do tempo de assentamento: ambiental no início, comportamental depois do desmatamento e da urbanização."
+        },
+        {
+          "titulo": "Urban agriculture and Anopheles habitats in Dar es Salaam, Tanzania",
+          "revista": "Geospatial Health",
+          "ano": "2009",
+          "doi": "10.4081/gh.2009.220",
+          "pmid": "19440962",
+          "por_que_marco": "Quantificou o criadouro urbano no nível da horta: 1,7 vez mais habitats com larvas de Anopheles em área agrícola, com preditores de solo, irrigação e cultivo, e menos de um quinto dos criadouros da cidade."
+        },
+        {
+          "titulo": "Challenges for malaria elimination in Brazil",
+          "revista": "Malaria Journal",
+          "ano": "2016",
+          "doi": "10.1186/s12936-016-1335-1",
+          "pmid": "27206924",
+          "por_que_marco": "Revisão com Marcelo Ferreira que organiza os obstáculos da eliminação, do reservatório assintomático e submicroscópico ao comportamento de picada variável do Anopheles."
+        },
+        {
+          "titulo": "Implications of Zika virus and congenital Zika syndrome for the number of live births in Brazil",
+          "revista": "Proceedings of the National Academy of Sciences",
+          "ano": "2018",
+          "doi": "10.1073/pnas.1718476115",
+          "pmid": "29844186",
+          "por_que_marco": "Mediu o efeito demográfico da epidemia por série temporal: 119.095 nascimentos a menos que o previsto entre setembro de 2015 e dezembro de 2016."
+        },
+        {
+          "titulo": "Brazil's unified health system: the first 30 years and prospects for the future",
+          "revista": "The Lancet",
+          "ano": "2019",
+          "doi": "10.1016/S0140-6736(19)31243-7",
+          "pmid": "31303318",
+          "por_que_marco": "Análise dos trinta anos do SUS, da governança ao financiamento: é a descrição do sistema que produz a notificação de caso sobre a qual toda a vigilância brasileira é construída."
+        },
+        {
+          "titulo": "Spatiotemporal pattern of COVID-19 spread in Brazil",
+          "revista": "Science",
+          "ano": "2021",
+          "doi": "10.1126/science.abh1558",
+          "pmid": "33853971",
+          "por_que_marco": "Mediu agrupamento, trajetória, velocidade e intensidade do avanço da epidemia para o interior, município a município, cruzando com índices de medidas de política."
+        },
+        {
+          "titulo": "Evidence-Based Malaria Control and Elimination in the Amazon: Input from the International Center of Excellence in Malaria Research Network in Peru and Brazil",
+          "revista": "The American Journal of Tropical Medicine and Hygiene",
+          "ano": "2022",
+          "doi": "10.4269/ajtmh.21-1272",
+          "pmid": "36228907",
+          "por_que_marco": "Registra a mudança de comportamento de Nyssorhynchus darlingi para alimentação e repouso fora do domicílio, que retira eficiência da borrifação residual e do mosquiteiro impregnado."
+        }
+      ],
+      "intersecao_luchm": "Castro fornece o termo que a nossa bancada não mede e sem o qual a competência vetorial não vira transmissão: quantas pessoas, onde, expostas em que momento da ocupação do território. O encaixe mais direto está no eixo de xenovigilância e na Plataforma de Insetos Vetores, onde a escolha de ponto de coleta é hoje operacional e poderia ser estratificada pelos mesmos critérios espaciais que ela usa; e no modelo de malária de fronteira, que prevê uma transição de risco ambiental para risco comportamental cuja contraparte entomológica, em densidade e em comportamento de picada do vetor, é mensurável.",
+      "por_que_importa_luchm": "Castro fornece o termo que a nossa bancada não mede e sem o qual a competência vetorial não vira transmissão: quantas pessoas, onde, expostas em que momento da ocupação do território. O encaixe mais direto está no eixo de xenovigilância e na Plataforma de Insetos Vetores, onde a escolha de ponto de coleta é hoje operacional e poderia ser estratificada pelos mesmos critérios espaciais que ela usa; e no modelo de malária de fronteira, que prevê uma transição de risco ambiental para risco comportamental cuja contraparte entomológica, em densidade e em comportamento de picada do vetor, é mensurável.",
+      "pontos_aprofundamento": [
+        "A transição de risco ambiental para risco comportamental descrita em Machadinho tem assinatura entomológica reconhecível, em densidade larvária, taxa de paridade e horário de picada de Anopheles, que a PIV possa medir em um gradiente de idade de ocupação?",
+        "Se o Nyssorhynchus darlingi passou a picar e repousar fora do domicílio, qual o desenho de coleta que a xenovigilância precisa adotar para que o sangue ingurgitado continue representando a população humana do local, e não apenas quem fica ao relento?",
+        "Os parâmetros de capacidade vetorial que medimos no insetário, com sangue de doador padrão e temperatura constante, sobrevivem ao recorte espacial dela, ou mudam de valor entre município de fronteira recente e município consolidado?"
+      ]
     }
   ],
   "temas_expansao": [
