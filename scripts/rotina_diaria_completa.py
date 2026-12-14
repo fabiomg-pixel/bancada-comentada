@@ -50,17 +50,17 @@ def executar():
     obsidian_script = os.path.join(SCRIPTS_DIR, "sync_obsidian.py")
     sb_dir = get_second_brain_dir()
     if os.path.exists(sync_script) and sb_dir:
-        print(f"\n[Passo 1/6] Sincronizando marcações com Second Brain ({sb_dir})...")
+        print(f"\n[Passo 1/7] Sincronizando marcações com Second Brain ({sb_dir})...")
         code, _, err = run_step([sys.executable, sync_script])
         if code == 0:
             print("   ✅ Second Brain sincronizado.")
         else:
             print(f"   ⚠️ Aviso na sincronização: {err}")
     else:
-        print("\n[Passo 1/6] Ambiente sem Second Brain local: pulando etapa Logseq.")
+        print("\n[Passo 1/7] Ambiente sem Second Brain local: pulando etapa Logseq.")
 
     # PASSO 2: Importar janela rolante de 14 dias da captura v6
-    print("\n[Passo 2/6] Importando depósitos da revista do claude.ai (data/captura_v6/, janela 14d)...")
+    print("\n[Passo 2/7] Importando depósitos da revista do claude.ai (data/captura_v6/, janela 14d)...")
     import_script = os.path.join(SCRIPTS_DIR, "importar_v6.py")
     code, out, err = run_step([sys.executable, import_script])
     print("   " + (out or err).replace("\n", "\n   "))
@@ -76,7 +76,7 @@ def executar():
         sys.exit(1)
 
     # PASSO 3: Horizonte Lateral
-    print("\n[Passo 3/6] Atualizando dossiê Horizonte Lateral...")
+    print("\n[Passo 3/7] Atualizando dossiê Horizonte Lateral...")
     cultural_script = os.path.join(SCRIPTS_DIR, "gerar_radar_cultural.py")
     if os.path.exists(cultural_script):
         code, _, err = run_step([sys.executable, cultural_script])
@@ -86,7 +86,7 @@ def executar():
             print(f"   ⚠️ Aviso no Horizonte Lateral: {err}")
 
     # PASSO 4: Triagem Híbrida + Enriquecimento Analítico em 5 Blocos
-    print("\n[Passo 4/6] Executando triagem híbrida (v6 + High-Impact + LUCHM) e enriquecimento em 5 blocos...")
+    print("\n[Passo 4/7] Executando triagem híbrida (v6 + High-Impact + LUCHM) e enriquecimento em 5 blocos...")
     reclass_script = os.path.join(SCRIPTS_DIR, "reclassificar.py")
     code, out, err = run_step([sys.executable, reclass_script])
     if code == 0:
@@ -105,23 +105,35 @@ def executar():
 
     # PASSO 5: Sincronização Curada e Não-Destrutiva com Obsidian (LUCHM_Brain)
     if os.path.exists(obsidian_script) and os.path.exists("/Users/fabiogomes/Documents/LUCHM_Brain"):
-        print("\n[Passo 5/6] Sincronizando artigos essenciais e bookmarks com o Obsidian (LUCHM_Brain)...")
+        print("\n[Passo 5/7] Sincronizando artigos essenciais e bookmarks com o Obsidian (LUCHM_Brain)...")
         code, out, err = run_step([sys.executable, obsidian_script])
         if code == 0:
             print("   ✅ " + (out or "Obsidian atualizado.").replace("\n", "\n   "))
         else:
             print(f"   ⚠️ Aviso no sync Obsidian: {err}")
     else:
-        print("\n[Passo 5/6] Ambiente sem LUCHM_Brain local: pulando sync Obsidian.")
+        print("\n[Passo 5/7] Ambiente sem LUCHM_Brain local: pulando sync Obsidian.")
 
     # PASSO 6: Síntese Neural Contínua + Backup Drive + Retenção MP3
-    print("\n[Passo 6/6] Sintetizando boletim narrado contínuo (25-28 min)...")
+    print("\n[Passo 6/7] Sintetizando boletim narrado contínuo (25-28 min)...")
     podcast_script = os.path.join(SCRIPTS_DIR, "gerar_podcast_28min.py")
     code, out, err = run_step([sys.executable, podcast_script])
     if code == 0:
         print("   ✅ Boletim narrado sintetizado e sincronizado com sucesso.")
     else:
         print(f"   ⚠️ Aviso na geração de áudio: {err}")
+
+    # PASSO 7: Leitura do dia em EPUB para o ElevenReader (20-30 min de escuta)
+    print("\n[Passo 7/7] Montando a leitura do dia em EPUB (destaques, cerca de 25 min)...")
+    leitura_script = os.path.join(SCRIPTS_DIR, "gerar_leitura_eleven.py")
+    if os.path.exists(leitura_script):
+        code, out, err = run_step([sys.executable, leitura_script])
+        if code == 0:
+            print("   " + (out or "Leitura gerada.").replace("\n", "\n   "))
+        elif code == 10:
+            print("   ⚠️ Sem artigos novos do dia: leitura não gerada.")
+        else:
+            print(f"   ⚠️ Aviso na geração da leitura: {err}")
 
     print("\n" + "=" * 70)
     print("🏁 ROTINA DIÁRIA CONCLUÍDA COM SUCESSO!")

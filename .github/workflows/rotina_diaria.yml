@@ -47,7 +47,7 @@ jobs:
         run: |
           git config --global user.name "GitHub Actions Bot"
           git config --global user.email "actions@github.com"
-          git add data/ index.html audio/
+          git add data/ index.html audio/ leitura/
           if git diff --staged --quiet; then
             echo "Nada novo para gravar."
             exit 0
