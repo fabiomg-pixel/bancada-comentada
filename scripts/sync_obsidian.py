@@ -6,7 +6,9 @@ Regras editoriais:
 - Envia para `02_Fontes/Papers/` APENAS artigos:
   1. Essenciais identificados pela curadoria (`importancia == "alta"`), OU
   2. Salvos via ícone de bookmark (`catalogo` em `data/interacoes.json`), OU
-  3. Anotados pela equipe (`anotacoes` em `data/interacoes.json`).
+  3. Anotados pela equipe (`anotacoes` em `data/interacoes.json`), OU
+  4. Com ficha de bancada escrita por alguém (`leitura.<uid>.fichas` em `data/interacoes.json`,
+     bloco que a página passou a enviar em 14/12/2026).
 - Atualiza notas existentes de forma NÃO-DESTRUTIVA: preserva `status_leitura` editado,
   tags extras e toda a seção manual a partir de `## 🔗 Conexões com o LUCHM` / `## 📝 Notas Pessoais`.
 - Incorpora o enriquecimento completo em 5 blocos (`resumo_blocos`), `faisca_lateral`,
@@ -70,7 +72,7 @@ def yaml_escape(val: str) -> str:
 
 def load_interacoes_merged(interacoes_path: Path, fetch_remote: bool = True) -> dict:
     """Carrega data/interacoes.json local e mescla com origin/main sem exigir working tree limpo."""
-    local_data = {"sinais": {}, "catalogo": [], "anotacoes": []}
+    local_data = {"sinais": {}, "catalogo": [], "anotacoes": [], "leitura": {}}
     if interacoes_path.exists():
         try:
             local_data = json.loads(interacoes_path.read_text(encoding="utf-8"))
@@ -100,7 +102,7 @@ def load_interacoes_merged(interacoes_path: Path, fetch_remote: bool = True) -> 
         if res.returncode == 0 and res.stdout.strip():
             remote_data = json.loads(res.stdout)
             # Usar o mais recente por timestamp, preservando união de usuários
-            merged = {"sinais": {}, "catalogo": [], "anotacoes": []}
+            merged = {"sinais": {}, "catalogo": [], "anotacoes": [], "leitura": {}}
 
             cat_by_uid = {}
             for src in (local_data, remote_data):
@@ -121,6 +123,15 @@ def load_interacoes_merged(interacoes_path: Path, fetch_remote: bool = True) -> 
             merged["anotacoes"] = list(anot_by_uid.values())
 
             merged["sinais"] = {**(local_data.get("sinais") or {}), **(remote_data.get("sinais") or {})}
+
+            # Fichas de bancada: uma entrada por pessoa, a mais recente por carimbo de hora.
+            leitura_por_uid = {}
+            for src in (local_data, remote_data):
+                for uid, bloco in (src.get("leitura") or {}).items():
+                    prev = leitura_por_uid.get(uid)
+                    if not prev or (bloco.get("atualizado") or "") >= (prev.get("atualizado") or ""):
+                        leitura_por_uid[uid] = bloco
+            merged["leitura"] = leitura_por_uid
             merged["atualizado_em"] = max(
                 str(local_data.get("atualizado_em") or ""),
                 str(remote_data.get("atualizado_em") or ""),
@@ -167,6 +178,19 @@ def load_importados_merged(importados_path: Path, fetch_remote: bool = True) -> 
             print(f"Aviso ao consultar importados.json remoto: {e}")
 
     return list(by_id.values())
+
+
+def extract_fichas_index(interacoes: dict) -> dict[str, list[dict]]:
+    """Fichas de bancada por artigo: {id_do_artigo: [{autor, achado, limite, aplica, em}]}."""
+    fichas: dict[str, list[dict]] = {}
+    for uid, bloco in (interacoes.get("leitura") or {}).items():
+        for aid, ficha in ((bloco or {}).get("fichas") or {}).items():
+            if not isinstance(ficha, dict):
+                continue
+            if not any(str(ficha.get(c) or "").strip() for c in ("achado", "limite", "aplica")):
+                continue
+            fichas.setdefault(str(aid), []).append({**ficha, "autor": uid})
+    return fichas
 
 
 def extract_interactions_index(interacoes: dict) -> tuple[dict[str, list[str]], dict[str, list[dict]]]:
@@ -327,7 +351,7 @@ def _is_unmodified_manual_template(tail: str) -> bool:
     return True
 
 
-def build_auto_body(art: dict, anotacoes: list[dict], motivos: list[str]) -> str:
+def build_auto_body(art: dict, anotacoes: list[dict], motivos: list[str], fichas: list[dict] | None = None) -> str:
     titulo = (art.get("titulo") or "Sem Título").strip()
     autores = (art.get("autores") or "Desconhecido").strip()
     revista = (art.get("revista") or "Periódico").strip()
@@ -377,6 +401,17 @@ def build_auto_body(art: dict, anotacoes: list[dict], motivos: list[str]) -> str
     if faisca:
         lines += ["## ⚡ Faísca Lateral (Próximo Experimento)", faisca, ""]
 
+    for ficha in (fichas or []):
+        autor = ficha.get("autor") or "grupo"
+        data_f = str(ficha.get("em") or "")[:10]
+        cabecalho = f"## 🧪 Ficha de Bancada — `[[{autor}]]`" + (f" ({data_f})" if data_f else "")
+        lines += [cabecalho, ""]
+        for campo, rotulo in (("achado", "Achado"), ("limite", "Limite"), ("aplica", "Onde se aplica")):
+            valor = clean_html_text(str(ficha.get(campo) or "")).strip()
+            if valor:
+                lines.append(f"- **{rotulo}:** {valor}")
+        lines.append("")
+
     if anotacoes:
         lines += ["## 🗒️ Anotações da Bancada", ""]
         for an in anotacoes:
@@ -400,6 +435,7 @@ def render_note(
     mocs: list[str],
     motivos: list[str],
     anotacoes: list[dict],
+    fichas: list[dict] | None = None,
     status_leitura: str = "triado",
     manual_section: str | None = None,
 ) -> str:
@@ -450,7 +486,7 @@ status_leitura: {status_leitura}
 ---
 """
 
-    auto_body = build_auto_body(art, anotacoes, motivos)
+    auto_body = build_auto_body(art, anotacoes, motivos, fichas)
 
     if manual_section is None:
         hipoteses, experimentos = resolve_cross_links(art)
@@ -540,6 +576,7 @@ def sync_obsidian(
 
     interacoes = load_interacoes_merged(interacoes_path, fetch_remote=fetch_remote)
     bookmarks_idx, anotacoes_idx = extract_interactions_index(interacoes)
+    fichas_idx = extract_fichas_index(interacoes)
     importados_list = load_importados_merged(importados_path, fetch_remote=fetch_remote)
 
     existing_by_pmid = index_existing_papers(papers_dir)
@@ -552,10 +589,12 @@ def sync_obsidian(
         is_alta = (art.get("importancia") or "").strip().lower() == "alta"
         is_bookmarked = any(k in bookmarks_idx for k in keys)
         art_anots = []
+        art_fichas = []
         for k in keys:
             art_anots.extend(anotacoes_idx.get(k, []))
+            art_fichas.extend(fichas_idx.get(k, []))
 
-        if not (is_alta or is_bookmarked or art_anots):
+        if not (is_alta or is_bookmarked or art_anots or art_fichas):
             continue
 
         motivos = []
@@ -565,9 +604,11 @@ def sync_obsidian(
             motivos.append("bookmark")
         if art_anots:
             motivos.append("anotado")
+        if art_fichas:
+            motivos.append("ficha")
 
         seen_keys.update(keys)
-        selecionados.append((art, motivos, art_anots))
+        selecionados.append((art, motivos, art_anots, art_fichas))
 
     for imp in importados_list:
         keys = {str(imp.get(k) or "").strip() for k in ("_id", "pmid", "doi") if imp.get(k)}
@@ -599,7 +640,7 @@ def sync_obsidian(
             "resumo_blocos": imp.get("resumo_blocos") or {},
         }
         seen_keys.update(keys)
-        selecionados.append((norm_imp, ["importado"], anots))
+        selecionados.append((norm_imp, ["importado"], anots, []))
 
     selecionados.sort(key=lambda pair: float(pair[0].get("score", 0) or 0), reverse=True)
 
@@ -608,7 +649,7 @@ def sync_obsidian(
     inalterados = 0
     preserved_pmids = set()
 
-    for art, motivos, art_anots in selecionados:
+    for art, motivos, art_anots, art_fichas in selecionados:
         pmid = sanitize_filename(art.get("pmid") or art.get("_id") or "sem_id")
         preserved_pmids.add(pmid)
         ano = art.get("ano") or datetime.now().year
@@ -634,6 +675,7 @@ def sync_obsidian(
             mocs=mocs,
             motivos=motivos,
             anotacoes=art_anots,
+            fichas=art_fichas,
             status_leitura=status_leitura,
             manual_section=manual_section,
         )
@@ -669,7 +711,7 @@ def sync_obsidian(
 
     print(
         f"Obsidian Sync ({'DRY-RUN' if dry_run else 'OK'}): "
-        f"{len(selecionados)} elegíveis (alta/bookmark/anotado) | "
+        f"{len(selecionados)} elegíveis (alta/bookmark/anotado/ficha) | "
         f"{novos} novos, {atualizados} atualizados, {inalterados} inalterados"
         + (f" | Limpeza: {removidos} ruídos removidos ({preservados_editados} editados preservados)" if clean_noise else "")
     )
