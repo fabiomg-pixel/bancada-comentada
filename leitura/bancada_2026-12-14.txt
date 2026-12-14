@@ -1,0 +1,154 @@
+Bancada Comentada — 14 de dezembro de 2026
+
+1. Rapid reshaping of mosquito olfactory circuits during specialization on human hosts
+
+Rapid reshaping of mosquito olfactory circuits during specialization on human hosts. Weiss L e colaboradores, bioRxiv (preprint), 2026.
+
+Racional. A especialização de Aedes aegypti aegypti em hospedeiro humano ocorreu em menos de 5.000 anos, prazo curto para mudança de circuito neural, e a subespécie formosus mantém o comportamento ancestral. O que mudou no lobo antenal durante essa especialização não estava mapeado em termos de volume de glomérulo. Os autores perguntam se a preferência por odor humano veio acompanhada de remodelação da arquitetura glomerular e qual classe de neurônio receptor está envolvida. A hipótese testada liga mudança de preferência a reorganização de glomérulos de neurônios ORco+.
+
+Método. Morfometria tridimensional de glomérulos do lobo antenal em cinco linhagens, cobrindo as duas subespécies, com reconstrução de volume glomerular por imagem. Knockout de ORco, o correceptor obrigatório dos receptores odorantes, foi gerado e testado nas duas subespécies, o que separa a contribuição dessa classe de neurônio da contribuição de outras vias quimiossensoriais. A preferência por odor humano foi medida nos animais selvagens e nos knockouts. O delineamento compara arquitetura neural e comportamento no mesmo conjunto de linhagens. Trata-se de preprint em bioRxiv, sem revisão por pares.
+
+Resultados. Pelo menos uma dúzia de glomérulos do lobo antenal foi remodelada na linhagem especializada em humano em relação à ancestral. Os dez maiores aumentos de volume envolvem glomérulos inervados por neurônios ORco+, o que concentra o sinal em uma classe de receptor. Knockouts de ORco reduziram a preferência por odor humano nas duas subespécies, resultado que mostra dependência funcional da via, e não apenas correlação anatômica. Os autores situam o conjunto como remodelação rápida de circuito acompanhando a especialização de hospedeiro. Por ser preprint, os números ainda não passaram por revisão por pares.
+
+Conexões no acervo. Ecological Genomics of Preference for Human Hosts in the Native Range of the Dengue Mosquito, Mol Ecol, 2026, que entrou no acervo em 9 de dezembro de 2026. Amostragem ampla no Sahel com olfactômetro de dupla escolha e genomas de baixa cobertura: preferência por humanos em Aedes aegypti é generalizada na região; a ancestralidade genômica a prediz e um subconjunto do genoma prediz melhor. Mitochondrial dynamics in orthoflavivirus infection: insights from human and mosquito hosts, Npj Viruses, 2026, que entrou no acervo em 26 de novembro de 2026. Revisão de Stevens e Miesen: orthoflavivírus causam infecção aguda com ativação imune e dano em humanos, mas persistem por toda a vida do mosquito sem patologia evidente; a dinâmica mitocondrial e a comunicação entre organelas são propostas como determinantes dessa diferença.
+
+História do grupo. O autor sênior é McBride CS, com 53 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2025 e 2026: Odorant receptor coexpression and multi-expression in the dengue mosquito, em Nat Commun, 2026; Small RNA genomics of Aedes aegypti mosquitoes discovers infectious viruses that trigger an RNA interference response, em Nat Commun, 2026; Ancient origin of an urban underground mosquito, em Science, 2025.
+
+2. Persistence and spread of the malaria-blocking symbiont Microsporidia MB in Anopheles arabiensis
+
+Persistence and spread of the malaria-blocking symbiont Microsporidia MB in Anopheles arabiensis. Barreaux P e colaboradores, bioRxiv (preprint), 2026.
+
+Racional. Microsporidia MB bloqueia Plasmodium falciparum em Anopheles arabiensis, o que o torna candidato a ferramenta de bloqueio de transmissão. Uma ferramenta desse tipo depende de que o simbionte persista e se espalhe na população sem seleção artificial e sem custo de aptidão para o hospedeiro. Os autores perguntam qual a dinâmica de prevalência ao longo de gerações de colônia e por que rota o simbionte se transmite. A hipótese é de transmissão sobretudo materna, com contribuição sexual a esclarecer.
+
+Método. Triagem multigeracional de colônia de An. arabiensis ao longo de 32 gerações, com 12.555 mosquitos avaliados e sem seleção aplicada para o simbionte. Linhagens-irmãs MB positivas e MB negativas foram estabelecidas para medir custo de aptidão em oito linhagens. Cruzamentos recíprocos separaram transmissão vertical materna de transmissão sexual, com leitura da prevalência em filhas e filhos de mães infectadas. O desenho mede persistência, rota de transmissão e aptidão no mesmo sistema de colônia. Trata-se de preprint em bioRxiv, sem revisão por pares.
+
+Resultados. A prevalência de Microsporidia MB subiu de 16,1 por cento para 85,7 por cento em 32 gerações de colônia, sem seleção aplicada. A transmissão foi sobretudo materna e com viés de sexo: 97,5 por cento das filhas e 45 por cento dos filhos de mães infectadas carregaram o simbionte. Não houve custo de aptidão consistente nas oito linhagens avaliadas, o que os autores leem como compatível com o espalhamento observado. A combinação de transmissão materna quase completa para filhas, viés de sexo e ausência de custo é o conjunto que sustenta a subida de prevalência. Os números são de colônia de laboratório, e o preprint não estabelece a mesma dinâmica em população de campo.
+
+Conexões no acervo. Modelling modified insect release interventions for malaria control: a scoping review and thematic comparison with dengue, Proc Biol Sci, 2026, que entrou no acervo em 18 de novembro de 2026. Revisão de escopo de 110 estudos de modelos de liberação de insetos modificados (Wolbachia) para malária, comparados a modelos de dengue em Aedes aegypti e a modelos de gene drive em Anopheles; entre as lacunas, efeitos de aptidão dependentes de contexto raramente entram (muitos assumem. Extreme Thermal Stress in Laboratory-Reared Anopheles arabiensis (Diptera: Culicidae) Mosquitoes: A Case for Temperature as an Insect Welfare Concern, Journal of the American Association for Laboratory Animal Science : JAALAS, 2026, que entrou no acervo em 14 de dezembro de 2026. Choque térmico extremo num insectário reduziu a longevidade de fêmeas de An.
+
+História do grupo. O autor sênior é Herren JK, com 40 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Host range of Microsporidia MB in aquatic macrofauna inhabiting Anopheles breeding sites, em Microbiol Spectr, 2026; Behaviour of the malaria vector Anopheles arabiensis infected with the endosymbiont Microsporidia MB: host seeking and cuticular hydrocarbons associated with mating, em Acta Trop, 2026; Modelling the temporal dynamics of Microsporidia MB prevalence in Anopheles mosquitoes under environmental variability, em Sci Rep, 2026.
+
+3. Envelope adaptation drives dengue virus spread in skin cells.
+
+Envelope adaptation drives dengue virus spread in skin cells.. Zhang J e colaboradores, PLoS pathogens, 2026.
+
+Racional. A pele do sítio da picada é o primeiro tecido do hospedeiro que o DENV encontra depois da transmissão pelo mosquito, e células de pele são pouco permissivas ao vírus. Falta saber quais determinantes virais sustentam a entrada e o espalhamento nesse tecido inicial. Os autores partiram da hipótese de que a adaptação a esse ambiente passa pela proteína de envelope (E), e usaram passagem seriada como forma de revelar quais substituições são selecionadas. A pergunta mecanística é se uma única troca em E basta para mudar o tropismo celular.
+
+Método. Passagem seriada de DENV em células de pele de baixa permissividade, seguida de sequenciamento para identificar substituições fixadas. A troca identificada no códon 327 de E foi reintroduzida por mutagênese dirigida em outras cepas antigenicamente próximas do mesmo sorotipo, para testar se o efeito é transferível. Espectrometria de massa mapeou as interações vírus-hospedeiro das partículas mutadas contra as parentais. Microscopia eletrônica apoiou a caracterização das partículas. O delineamento compara infectividade e espalhamento entre vírus isogênicos que diferem só nesse resíduo.
+
+Resultados. A passagem seriada em células de pele selecionou a substituição E327T, que aumentou a infectividade nesse tipo celular. Introduzida em outras cepas do mesmo sorotipo, a mesma troca também elevou a eficiência de infecção, o que indica efeito independente do fundo genético dentro do sorotipo. A proteômica mostrou alterações apenas menores no interactoma vírus-hospedeiro, de modo que o ganho não foi atribuído a um novo parceiro celular. Os autores propõem espalhamento viral melhorado dependente da estrutura de ordem superior de E; essa interpretação estrutural é hipótese proposta, não medida direta no artigo.
+
+Conexões no acervo. A trove of antiviral TRIM family E3 ligases in reptiles, Science (New York, N.Y.), 2026, que entrou no acervo em 4 de dezembro de 2026. Triagem de biblioteca de cDNA de iguana-verde identificou uma TRIM E3 ligase de réptil (harbingerTRIM) que reduz cerca de 10.000 vezes a replicação de dengue em células humanas; evolução experimental aponta o capsídeo de orthoflavivirus como determinante; o gene fica junto a um transposon Harbinger. Single-cell atlases of the midgut of four mosquito species reveal novel dengue virus pro-viral host factors in Aedes aegypti, PLoS biology, 2026, que entrou no acervo em 7 de dezembro de 2026. Atlas de célula única do intestino médio de Ae.
+
+História do grupo. O autor sênior é Ploss A, com 180 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Overcoming species barriers is only the beginning: New mouse models for hepatitis E virus infection, em J Hepatol, 2026; A versatile fluorescent reporter for Usutu virus drug screening and infection tracking, em PNAS Nexus, 2026; Mechanisms restricting hepatitis B virus cross-species transmission, em mBio, 2026.
+
+4. Integrated serological and entomological surveys reveal unrecognised endemic dengue transmission in northwestern Tanzania and guide arbovirus surveillance.
+
+Integrated serological and entomological surveys reveal unrecognised endemic dengue transmission in northwestern Tanzania and guide arbovirus surveillance.. Mosha JF e colaboradores, PLOS global public health, 2026.
+
+Racional. O risco de dengue na África é mal caracterizado, sobretudo em regiões sem surtos notificados, onde a transmissão pode estar ausente ou apenas não reconhecida. Na região de Mwanza, noroeste da Tanzânia, não há notificação de rotina de casos de dengue. Os autores perguntam se há transmissão humana e presença vetorial ao longo de um gradiente urbano-rural, e se os indicadores entomológicos e sorológicos apontam para o mesmo lugar. A hipótese testada é de transmissão endêmica, não de importação esporádica.
+
+Método. Inquérito transversal integrado, sorológico e entomológico, entre novembro de 2023 e fevereiro de 2024. Foram testados 808 frequentadores de unidades de saúde selecionados ao acaso, com testes rápidos para infecção corrente por vírus dengue e ELISA de IgG para exposição pregressa. Nas mesmas comunidades, mosquitos Aedes imaturos e adultos foram amostrados em 181 domicílios sorteados, por coleta de larvas, aspirador e armadilhas com atrativo. Modelagem catalítica estimou a força de infecção anual a partir do perfil de IgG por idade.
+
+Resultados. A prevalência de infecção corrente foi baixa, 5 por cento (37/808), enquanto 40 por cento (287/714) dos participantes tinham evidência de exposição pregressa, com aumento conforme a idade. A modelagem catalítica estimou que cerca de 10 por cento da população se expõe por ano, padrão que os autores consideram compatível com transmissão endêmica, e não com importação esporádica. Aedes aegypti estava presente em todas as comunidades, criando sobretudo em recipientes artificiais e pneus, com picos de atividade hematofágica pela manhã e no início da noite. Exposição humana e abundância de Aedes foram maiores nos distritos urbanos, mas presentes também na área rural; em escala espacial fina os índices epidemiológicos e entomológicos foram heterogêneos e não correlacionados.
+
+Conexões no acervo. A robust kinetic theory-based model for dengue transmission integrating climatic and socio-economic dynamics, BMC infectious diseases, 2026, que entrou no acervo em 14 de dezembro de 2026. Modelo cinético de transmissão de dengue com clima e fatores socioeconômicos. Enhancing salivary gland siRNA activity through transgenic Dicer-2 overexpression restricts arbovirus transmission in Aedes aegypti, Nature communications, 2026, que entrou no acervo em 7 de dezembro de 2026. Em Ae.
+
+História do grupo. O autor sênior é Clarke SE, com 297 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Stiefel Manifold Dynamical Systems for Tracking Representational Drift, em Neural Comput, 2026; Strengthening insecticide resistance management in malaria vectors control in Côte d'Ivoire: from evidence to action, em BMC Public Health, 2026; Stakeholder Perceptions on Innovative Private Pharmacy Distribution Channels and Implications for Medicine Quality in Zambia: A Qualitative Study, em Glob Health Sci Pract, 2026.
+
+5. Temporal associations between Aedes aegypti infection dynamics and human dengue incidence during an urban epidemic in Iquitos, Peru (2010 - 2011).
+
+Temporal associations between Aedes aegypti infection dynamics and human dengue incidence during an urban epidemic in Iquitos, Peru (2010 - 2011).. Kawiecki AB e colaboradores, PLoS neglected tropical diseases, 2026.
+
+Racional. A vigilância entomológica promete estimativas de risco de dengue oportunas e espacialmente precisas, mas abundância de Aedes aegypti e prevalência de infecção no vetor vinham funcionando como preditores inconsistentes. Parte da inconsistência pode vir de assincronia temporal entre as medidas, e não de ausência de relação. Os autores perguntam em que defasagem semanal cada métrica entomológica se associa à incidência humana. A pergunta prática é se alguma delas serve como alerta precoce com antecedência útil para intervenção.
+
+Método. Amostras históricas de fêmeas de Ae. aegypti coletadas durante um surto grave de DENV-2 em Iquitos, Peru, entre dezembro de 2010 e março de 2011, foram testadas para vírus dengue por RT-PCR. Modelos estatísticos mediram associações com defasagem semanal entre as próprias métricas entomológicas e entre elas e o risco humano. As três métricas comparadas foram abundância de fêmeas, prevalência de infecção no vetor e índice vetorial. O desenho contrastou domicílios de casos humanos positivos e seus contatos recentes contra domicílios da vigilância não direcionada.
+
+Resultados. Mais fêmeas de Ae. aegypti foram coletadas nos domicílios de casos humanos positivos e de seus contatos recentes do que nos domicílios da vigilância não direcionada, mas essas fêmeas não apresentaram maior taxa de detecção de vírus. Houve associação positiva significativa entre abundância e prevalência de infecção no vetor, mais forte na defasagem de 4 semanas. As três métricas foram preditores comparáveis da incidência humana, com defasagens distintas: 4, 2 e 1 semanas para abundância, 0 e 1 semana para prevalência de infecção e 1 e 2 semanas para índice vetorial. Os autores concluem que as associações são modestas e os prazos curtos demais para acionar intervenção, e apontam abundância como a métrica de maior utilidade prática por custo.
+
+Conexões no acervo. Single-cell atlases of the midgut of four mosquito species reveal novel dengue virus pro-viral host factors in Aedes aegypti, PLoS biology, 2026, que entrou no acervo em 7 de dezembro de 2026. Atlas de célula única do intestino médio de Ae. Ecological Genomics of Preference for Human Hosts in the Native Range of the Dengue Mosquito, Mol Ecol, 2026, que entrou no acervo em 9 de dezembro de 2026. Amostragem ampla no Sahel com olfactômetro de dupla escolha e genomas de baixa cobertura: preferência por humanos em Aedes aegypti é generalizada na região; a ancestralidade genômica a prediz e um subconjunto do genoma prediz melhor.
+
+História do grupo. O autor sênior é Barker CM, com 215 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Gut bacteria presence in the brain is increased after ischemic stroke in mice, em Gut Microbes, 2026; Data-Based Entomologic Thresholds for Spatially Targeted Adult Mosquito Control to Reduce Risk for West Nile Virus Disease, California, USA, 2006-2024, em Emerg Infect Dis, 2026; Advances toward high-throughput and accurate mosquito age prediction using surface-enhanced Raman spectroscopy (SERS) and artificial neural networks (ANNs), em Talanta, 2026.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+EFFECTS OF FLUORESCENT DUST MARKING ON QUALITY AND PERFORMANCE OF WOLBACHIA-CARRYING AEDES AEGYPTI MALES FOR IIT-SIT PROGRAMS.. Contreras-Perera Y e colaboradores, Journal of the American Mosquito Control Association, 2026. Marcação com pó fluorescente de machos de Ae. aegypti com Wolbachia: efeito sobre qualidade e desempenho.
+
+Early behavioral changes and transcriptional responses of Anopheles sinensis following Metarhizium anisopliae Ma421 infection.. Li F e colaboradores, Journal of invertebrate pathology, 2026. Metarhizium anisopliae altera comportamento e transcriptoma de An. sinensis nas fases iniciais da infecção.
+
+Massive accumulation of transposable elements shapes the Aedes aegypti genome.. Daron J e colaboradores, Genome biology and evolution, 2026. Acúmulo massivo de elementos transponíveis molda o genoma de Ae. aegypti.
+
+Histone acylation and the persistence of macrophage programmes in diabetic kidney disease: donor supply, shared enzymes, and which marks can remember.. Dong P e colaboradores, Frontiers in immunology, 2026. Artigo de hipótese sobre quais marcas de acilação de histona (lactilação, crotonilação e assim por diante) poderiam guardar memória metabólica em macrófagos; propõe como critério a independência entre deposição e remoção e lembra que a origem do doador não separa microbiota de síntese do hospedeiro.
+
+Metformin reduces redox stress and improves mitochondrial fitness in effector CD4+ T cells during acute Trypanosoma cruzi infection.. Ana Y e colaboradores, Frontiers in immunology, 2026. Metformina reduz estresse redox e melhora a aptidão mitocondrial de células T CD4+ efetoras na infecção aguda por T. cruzi.
+
+Insecticide resistance profiles of malaria vectors: Evidence to inform vector control in eight endemic states of India.. Subramanian M e colaboradores, PLoS neglected tropical diseases, 2026. Perfis de resistência a inseticidas em vetores da malária em oito estados endêmicos.
+
+Pyriproxyfen-induced impairment of the subcellular and molecular integrity of the pericyte-endothelial adhesion complex in the developing blood-brain barrier.. Luckmann MR e colaboradores, Environmental toxicology and pharmacology, 2026. Piriproxifeno reduz pericitos e N-caderina e altera junções e contatos mitocôndria-RE em endotélio na barreira hematoencefálica em desenvolvimento de embrião de galinha.
+
+Laboratory-Acquired Malaria Infections: Exposure Mechanisms and Biosafety Implications.. Blacksell SD e colaboradores, Applied biosafety : journal of the American Biological Safety Association, 2026. Revisão de mecanismos de exposição e implicações de biossegurança em infecções por malária adquiridas em laboratório.
+
+Extreme Thermal Stress in Laboratory-Reared Anopheles arabiensis (Diptera: Culicidae) Mosquitoes: A Case for Temperature as an Insect Welfare Concern.. Oliver SV (1 autores) e colaboradores, Journal of the American Association for Laboratory Animal Science : JAALAS, 2026. Choque térmico extremo num insectário reduziu a longevidade de fêmeas de An. arabiensis, mas aumentou a sobrevivência ao inseticida, com efeitos específicos por linhagem e inseticida.
+
+Lipid Droplet Imaging and Quantitative Analysis in Cell-Based MASLD Models: An Endpoint-First Approach.. Yang Y e colaboradores, Cells, 2026. Revisão com enquadramento endpoint-first para quantificar gotículas de lipídio em modelos celulares: método de imagem, normalização e ensaio complementar de TG.
+
+AeEggCounter: A COMPUTER VISION TOOL FOR HIGH-THROUGHPUT SCREENING OF AEDES EGGS FROM OVITRAP FIELD SAMPLES.. Costa-Da-Silva AL e colaboradores, Journal of the American Mosquito Control Association, 2026. AeEggCounter: ferramenta de visão computacional para contagem de ovos de Aedes em ovitrampas.
+
+Identification of small molecule modulators of human translocase of the outer membrane 70 (hTOM70) as a host-directed broad-spectrum antiviral modality.. Domingo-Contreras E e colaboradores, International journal of biological macromolecules, 2026. Moduladores de hTOM70 como antivirais dirigidos ao hospedeiro contra flavivírus.
+
+A functional UFMylation system is required for the co-translational quality control and stability of the dengue virus NS1 protein. Rodreguez-Leon F e colaboradores, bioRxiv (preprint), 2026. Sistema de UFMilação é necessário para o controle de qualidade cotraducional e a estabilidade de proteína de dengue.
+
+The reemergence and evolution of Chikungunya virus.. Zhang J e colaboradores, iMetaOmics, 2026. Revisão sobre a reemergência e evolução do CHIKV.
+
+Convergent gene family evolution underpins repeated transitions to metamorphic development across Pancrustacea.. Campli G e colaboradores, Molecular biology and evolution, 2026. Evolução convergente de famílias gênicas em transições repetidas para o desenvolvimento metamórfico em Pancrustacea.
+
+Urbanisation stabilises Aedes aegypti density and increases human blood-feeding, raising arbovirus transmission risk in coastal Kenya. Ochieng DO e colaboradores, bioRxiv (preprint), 2026. No Quênia costeiro, urbanização aumenta a densidade de Ae. aegypti (96-99 por cento das coletas) e a proporção de repasto humano medida por 12S rRNA do sangue ingerido.
+
+Referências
+
+Referências dos trabalhos citados.
+
+Rapid reshaping of mosquito olfactory circuits during specialization on human hosts. Weiss L e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.09.772626.
+
+Persistence and spread of the malaria-blocking symbiont Microsporidia MB in Anopheles arabiensis. Barreaux P e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.09.772800.
+
+Envelope adaptation drives dengue virus spread in skin cells.. Zhang J e colaboradores, PLoS pathogens, 2026. DOI 10.1371/journal.ppat.1014854.
+
+Integrated serological and entomological surveys reveal unrecognised endemic dengue transmission in northwestern Tanzania and guide arbovirus surveillance.. Mosha JF e colaboradores, PLOS global public health, 2026. DOI 10.1371/journal.pgph.0007459.
+
+Temporal associations between Aedes aegypti infection dynamics and human dengue incidence during an urban epidemic in Iquitos, Peru (2010 - 2011).. Kawiecki AB e colaboradores, PLoS neglected tropical diseases, 2026. DOI 10.1371/journal.pntd.0014929.
+
+EFFECTS OF FLUORESCENT DUST MARKING ON QUALITY AND PERFORMANCE OF WOLBACHIA-CARRYING AEDES AEGYPTI MALES FOR IIT-SIT PROGRAMS.. Contreras-Perera Y e colaboradores, Journal of the American Mosquito Control Association, 2026. DOI 10.2987/26-7309.
+
+Early behavioral changes and transcriptional responses of Anopheles sinensis following Metarhizium anisopliae Ma421 infection.. Li F e colaboradores, Journal of invertebrate pathology, 2026. DOI 10.1016/j.jip.2026.108819.
+
+Massive accumulation of transposable elements shapes the Aedes aegypti genome.. Daron J e colaboradores, Genome biology and evolution, 2026. DOI 10.1093/gbe/evag307.
+
+Histone acylation and the persistence of macrophage programmes in diabetic kidney disease: donor supply, shared enzymes, and which marks can remember.. Dong P e colaboradores, Frontiers in immunology, 2026. DOI 10.3389/fimmu.2026.2017939.
+
+Metformin reduces redox stress and improves mitochondrial fitness in effector CD4+ T cells during acute Trypanosoma cruzi infection.. Ana Y e colaboradores, Frontiers in immunology, 2026. DOI 10.3389/fimmu.2026.1833135.
+
+Insecticide resistance profiles of malaria vectors: Evidence to inform vector control in eight endemic states of India.. Subramanian M e colaboradores, PLoS neglected tropical diseases, 2026. DOI 10.1371/journal.pntd.0014919.
+
+Pyriproxyfen-induced impairment of the subcellular and molecular integrity of the pericyte-endothelial adhesion complex in the developing blood-brain barrier.. Luckmann MR e colaboradores, Environmental toxicology and pharmacology, 2026. DOI 10.1016/j.etap.2026.105260.
+
+Laboratory-Acquired Malaria Infections: Exposure Mechanisms and Biosafety Implications.. Blacksell SD e colaboradores, Applied biosafety : journal of the American Biological Safety Association, 2026. DOI 10.1177/15356760261460915.
+
+Extreme Thermal Stress in Laboratory-Reared Anopheles arabiensis (Diptera: Culicidae) Mosquitoes: A Case for Temperature as an Insect Welfare Concern.. Oliver SV (1 autores) e colaboradores, Journal of the American Association for Laboratory Animal Science : JAALAS, 2026. DOI 10.30802/AALAS-JAALAS-26-119.
+
+Lipid Droplet Imaging and Quantitative Analysis in Cell-Based MASLD Models: An Endpoint-First Approach.. Yang Y e colaboradores, Cells, 2026. DOI 10.3390/cells15232166.
+
+AeEggCounter: A COMPUTER VISION TOOL FOR HIGH-THROUGHPUT SCREENING OF AEDES EGGS FROM OVITRAP FIELD SAMPLES.. Costa-Da-Silva AL e colaboradores, Journal of the American Mosquito Control Association, 2026. DOI 10.2987/26-7298.
+
+Identification of small molecule modulators of human translocase of the outer membrane 70 (hTOM70) as a host-directed broad-spectrum antiviral modality.. Domingo-Contreras E e colaboradores, International journal of biological macromolecules, 2026. DOI 10.1016/j.ijbiomac.2026.155609.
+
+A functional UFMylation system is required for the co-translational quality control and stability of the dengue virus NS1 protein. Rodreguez-Leon F e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.10.772911.
+
+The reemergence and evolution of Chikungunya virus.. Zhang J e colaboradores, iMetaOmics, 2026. DOI 10.1002/imo2.70161.
+
+Convergent gene family evolution underpins repeated transitions to metamorphic development across Pancrustacea.. Campli G e colaboradores, Molecular biology and evolution, 2026. DOI 10.1093/molbev/msag317.
+
+Urbanisation stabilises Aedes aegypti density and increases human blood-feeding, raising arbovirus transmission risk in coastal Kenya. Ochieng DO e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.10.772885.
+
