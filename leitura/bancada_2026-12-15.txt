@@ -1,0 +1,134 @@
+Bancada Comentada — 15 de dezembro de 2026
+
+1. Sublethal insecticide exposure and temperature interact to shape West Nile virus transmission potential of Culex pipiens.
+
+Sublethal insecticide exposure and temperature interact to shape West Nile virus transmission potential of Culex pipiens.. Noel KR e colaboradores, Parasit Vectors, 2026.
+
+Racional. Inseticidas piretroides chegam a águas superficiais em concentrações abaixo da dose letal, de modo que larvas de Culex pipiens se desenvolvem sob exposição subletal crônica. Exposição subletal altera desenvolvimento e fisiologia do adulto, e esses mesmos traços entram no cálculo de capacidade vetorial. Faltava medir se o efeito da exposição larval se combina com a temperatura do adulto para mudar a transmissão de West Nile virus. A hipótese testada é que os dois fatores interagem, em vez de somarem seus efeitos.
+
+Método. Larvas de Cx. pipiens foram criadas em insetário a 27,6 ± 0,91 C, 70 ± 8 por cento de umidade relativa e fotoperíodo 16L:8D, expostas a 0,01 mg/L de permetrina. Após a emergência, as fêmeas foram transferidas para câmaras ambientais a 25 C e 29 C. Mediram-se traços de história de vida, sobrevivência e fecundidade, e a competência vetorial para WNV por infecção e disseminação. O delineamento cruza, assim, exposição larval e temperatura do adulto em dois níveis cada.
+
+Resultados. As larvas expostas à permetrina demoraram mais a atingir a maturidade e as fêmeas resultantes viveram mais que as dos controles. A 29 C houve taxas maiores de infecção e de disseminação de WNV e mais vírus detectado nos tecidos. A interação apareceu no potencial de transmissão: a 29 C os controles tiveram o menor potencial e as expostas à permetrina o maior. Os autores concluem que efeitos subletais na larva e a temperatura ambiente do adulto alteram parâmetros de capacidade vetorial.
+
+Conexões no acervo. Circulation, transmission, and West Nile virus interference of insect-specific viruses in Culex pipiens in vivo, bioRxiv (preprint), 2026, que entrou no acervo em 15 de dezembro de 2026. Dois vírus inseto-específicos (alphamesonivirus 1 e um virus do clado Negev) isolados de Culex pipiens holandeses e amplamente distribuídos. Enhancing salivary gland siRNA activity through transgenic Dicer-2 overexpression restricts arbovirus transmission in Aedes aegypti, Nature communications, 2026, que entrou no acervo em 7 de dezembro de 2026. Em Ae.
+
+História do grupo. O autor sênior é Stone CM, com 83 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: A checklist and assessment of host associations of Illinois ticks [Acari: Ixodidae and Argasidae], em Ticks Tick Borne Dis, 2026; Convergent evolutionary loss of chemosensory and blood-feeding pathways in non-blood-feeding mosquitoes, em bioRxiv, 2026; Powassan Virus in Ixodes scapularis Tick Populations, Illinois, USA, 2025, em Emerg Infect Dis, 2026.
+
+2. Circulation, transmission, and West Nile virus interference of insect-specific viruses in Culex pipiens in vivo.
+
+Circulation, transmission, and West Nile virus interference of insect-specific viruses in Culex pipiens in vivo.. van der Most T e colaboradores, bioRxiv (preprint), 2026.
+
+Racional. Vírus inseto-específicos circulam em populações naturais de Culex pipiens sem replicar em vertebrados, e vários trabalhos de cultura celular mostram que eles interferem na replicação de arbovírus. Faltava saber se essa interferência se sustenta no mosquito inteiro, onde o vírus precisa atravessar intestino médio, hemocele e glândula salivar. O trabalho testa, in vivo, se dois ISVs isolados de campo infectam, transmitem-se e reduzem a infecção por West Nile virus. A hipótese é que a interferência observada em célula se traduza em menor competência vetorial.
+
+Método. Os autores isolaram dois ISVs de Culex pipiens holandeses, um alphamesonivirus 1 (AMV1) e um vírus do clado Negev (NEGV), e os introduziram em colônia local de Cx. pipiens por duas rotas: alimentação oral em sacarose contaminada e injeção intratorácica. Coletaram saliva para verificar presença do ISV e acompanharam progênie para testar transmissão vertical. Em seguida desafiaram as fêmeas com uma cepa local de WNV e mediram taxa de infecção e carga viral nos tecidos. O desenho separa, portanto, a via de entrada do ISV do seu efeito sobre o arbovírus.
+
+Resultados. AMV1 infectou por via oral e apareceu na saliva, mas não se transmitiu verticalmente. NEGV, quando injetado por via intratorácica, reduziu a taxa de infecção por WNV; AMV1 não teve esse efeito. Entre as fêmeas que ficaram infectadas, a carga viral de WNV não diferiu dos controles, ou seja, o efeito do NEGV apareceu na probabilidade de estabelecer infecção e não na replicação subsequente. [A COMPLETAR — magnitude da redução da taxa de infecção e n por grupo; o resumo do depósito não traz os números e o preprint não tem registro no PubMed]
+
+Conexões no acervo. Sublethal insecticide exposure and temperature interact to shape West Nile virus transmission potential of Culex pipiens, Parasit Vectors, 2026, que entrou no acervo em 15 de dezembro de 2026. Larvas de Culex pipiens expostas a permetrina subletal (0,01 mg/L) demoraram mais a emergir e as fêmeas viveram mais. Enhancing salivary gland siRNA activity through transgenic Dicer-2 overexpression restricts arbovirus transmission in Aedes aegypti, Nature communications, 2026, que entrou no acervo em 7 de dezembro de 2026. Em Ae.
+
+História do grupo. O autor sênior é Van Rij RP, com 117 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: The piRNA pathway mediates transcriptional silencing of LTR retrotransposons in ovaries and somatic tissues of Aedes mosquitoes, em Nucleic Acids Res, 2026; The making and breaking of insect endogenous retroviruses, em EMBO J, 2026; Engineering Elastin-Like Peptide-Based Nanoparticles displaying Variable Domain of the Heavy Chain of Heavy-Chain-Only Antibodies for SARS-CoV-2 Neutralization, em Biomacromolecules, 2026.
+
+3. The hormone-responsive zinc-finger transcription factor Glis2 modulates antibacterial immune responses in the mosquito Aedes aegypti.
+
+The hormone-responsive zinc-finger transcription factor Glis2 modulates antibacterial immune responses in the mosquito Aedes aegypti.. Wang Y e colaboradores, Insect Biochem Mol Biol, 2026.
+
+Racional. A via IMD é central na imunidade antibacteriana do mosquito e precisa de regulação estreita para não comprometer a homeostase fisiológica. Os mecanismos transcricionais que freiam essa via continuam mal descritos. O trabalho caracteriza AAEL005120, um fator de transcrição de dedo de zinco C2H2 relacionado a Glis2/Sugarbabe, como regulador negativo da imunidade antibacteriana em Aedes aegypti. A hipótese é que Glis2 integre sinal hormonal e sinal microbiano sobre o eixo NF-κB.
+
+Método. Os autores mediram a expressão de Glis2 sob sinalização do hormônio juvenil pela via JH–Methoprene-tolerant (Met) e sob desafio microbiano. Depletaram Glis2 por RNAi e por disrupção parcial com CRISPR/Cas9 e fizeram RNA-seq dos mosquitos depletados. Testaram a repressão do promotor de REL2 em ensaio dependente do motivo de ligação de Glis, com mutação do motivo, e mediram enriquecimento nuclear de REL2. A sobrevivência foi lida após infecção sistêmica por Enterobacter cloacae.
+
+Resultados. Glis2 teve expressão suprimida pela sinalização JH–Met e induzida por desafio microbiano. O RNA-seq dos mosquitos depletados mostrou remodelamento transcricional amplo, com vias de sinalização imune enriquecidas entre os genes induzidos e vias metabólicas entre os reprimidos. RNAi e CRISPR elevaram a expressão de REL2 e de genes efetores, e os mosquitos depletados sobreviveram melhor à infecção sistêmica por E. cloacae. Mecanisticamente, Glis2 reprime o promotor de REL2 de forma dependente do motivo Glis, e sua depleção aumentou o REL2 nuclear.
+
+Conexões no acervo. Enhancing salivary gland siRNA activity through transgenic Dicer-2 overexpression restricts arbovirus transmission in Aedes aegypti, Nature communications, 2026, que entrou no acervo em 7 de dezembro de 2026. Em Ae. Infection with the Entomopathogenic Fungus Metarhizium robertsii Suppresses Cellular Immunity and Activates Humoral Antibacterial Responses in Spodoptera frugiperda, Microorganisms, 2026, que entrou no acervo em 26 de novembro de 2026. Metarhizium robertsii é altamente virulento para Spodoptera frugiperda: induz apoptose e necrose de hemócitos e reduz o número de hemócitos circulantes, prejudica a dispersão dos plasmatócitos e suprime fagocitose, nodulação e encapsulação; ao mesmo tempo eleva pró-fenoloxidase nos hemócitos, a atividade de fenoloxidase na hemolinfa.
+
+4. Genetic diversity of saglin in Anopheles stephensi: insights from Iranian isolates for malaria transmission-blocking vaccine development.
+
+Genetic diversity of saglin in Anopheles stephensi: insights from Iranian isolates for malaria transmission-blocking vaccine development.. Alvandi M e colaboradores, Malar J, 2026.
+
+Racional. Vacinas de bloqueio de transmissão foram propostas pela iniciativa malERA de 2011 como estratégia para países em fase final de eliminação, e as que têm como alvo moléculas do mosquito ganharam atenção. SAGLIN é o receptor salivar envolvido na invasão da glândula salivar pelo esporozoíto, o que o torna candidato a alvo. Um antígeno vacinal só serve se for conservado nas populações de campo onde a vacina será usada. O estudo pergunta qual a diversidade genética de saglin em Anopheles stephensi, vetor relevante na Região do Mediterrâneo Oriental.
+
+Método. Trinta mosquitos An. stephensi foram coletados em três regiões endêmicas de malária no Irã. O DNA foi extraído e o gene saglin amplificado e analisado quanto a diversidade genética no programa DnaSP 6.0. Epítopos de célula B e de célula T foram preditos in silico e avaliou-se a interação de peptídeos derivados de SAGLIN com moléculas de MHC-II prevalentes no Irã. Não há ensaio funcional de bloqueio de transmissão no trabalho.
+
+Resultados. Foram identificados nove haplótipos e cinco SNPs sinônimos entre os 30 isolados. Todas as populações tiveram D de Tajima e dN-dS negativos, o que os autores leem como ausência de seleção positiva. Os epítopos lineares e conformacionais de célula B preditos concentraram-se em regiões conservadas dos segmentos internos da proteína. Os peptídeos derivados de SAGLIN tiveram forte afinidade predita por alelos de MHC-II comuns no Irã. A conclusão de que SAGLIN é candidato promissor apoia-se em conservação de sequência e predição in silico, não em medida de redução de infecção.
+
+Conexões no acervo. Integrative molecular identification and mitochondrial genetic diversity of cryptic Anopheles vectors in malaria hotspots of northwestern Thailand, Malaria journal, 2026, que entrou no acervo em 3 de dezembro de 2026. Complexo Anopheles barbirostris em focos de malária no noroeste da Tailândia: identificação por PCR multiplex e ITS2 e diversidade mitocondrial, relevante para transmissão residual. Natural Infection Induces Antibodies Targeting Pfs230 Domains D1M and D7D8 with Potential for Malaria Transmission Blocking, Am J Trop Med Hyg, 2026, que entrou no acervo em 25 de novembro de 2026. Anticorpos naturais contra os domínios D1M e D7D8 de Pfs230 (candidato a vacina de bloqueio de transmissão) foram correlacionados em sorologia de Zimbábue (n igual a 301) e Tailândia (n igual a 44).
+
+História do grupo. O autor sênior é Raz A, com 791 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2026 e 2027: The invisible tightrope: The cultural context of balancing concealment and openness in cystic fibrosis, em Soc Sci Med, 2027; Prehospital whole blood warming and trauma-induced coagulopathy in combat casualties: A retrospective cohort study, em Am J Emerg Med, 2026; Ibrutinib versus allogeneic haematopoietic stem cell transplant in relapsed/refractory del(17p) chronic lymphocytic leukaemia/small lymphocytic lymphoma, em Br J Haematol, 2026.
+
+5. Genomic signatures of immune escape identify shared antigenic profiles among Plasmodium antigens
+
+Genomic signatures of immune escape identify shared antigenic profiles among Plasmodium antigens. Naung MT e colaboradores, bioRxiv (preprint), 2026.
+
+Racional. Antígenos de Plasmodium sob pressão da resposta imune do hospedeiro acumulam variação que dificulta o desenho de vacina. Identificar quais antígenos compartilham assinaturas de escape imune ajudaria a agrupar alvos por comportamento evolutivo em vez de por função. O preprint propõe usar assinaturas genômicas para reconhecer perfis antigênicos compartilhados entre antígenos de Plasmodium. [A COMPLETAR — hipótese e lacuna mecanística exatas; o depósito traz apenas título e uma linha de resumo, e o preprint não tem registro no PubMed]
+
+Método. O depósito descreve análise genômica comparativa de antígenos de Plasmodium. Não há no material disponível a espécie, o conjunto de genomas, o critério de seleção dos antígenos nem as estatísticas de seleção empregadas. [A COMPLETAR — delineamento completo: genomas usados, número de antígenos, métricas de escape imune e validação] Sem esses elementos não é possível julgar o alcance do resultado.
+
+Resultados. O título afirma que as assinaturas genômicas de escape imune identificam perfis antigênicos compartilhados entre antígenos de Plasmodium. [A COMPLETAR — achados e números; o resumo disponível reproduz o título sem dados] Trata-se de preprint, sem revisão por pares.
+
+História do grupo. O autor sênior é Barry AE, com 222 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Protective immunity to clinical malaria is modified by the genetic diversity of P. falciparum antigens, em J Infect, 2026; Unpacking boxes: identification of novel inhibitors of malaria parasite invasion, em Int J Parasitol Drugs Drug Resist, 2026; Health system readiness-the neglected catalyst in Malaria elimination, em Malar J, 2026.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Memory formation requires Rab3-mediated presynaptic depression.. Sachidanandan D e colaboradores, Nat Commun, 2026. Em Drosophila, a GTPase Rab3 é necessária para memória aversiva de curto prazo e para a depressão sináptica induzida por cAMP; mudanças dependem de PKA e se correlacionam com rearranjos nanoscópicos de canais de cálcio e Unc13A na zona ativa.
+
+Transcriptomic profiles revealed Histone deacetylases (HDACs) associated with innate and trained immunity in obscure puffer Takifugu obscurus.. Cui N e colaboradores, Fish Shellfish Immunol, 2026. Em Takifugu obscurus, todos os 12 genes hdac sobem após imunidade treinada por beta-glucano e o inibidor pan-HDAC vorinostat reduz o clearance bacteriano e anula o efeito protetor da imunidade treinada.
+
+Single-Cell Imaging of Macrophage Energy Metabolism.. Bardou M e colaboradores, Methods Mol Biol, 2026. Protocolo de imageamento em tempo real da razão ATP:ADP em macrófagos únicos usando o repórter PercevalHR (camundongo SPICY), da indução de inflamação peritoneal à aquisição de imagem.
+
+Human infections with animal-derived dengue viruses warrant attention.. Barbachano-Guerrero A e colaboradores, PLoS Biol, 2026. Ensaio na PLoS Biology argumentando que infecções humanas por vírus dengue derivados de animais merecem atenção de vigilância.
+
+Examination of trade-offs in water balance physiology of insecticide-resistant mosquitoes with heat and salinity stressors. Khodikian E e colaboradores, bioRxiv (preprint), 2026. Larvas de Ae. aegypti resistentes a piretroides são mais desidratadas que as suscetíveis (92 por cento versus 86 por cento de água corporal; 69 por cento na linhagem de Porto Rico), com alterações na secreção dos túbulos de Malpighi sob calor e salinidade.
+
+Gregarine apicomplexans in insect pathology (2000-2026): host effects, virulence, biological control, and the parasitism-mutualism continuum.. Tosun O e colaboradores, Protist, 2026. Revisão (2000–2026) dos gregarinas apicomplexas em insetos: efeitos no hospedeiro, virulência, controle biológico e o contínuo parasitismo–mutualismo.
+
+Skatole-guided oviposition in gravid Anopheles stephensi requires Obp13 but not the antennae and maxillary palps. Agbetsi J e colaboradores, bioRxiv (preprint), 2026. A atração de fêmeas grávidas de Anopheles stephensi pelo escatol para ovipor requer a proteína ligante de odorantes Obp13, mas não as antenas nem os palpos maxilares.
+
+Envelope residue 345 and non-structural protein 5 residue 764 regulate replication phenotypes of dengue virus 4.. Kyaw MT e colaboradores, J Gen Virol, 2026. Resíduos 345 do envelope e 764 da NS5 regulam fenótipos de replicação do dengue 4.
+
+The tyrosine kinase inhibitor nilotinib suppresses CHIKV and EEEV by targeting E1/E2-mediated attachment/entry and nsP2-mediated interferon antagonism.. Gui YS e colaboradores, J Biol Chem, 2026. Nilotinibe inibe CHIKV e EEEV bloqueando a ligação/entrada mediada por E1/E2 e o antagonismo de interferon por nsP2.
+
+A family of lethal exotoxins defined by cell entry via the Attractin receptor. Viswanatha R e colaboradores, bioRxiv (preprint), 2026. A nigritoxina, toxina bacteriana letal a crustáceos e insetos, usa Attractin como receptor, identificado por varredura CRISPR genômica em linhagem celular de mosquito. A cabeça de guerra bloqueia a tradução antes da elongação, e o domínio de entrada reaparece em 60 grupos de proteínas (AIDPs), duas das quais são uma AMPilase de Rho GTPases e uma protease de actina.
+
+Hologenomic Analysis of Bacterial and Fungal Communities in the West Nile Virus Vector Culex tarsalis.. Suh E e colaboradores, Environ Microbiol, 2026. Cx. tarsalis tem quatro agrupamentos genéticos populacionais (PoolRADSeq) e três agrupamentos de microbioma bacteriano (16S) estruturados geograficamente. A divergência do microbioma não acompanhou a genética do hospedeiro e se associou a temperatura e precipitação.
+
+A gut bacterium modulates the shikimate pathway to facilitate thermal tolerance in the globally invasive fall armyworm.. Yan X e colaboradores, J Therm Biol, 2026. Em Spodoptera frugiperda sob calor, Enterococcus mundtii enriquece no intestino, tem via do chiquimato capaz de produzir Phe, Tyr e Trp, e sua ressuplementação melhora a sobrevivência larval; aminoácidos aromáticos isolados recuperam parte do efeito.
+
+Referências
+
+Referências dos trabalhos citados.
+
+Sublethal insecticide exposure and temperature interact to shape West Nile virus transmission potential of Culex pipiens.. Noel KR e colaboradores, Parasit Vectors, 2026. DOI 10.1186/s13071-026-07700-x.
+
+Circulation, transmission, and West Nile virus interference of insect-specific viruses in Culex pipiens in vivo.. van der Most T e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.11.773426.
+
+The hormone-responsive zinc-finger transcription factor Glis2 modulates antibacterial immune responses in the mosquito Aedes aegypti.. Wang Y e colaboradores, Insect Biochem Mol Biol, 2026. DOI 10.1016/j.ibmb.2026.104713.
+
+Genetic diversity of saglin in Anopheles stephensi: insights from Iranian isolates for malaria transmission-blocking vaccine development.. Alvandi M e colaboradores, Malar J, 2026. DOI 10.1186/s12936-026-06165-8.
+
+Genomic signatures of immune escape identify shared antigenic profiles among Plasmodium antigens. Naung MT e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.13.773716.
+
+Memory formation requires Rab3-mediated presynaptic depression.. Sachidanandan D e colaboradores, Nat Commun, 2026. DOI 10.1038/s41467-026-79886-8.
+
+Transcriptomic profiles revealed Histone deacetylases (HDACs) associated with innate and trained immunity in obscure puffer Takifugu obscurus.. Cui N e colaboradores, Fish Shellfish Immunol, 2026. DOI 10.1016/j.fsi.2026.111875.
+
+Single-Cell Imaging of Macrophage Energy Metabolism.. Bardou M e colaboradores, Methods Mol Biol, 2026. DOI 10.1007/978-1-0716-5579-5_4.
+
+Human infections with animal-derived dengue viruses warrant attention.. Barbachano-Guerrero A e colaboradores, PLoS Biol, 2026. DOI 10.1371/journal.pbio.3004161.
+
+Examination of trade-offs in water balance physiology of insecticide-resistant mosquitoes with heat and salinity stressors. Khodikian E e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.12.773565.
+
+Gregarine apicomplexans in insect pathology (2000-2026): host effects, virulence, biological control, and the parasitism-mutualism continuum.. Tosun O e colaboradores, Protist, 2026. DOI 10.1016/j.protis.2026.126203.
+
+Skatole-guided oviposition in gravid Anopheles stephensi requires Obp13 but not the antennae and maxillary palps. Agbetsi J e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.13.773691.
+
+Envelope residue 345 and non-structural protein 5 residue 764 regulate replication phenotypes of dengue virus 4.. Kyaw MT e colaboradores, J Gen Virol, 2026. DOI 10.1099/jgv.0.002386.
+
+The tyrosine kinase inhibitor nilotinib suppresses CHIKV and EEEV by targeting E1/E2-mediated attachment/entry and nsP2-mediated interferon antagonism.. Gui YS e colaboradores, J Biol Chem, 2026. DOI 10.1016/j.jbc.2026.113849.
+
+A family of lethal exotoxins defined by cell entry via the Attractin receptor. Viswanatha R e colaboradores, bioRxiv (preprint), 2026. DOI 10.1101/2025.10.08.681221.
+
+Hologenomic Analysis of Bacterial and Fungal Communities in the West Nile Virus Vector Culex tarsalis.. Suh E e colaboradores, Environ Microbiol, 2026. DOI 10.1111/1462-2920.70524.
+
+A gut bacterium modulates the shikimate pathway to facilitate thermal tolerance in the globally invasive fall armyworm.. Yan X e colaboradores, J Therm Biol, 2026. DOI 10.1016/j.jtherbio.2026.104646.
+
