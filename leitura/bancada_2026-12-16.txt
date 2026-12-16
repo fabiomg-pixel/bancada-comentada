@@ -1,0 +1,74 @@
+Bancada Comentada — 16 de dezembro de 2026
+
+1. The Armigeres subalbatus Genome Reveals the Recent Origin of Antiviral piRNAs Against Flaviviruses in Mosquitoes.
+
+The Armigeres subalbatus Genome Reveals the Recent Origin of Antiviral piRNAs Against Flaviviruses in Mosquitoes.. Chen W e colaboradores, Genomics, proteomics & bioinformatics, 2026.
+
+Racional. A competência de Aedes para flavivírus é tratada como propriedade fisiológica do vetor, mas a base genômica dessa competência permanece pouco resolvida. Elementos virais endógenos (EVEs) inseridos em clusters de piRNA podem funcionar como memória genômica antiviral, e a distribuição desses elementos entre linhagens de culicídeos nunca foi comparada de forma sistemática. Os autores partem da hipótese de que o acúmulo de EVEs e de clusters de piRNA acompanha a trajetória evolutiva que levou a Aedes e explica a eficiência desses mosquitos como vetores. Armigeres subalbatus, posicionado entre Culex e Aedes, serve de ponto intermediário para testar essa hipótese.
+
+Método. Os autores montaram um genoma cromossomo-nível de Armigeres subalbatus e fizeram genômica comparativa com cinco genomas de culicídeos, anotando EVEs e clusters de piRNA em cada um. A ação antiviral de EVEs de Aedes foi avaliada pela produção de piRNAs com alvo em ZIKV e DENV. Sequências de linhagens virais circulantes foram alinhadas aos sítios-alvo previstos para identificar mutações de escape. O desenho é comparativo e correlacional entre genomas, com a demonstração funcional restrita à produção de piRNAs com complementaridade aos genomas virais.
+
+Resultados. A contagem de EVEs e de clusters de piRNA aumenta progressivamente de Culex para Aedes, e esse gradiente acompanha a capacidade relatada de transmitir flavivírus. EVEs de genomas de Aedes geram piRNAs que pareiam com sequências de ZIKV e de DENV. Linhagens de DENV e de ZIKV carregam mutações nos sítios-alvo que permitem escapar do pareamento, o que os autores leem como corrida armamentista molecular em curso. O artigo conclui por uma origem recente dos piRNAs antivirais contra flavivírus; os dados mostram associação entre conteúdo genômico e competência relatada, e não um teste de competência vetorial lado a lado.
+
+Conexões no acervo. Metatranscriptomic insights into mosquitoes and sand flies from Colombia reveal extensive virome variability and detection of bacterial and viral-related resistomes, Parasites & vectors, 2026, que entrou no acervo em 16 de dezembro de 2026. Metatranscriptoma de mosquitos e flebotomíneos (Aedes, Culex, Psorophora, Coquillettidia, Lutzomyia, Psychodopygus) de sete localidades do Caribe e da Amazônia colombianos: 416 sequências virais em 23 bibliotecas, 13 famílias, Wolbachia em Culex, Coquillettidia e Ae. Massive accumulation of transposable elements shapes the Aedes aegypti genome, Genome biology and evolution, 2026, que entrou no acervo em 14 de dezembro de 2026. Acúmulo massivo de elementos transponíveis molda o genoma de Ae.
+
+2. Plasmodium CAMSAP-like Protein Is Critical for Male Gametogenesis.
+
+Plasmodium CAMSAP-like Protein Is Critical for Male Gametogenesis.. Chakraborty B e colaboradores, ACS infectious diseases, 2026.
+
+Racional. O desenvolvimento sexual de Plasmodium falciparum passa por gametócitos de estágio I a V e, dentro do intestino médio do mosquito, pela diferenciação rápida em gametas masculinos e femininos. Essas transições exigem mudanças rápidas do citoesqueleto, provavelmente mediadas por proteínas que ligam actina e microtúbulos. O grupo já havia mostrado que a proteína End binding 1 de P. falciparum é crítica para a formação de gametas nucleados e para a transmissão ao mosquito. Aqui testam o papel de CAMSAP, proteína associada a microtúbulos regulada por calmodulina e associada a espectrina, na gametogênese.
+
+Método. Os autores geraram parasitos com deleção gênica completa de Pfcamsap e compararam a proliferação em estágio sanguíneo assexuado com a cepa selvagem NF54. Avaliaram a gametogênese masculina pelos marcadores clássicos da ativação no intestino médio: formação de centros de exflagelação e de microgametas flagelados. A comparação entre linhagens deletadas e selvagem é o controle central do desenho. O abstract não informa o número de replicatas, o método de ativação dos gametócitos nem contagens absolutas. [A COMPLETAR — replicatas, condição de ativação e contagens de exflagelação]
+
+Resultados. Parasitos Pfcamsap- proliferam normalmente em estágio sanguíneo assexuado, como a cepa NF54, o que localiza o defeito fora do ciclo eritrocítico. Os gametócitos masculinos Pfcamsap- apresentam defeito robusto na gametogênese masculina, caracterizado pela ausência de centros de exflagelação e de microgametas flagelados. Os autores concluem por função essencial de PfCAMSAP na gametogênese masculina e sugerem envolvimento na montagem do axonema. A sugestão sobre o axonema é inferida do fenótipo flagelar e não de medida direta da estrutura. Os autores apontam as diferenças entre microtúbulos e proteínas associadas de P. falciparum e humanos como base para desenho de fármacos bloqueadores de transmissão.
+
+Conexões no acervo. The ACDC domains of AP2-O3 and FD3 contribute to protein interactions and ookinete development, bioRxiv : the preprint server for biology, 2026, que entrou no acervo em 27 de novembro de 2026. A deleção do domínio ACDC de AP2-O3 e FD3, reguladores femininos de ApiAP2, em P. Severe Malaria Following Lifesaving Transfusion in Patients With Sickle Cell Disease and Unrecognized Plasmodium falciparum Infection, American journal of hematology, 2026, que entrou no acervo em 16 de dezembro de 2026. Estudo voltado à caracterização mecanística e funcional abordada em «Severe Malaria Following Lifesaving Transfusion in Patients With Sickle Cell Disease and Unrecognized Plasmodium falciparum Infection.», no contexto de Biologia Celular de Plasmodium & Bloqueio de Transmissão.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Hypoxia-induced HIF-1 sensitizes granuloma macrophages to EsxA-mediated mitochondrial damage and necrosis in tuberculosis.. Pagán AJ e colaboradores, Cell reports, 2026. No modelo zebrafish-M. marinum, HIF-1 induzido pela hipóxia no centro do granuloma suprime a respiração mitocondrial e sensibiliza macrófagos à mitotoxicidade de EsxA, acelerando apoptose e acúmulo de debris necróticos que sustentam a transmissão.
+
+Mosquito (Diptera: Culicidae) Genome Sequencing: A Review of Achievable Genomic Outputs.. Brett CS e colaboradores, The American journal of tropical medicine and hygiene, 2026. Revisão dos produtos genômicos que sequenciamento de mosquitos pode entregar (montagens, variação, anotação), com foco em Culicidae.
+
+Comparison and characterization of construction strategies for Getah virus infectious clones with stable, high-level expression of reporter gene.. Dou J e colaboradores, Cellular and molecular life sciences : CMLS, 2026. Comparação de estratégias de construção de clones infecciosos do vírus Getah (alfavírus transmitido por mosquito), buscando estabilidade e alto título.
+
+Microbial priming enhances TLR7-driven Myddosome assembly dynamics.. Dingfelder A e colaboradores, The Journal of cell biology, 2026. Em macrófagos, a ativação de TLR4 por LPS induz tolerância clássica, mas ao mesmo tempo prepara a resposta a TLR7 (sensor de RNA): mais montagem de Myddosome em membranas endossomais, dependente de interferon tipo I, sem mudança na abundância de TLR7 nem na captação do ligante. Treinamento imune codificado no nível da sinalização proximal ao receptor.
+
+Glyceraldehyde-3-phosphate dehydrogenase succinylation drives SARS-CoV-2 replication via elevating glycolysis and reveals a targetable antiviral nexus.. Gao Z e colaboradores, Acta pharmaceutica Sinica. B, 2026. A succinilação do GAPDH em K334 (regulada por SIRT5, subvertida pela NSP14 do SARS-CoV-2) eleva a glicólise e a replicação viral; a inibição do GAPDH com ácido heptelídico restringe o vírus in vitro e in vivo.
+
+ACOD1 couples inducible immunometabolism to regulated cell death through separable catalytic and non-catalytic functions.. Wang N e colaboradores, Cytokine & growth factor reviews, 2026. Revisão sobre ACOD1/IRG1 (cis-aconitato → itaconato) que separa funções catalíticas e não catalíticas e adverte que dados com itaconato exógeno (4-OI, DMI) não provam papel do itaconato endógeno; o efeito sobre morte celular depende de quais células expressam ACOD1 e quais morrem.
+
+A G282V substitution in the DI-DII hinge of Zika virus envelope protein impairs viral entry and attenuates neurovirulence while retaining immunogenicity and reducing viral dissemination in mice.. Wang H e colaboradores, Journal of virology, 2026. A substituição G282V na dobradiça DI-DII da proteína E do ZIKV reduz entrada pós-ligação, fusão célula-célula e estabilidade térmica, com defeito marcado em progenitoras neurais humanas; em camundongos neonatos a DL50 passa de 175,46 PFU (selvagem) para >10.000 PFU, com menos RNA viral e neuropatologia no cérebro. Interesse vacinal (atenuada, imunogênica).
+
+Metatranscriptomic insights into mosquitoes and sand flies from Colombia reveal extensive virome variability and detection of bacterial and viral-related resistomes.. Largo DF e colaboradores, Parasites & vectors, 2026. Metatranscriptoma de mosquitos e flebotomíneos (Aedes, Culex, Psorophora, Coquillettidia, Lutzomyia, Psychodopygus) de sete localidades do Caribe e da Amazônia colombianos: 416 sequências virais em 23 bibliotecas, 13 famílias, Wolbachia em Culex, Coquillettidia e Ae. albopictus, além de genes de resistência antimicrobiana no microbioma.
+
+Endoplasmic Reticulum Stress-Responsive Regulator OsbZIP39 Maintains Phosphate Homeostasis by Regulating OsSPX2 in Rice.. Fang Z e colaboradores, Plant physiology, 2026. Em arroz, OsbZIP39, fator de transcrição de membrana do RE responsivo a estresse, ativa OsSPX2 e reprime a absorção sistêmica de fósforo; nocaute aumenta a translocação raiz-parte aérea de P, e haplótipos naturais mudam o efeito.
+
+Referências
+
+Referências dos trabalhos citados.
+
+The Armigeres subalbatus Genome Reveals the Recent Origin of Antiviral piRNAs Against Flaviviruses in Mosquitoes.. Chen W e colaboradores, Genomics, proteomics & bioinformatics, 2026. DOI 10.1093/gpbjnl/qzag122.
+
+Plasmodium CAMSAP-like Protein Is Critical for Male Gametogenesis.. Chakraborty B e colaboradores, ACS infectious diseases, 2026. DOI 10.1021/acsinfecdis.6c00704.
+
+Hypoxia-induced HIF-1 sensitizes granuloma macrophages to EsxA-mediated mitochondrial damage and necrosis in tuberculosis.. Pagán AJ e colaboradores, Cell reports, 2026. DOI 10.1016/j.celrep.2026.118444.
+
+Mosquito (Diptera: Culicidae) Genome Sequencing: A Review of Achievable Genomic Outputs.. Brett CS e colaboradores, The American journal of tropical medicine and hygiene, 2026. DOI 10.4269/ajtmh.26-0137.
+
+Comparison and characterization of construction strategies for Getah virus infectious clones with stable, high-level expression of reporter gene.. Dou J e colaboradores, Cellular and molecular life sciences : CMLS, 2026. DOI 10.1007/s00018-026-06457-x.
+
+Microbial priming enhances TLR7-driven Myddosome assembly dynamics.. Dingfelder A e colaboradores, The Journal of cell biology, 2026. DOI 10.1083/jcb.202512069.
+
+Glyceraldehyde-3-phosphate dehydrogenase succinylation drives SARS-CoV-2 replication via elevating glycolysis and reveals a targetable antiviral nexus.. Gao Z e colaboradores, Acta pharmaceutica Sinica. B, 2026. DOI 10.1016/j.apsb.2026.09.008.
+
+ACOD1 couples inducible immunometabolism to regulated cell death through separable catalytic and non-catalytic functions.. Wang N e colaboradores, Cytokine & growth factor reviews, 2026. DOI 10.1016/j.cytogfr.2026.101560.
+
+A G282V substitution in the DI-DII hinge of Zika virus envelope protein impairs viral entry and attenuates neurovirulence while retaining immunogenicity and reducing viral dissemination in mice.. Wang H e colaboradores, Journal of virology, 2026. DOI 10.1128/jvi.01443-26.
+
+Metatranscriptomic insights into mosquitoes and sand flies from Colombia reveal extensive virome variability and detection of bacterial and viral-related resistomes.. Largo DF e colaboradores, Parasites & vectors, 2026. DOI 10.1186/s13071-026-07710-9.
+
+Endoplasmic Reticulum Stress-Responsive Regulator OsbZIP39 Maintains Phosphate Homeostasis by Regulating OsSPX2 in Rice.. Fang Z e colaboradores, Plant physiology, 2026. DOI 10.1093/plphys/kiag918.
+
