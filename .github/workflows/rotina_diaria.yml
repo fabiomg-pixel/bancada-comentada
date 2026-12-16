@@ -4,7 +4,8 @@ name: Rotina Diária da Bancada Comentada
 # A rotina dispara quando a tarefa "Espelho da Bancada no GitHub" grava o depósito do dia da v6
 # em data/captura_v6/ (dias úteis, por volta das 18h45 de Brasília).
 # Entre 20/11 e 01/12/2026 ficou restrita a disparo manual (curadoria na automação local Neon);
-# o gatilho por push foi restaurado em 02/12/2026 a pedido do Prof. Fábio, gravando no branch edicao-github.
+# o gatilho por push foi restaurado em 02/12/2026 a pedido do Prof. Fábio, gravando no branch edicao-github;
+# desde 16/12/2026 a edição é gravada na main e publicada no site.
 on:
   push:
     branches: [main]
@@ -14,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 jobs:
   executar-rotina:
@@ -40,10 +42,12 @@ jobs:
         run: |
           python3 scripts/rotina_diaria_completa.py
 
-      # Desde 02/12/2026 a edição gerada aqui vai para o branch edicao-github, e não para a main.
-      # A main e o site (GitHub Pages) ficam com a automação local Neon; as duas não disputam commits.
-      # Cada commit no branch tem dois pais (a main do dia e a edição anterior), o que preserva o histórico.
-      - name: Commitar no branch edicao-github
+      # Desde 16/12/2026 (decisão do Prof. Fábio) a edição volta para a main, que é o que o site publica.
+      # O branch edicao-github recebe uma cópia com a mesma mensagem, porque a tarefa
+      # "Espelho da Bancada no GitHub" do claude.ai espera a edição por lá.
+      # A automação local Neon não grava mais data/edicao_atual.json, index.html, audio/ nem leitura/.
+      - name: Commitar a edição na main e copiar para edicao-github
+        id: commit
         run: |
           git config --global user.name "GitHub Actions Bot"
           git config --global user.email "actions@github.com"
@@ -52,10 +56,32 @@ jobs:
             echo "Nada novo para gravar."
             exit 0
           fi
+          MSG="chore(auto): edicao diaria e audio da Bancada Comentada ($(TZ=America/Sao_Paulo date '+%d/%m/%Y'))"
+          git commit -q -m "$MSG"
+          # Se a main andou durante a montagem (ex.: marcações sincronizadas), refaz o commit por cima.
+          PUBLICOU=""
+          for TENTATIVA in 1 2 3; do
+            if git push origin HEAD:main; then PUBLICOU=sim; break; fi
+            git fetch -q origin main
+            git rebase FETCH_HEAD || { git rebase --abort; break; }
+          done
+          if [ -n "$PUBLICOU" ]; then
+            echo "publicou=sim" >> "$GITHUB_OUTPUT"
+          fi
           PARENTS="-p HEAD"
           if git fetch -q origin edicao-github:refs/remotes/origin/edicao-github 2>/dev/null; then
             PARENTS="$PARENTS -p origin/edicao-github"
           fi
-          TREE=$(git write-tree)
-          COMMIT=$(git commit-tree "$TREE" $PARENTS -m "chore(auto): edicao diaria e audio da Bancada Comentada ($(TZ=America/Sao_Paulo date '+%d/%m/%Y'))")
-          git push origin "$COMMIT:refs/heads/edicao-github"
+          COPIA=$(git commit-tree "HEAD^{tree}" $PARENTS -m "$MSG")
+          git push origin "$COPIA:refs/heads/edicao-github"
+          if [ -z "$PUBLICOU" ]; then
+            echo "::error::A edição ficou só no branch edicao-github: a main recusou o commit."
+            exit 1
+          fi
+
+      # Commit feito com o GITHUB_TOKEN não dispara a publicação do GitHub Pages: é preciso pedir.
+      - name: Pedir a publicação do site
+        if: steps.commit.outputs.publicou == 'sim'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"

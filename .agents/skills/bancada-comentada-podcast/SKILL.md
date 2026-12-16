@@ -69,6 +69,8 @@ Estas regras têm precedência absoluta em qualquer geração, edição ou manut
 
 ## 3. Fluxo Operacional Diário
 
+> **Desde 16/12/2026 a edição diária é publicada pela rotina do GitHub** (`.github/workflows/rotina_diaria.yml`), direto na `main`. A automação local Neon não grava mais `data/edicao_atual.json`, `data/literature_capture_raw.json`, `index.html`, `audio/` nem `leitura/`. Ela pode enviar só curadorias novas em `data/cache_flash38_artigos.json`, depois de `git pull --rebase origin main`. O roteiro abaixo fica para refazer a edição à mão, quando o Prof. Fábio pedir.
+
 ```bash
 cd /Users/fabiogomes/.gemini/antigravity/scratch/bancada-comentada
 
