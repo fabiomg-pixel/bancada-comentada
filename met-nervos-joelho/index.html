@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MET de nervos do joelho</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="Galeria de micrografias de microscopia eletrônica de transmissão de nervos, organizadas por bloco de inclusão. Cada imagem traz magnificação, classificação de qualidade e observação, com filtro por situação e visualização ampliada. Lembra uma prancha de conferência de microscopia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ecebe8,#121314);--panel:light-dark(#ffffff,#1c1d1f);--ink:light-dark(#141516,#ecebe8);--mute:light-dark(#5d6066,#a2a5ab);--line:light-dark(#d4d2cd,#2e3033);--ok:light-dark(#1f6f5c,#5cc9a7);--warn:light-dark(#9a6a00,#f0c14b);--bad:light-dark(#b4232a,#ff6b6b);--dup:light-dark(#6b6f76,#8a8e95);--acc:light-dark(#0e5fa8,#6cb4ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:#0d0e0f;color:#ecebe8;padding:36px 0 28px}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+header img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:1px solid #2e3033}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;margin:0 0 14px;font-weight:700}
+header p{color:#b9bcc1;margin:0 0 18px;max-width:60ch}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.figs div{border-top:2px solid #3a3d41;padding-top:8px}
+.figs b{display:block;font-size:30px;line-height:1.1}
+.figs span{font-size:13px;color:#a2a5ab}
+.figs .r b{color:#ff6b6b}.figs .g b{color:#5cc9a7}.figs .y b{color:#f0c14b}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:10px;padding-bottom:10px;align-items:center}
+nav button{font:inherit;font-size:14px;min-height:40px;padding:0 14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:20px;cursor:pointer}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav button:focus-visible,.card:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+nav .sp{flex:1}
+nav a{color:var(--acc);font-size:14px;text-decoration:none;padding:8px 4px}
+section{padding:34px 0 8px}
+h2{font-size:28px;line-height:1.1;margin:0 0 6px}
+.lead{color:var(--mute);margin:0 0 18px;max-width:80ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);cursor:pointer;display:flex;flex-direction:column;text-align:left;padding:0;font:inherit;color:inherit}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#000}
+.card .t{padding:10px 12px 12px;display:grid;gap:4px}
+.card .n{font-weight:600;font-size:15px;display:flex;justify-content:space-between;gap:8px}
+.card .n small{color:var(--mute);font-weight:400}
+.card .o{font-size:14px;color:var(--mute);line-height:1.4}
+.chip{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:10px;border:1.5px solid currentColor;width:max-content}
+.s-acc{color:var(--acc)}.s-ok{color:var(--ok)}.s-warn{color:var(--warn)}.s-bad{color:var(--bad)}.s-dup{color:var(--dup)}
+.card.s-bad{border-color:var(--bad)}
+.miss{border:2px dashed var(--bad);padding:22px;color:var(--bad);font-weight:600;background:var(--panel)}
+.todo{display:grid;gap:10px;margin:0;padding:0;list-style:none;counter-reset:t}
+.todo li{background:var(--panel);border-left:4px solid var(--acc);padding:12px 16px}
+.todo li.b{border-left-color:var(--bad)}
+.todo b{display:block}
+.mag{display:grid;gap:6px;max-width:640px;margin:0 0 8px}
+.mag div{display:grid;grid-template-columns:7em minmax(0,1fr) 2.5em;gap:10px;align-items:center;font-size:14px}
+.mag i{display:block;height:14px;background:var(--acc)}
+.mag i.l{background:var(--bad)}
+footer{color:var(--mute);font-size:13px;padding:30px 0 40px}
+dialog{border:0;padding:0;background:#000;color:#ecebe8;max-width:min(96vw,1100px);width:100%}
+dialog::backdrop{background:rgba(0,0,0,.85)}
+dialog img{width:100%;display:block;max-height:80vh;object-fit:contain;background:#000}
+dialog .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 14px}
+dialog .bar p{margin:0;flex:1 1 300px;font-size:14px;color:#c9ccd1}
+dialog button{font:inherit;min-height:44px;min-width:44px;border:1px solid #444;background:#1c1d1f;color:#ecebe8;cursor:pointer;padding:0 12px}
+@media(max-width:760px){header .wrap{grid-template-columns:minmax(0,1fr)}header img{aspect-ratio:16/9}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:901px){}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div>
+<h1>22 micrografias, 3 blocos: 12 prontas, o bloco CAC9 ainda não chegou</h1>
+<p>Nervos dissecados de joelho de camundongo, MET Tecnai 120 kV. Imagens enviadas por Beatriz Barbosa em 09/12 (CLAC-2) e 15/12/2026 (Clac3 e CCac-3). A grade de origem de cada imagem não aparece nos nomes nem nos metadados.</p>
+<div class="figs">
+<div class="g"><b>12</b><span>aproveitáveis</span></div>
+<div class="y"><b>4</b><span>com ressalva</span></div>
+<div class="r"><b>2</b><span>refazer</span></div>
+<div class="r"><b>1</b><span>bloco ausente</span></div>
+</div>
+</div>
+<img src="img/CLAC-2_0001.jpg" alt="Panorama a 550× da grade do bloco CLAC-2, com corte rasgado e furos">
+</div></header>
+
+<nav><div class="wrap" id="filt">
+<button data-f="all" aria-pressed="true">Todas</button>
+<button data-f="ok" aria-pressed="false">Aproveitáveis</button>
+<button data-f="warn" aria-pressed="false">Com ressalva</button>
+<button data-f="bad" aria-pressed="false">Refazer ou problema</button>
+<button data-f="dup" aria-pressed="false">Duplicatas</button>
+<span class="sp"></span>
+<a href="#CLAC-2">CLAC-2</a><a href="#Clac3">Clac3</a><a href="#CCac-3">CCac-3</a><a href="#CAC9">CAC9</a><a href="#pendencias">Pendências</a><a href="#nivel">Correção</a>
+</div></nav>
+
+<main class="wrap" id="main"></main>
+
+<div class="wrap">
+<section id="CAC9">
+<h2>CAC9</h2>
+<p class="lead">Nenhuma imagem nas três pastas.</p>
+<div class="miss">Bloco ausente. Confirmar com a Beatriz se foi cortado e quando sai a aquisição.</div>
+</section>
+
+<section id="pendencias">
+<h2>Campos independentes em 4800× ficam abaixo de cinco em todos os blocos</h2>
+<p class="lead">Para razão g e contagem de fibras, o usual é ter ao menos cinco campos não sobrepostos por animal, na mesma magnificação e com os mesmos parâmetros de aquisição.</p>
+<div class="mag" id="mag"></div>
+<ul class="todo">
+<li class="b"><b>Bloco CAC9</b>Sem nenhuma imagem.</li>
+<li class="b"><b>Grade do CLAC-2</b>O panorama a 550× mostra corte rasgado, quadrados vazios e furos dentro das fibras, compatível com infiltração incompleta da resina. Cortar outra grade ou reinfiltrar antes de quantificar.</li>
+<li class="b"><b>Refazer CLAC-2_0008 e refotografar Clac3_0006</b>A primeira está fora de foco; a segunda tem contraste muito baixo e mostra uma fibra com mielina desorganizada que vale registrar bem.</li>
+<li><b>Padronizar a aquisição</b>CLAC-2 foi adquirida com spot 4 e as demais com spot 1. Repetir os mesmos parâmetros para comparar contraste e densidade entre blocos.</li>
+<li><b>Perguntas para a Beatriz</b>Grade de cada imagem; qual bloco é infectado e qual é controle; 11 quadros numerados que não subiram (CLAC-2 0005, 0006, 0009; Clac3 0001, 0002, 0005, 0007; CCac-3 0000, 0002, 0007, 0009).</li>
+</ul>
+</section>
+<section id="nivel">
+<h2>Quatro imagens com branco comprimido receberam correção de nível só para visualização</h2>
+<p class="lead">CCac-3_0001, CCac-3_0008, CLAC-2_0008 e Clac3_0006 tinham o percentil 99 (fundo de resina) mais de 15 níveis abaixo das demais imagens de mesma magnificação. Em cada uma, os percentis 1 e 99 foram levados por transformação linear, igual na imagem inteira e sem gama, à mediana desses percentis nas outras imagens da mesma magnificação (4800×: 26 e 228, com 10 imagens; 6800×: 9 e 233, com 6). As demais imagens ficaram como vieram. Na galeria aparece a versão corrigida; na visualização ampliada, o botão alterna para o original. Os TIFFs no Drive não foram alterados. A correção não resolve o foco da CLAC-2_0008 nem o ruído da Clac3_0006.</p>
+</section>
+<footer>Conferência de 16/12/2026. Magnificação, spot e posição da platina lidos do cabeçalho de cada TIFF; avaliação visual sobre a imagem inteira e recortes em resolução nativa. CLAC-2_0000 é uma prévia de 512 px do mesmo campo de CLAC-2_0001 e não aparece na galeria.</footer>
+</div>
+
+<dialog id="dlg">
+<img id="dimg" alt="">
+<div class="bar">
+<button id="prev" aria-label="Anterior">‹</button>
+<button id="next" aria-label="Próxima">›</button>
+<p id="dcap"></p>
+<button id="tog" hidden>Ver original</button>
+<button id="close">Fechar</button>
+</div>
+</dialog>
+
+<script>
+{
+const ST={ok:'Aproveitável',warn:'Com ressalva',bad:'Refazer ou problema',dup:'Duplicata'};
+const B=[
+{id:'CLAC-2',d:'09/12/2026',lead:'8 arquivos, 7 campos. As fotos em 4800× e 6800× vêm de áreas íntegras e, exceto a 0008, têm bom foco; já o panorama da grade mostra infiltração ruim em quase todo o corte.',im:[
+['CLAC-2_0001',550,'bad','Panorama da grade: corte rasgado, quadrados vazios e furos dentro das fibras; compatível com infiltração incompleta.'],
+['CLAC-2_0002',6800,'ok','Bom foco; mancha escura na borda superior.'],
+['CLAC-2_0003',6800,'ok','Bom foco.'],
+['CLAC-2_0004',6800,'ok','Bom foco.'],
+['CLAC-2_0007',4800,'ok','Bom campo para morfometria.'],
+['CLAC-2_0008',4800,'bad','Fora de foco e com contraste baixo. Refazer.'],
+['CLAC-2_0010',4800,'ok','Inclui perineuro e vaso; boa para ilustrar, metade do campo sem fibras.']]},
+{id:'Clac3',d:'15/12/2026',lead:'6 arquivos, 6 campos. Boa preservação nos campos em 4800×; uma imagem com achado de degeneração precisa ser refotografada.',im:[
+['Clac3_0000',4800,'ok','Boa preservação; linhas tênues de vibração da navalha.'],
+['Clac3_0003',6800,'ok','Ampliação de parte do campo de Clac3_0000.'],
+['Clac3_0004',2900,'warn','Linhas de vibração da navalha visíveis; serve como panorama.'],
+['Clac3_0006',6800,'bad','Fibra com mielina desorganizada, aspecto de degeneração. Contraste muito baixo: refotografar.'],
+['Clac3_0008',4800,'ok','Melhor campo do bloco.'],
+['Clac3_0009',4800,'warn','Fibra grande cortada obliquamente à esquerda; não usar para razão g.']]},
+{id:'CCac-3',d:'15/12/2026',lead:'8 arquivos, 6 campos distintos. Bloco com melhor preservação geral; duas duplas de imagens do mesmo campo.',im:[
+['CCac-3_0001',4800,'ok','Boa preservação, fibras mielínicas e feixes de Remak.'],
+['CCac-3_0003',6800,'dup','Mesmo campo de CCac-3_0004, com foco pior.'],
+['CCac-3_0004',6800,'ok','Preferir esta à 0003.'],
+['CCac-3_0005',4800,'ok','Sobrepõe parcialmente CCac-3_0001.'],
+['CCac-3_0006',2900,'warn','Bom panorama; buracos brancos em algumas fibras.'],
+['CCac-3_0008',4800,'ok','Uma fibra com separação de lamelas.'],
+['CCac-3_0010',4800,'dup','Mesmo campo de CCac-3_0011 (spot 3).'],
+['CCac-3_0011',4800,'warn','Buracos e fendas na mielina em várias fibras; avaliar se é artefato antes de quantificar.']]}];
+const M=[['CLAC-2',2],['Clac3',2.5],['CCac-3',3.5]];
+const C={'CCac-3_0001':'176 → 228 (ganho 1,39)','CCac-3_0008':'192 → 228 (ganho 1,60)','CLAC-2_0008':'117 → 228 (ganho 1,96)','Clac3_0006':'150 → 233 (ganho 2,41)'};
+const all=[];B.forEach(b=>b.im.forEach(i=>all.push({b:b.id,n:i[0],m:i[1],s:i[2],o:i[3],c:C[i[0]]})));let orig=false;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+document.getElementById('main').innerHTML=B.map(b=>`<section id="${b.id}"><h2>${b.id}</h2><p class="lead">${esc(b.lead)} Aquisição em ${b.d}.</p><div class="grid">${all.filter(x=>x.b===b.id).map(x=>`<button class="card s-${x.s}" data-s="${x.s}" data-k="${all.indexOf(x)}"><img loading="lazy" src="img/${x.n}${x.c?'_nivel':''}_t.jpg" alt="${x.n}"><span class="t"><span class="n">${x.n}<small>${x.m}×</small></span><span class="chip s-${x.s}">${ST[x.s]}</span>${x.c?'<span class="chip s-acc">Nível corrigido</span>':''}<span class="o">${esc(x.o)}</span></span></button>`).join('')}</div></section>`).join('');
+document.getElementById('mag').innerHTML=M.map(([n,v])=>`<div><span>${n}</span><i class="l" style="width:${v/5*100}%"></i><span>${v===2.5?'2–3':v===3.5?'3–4':v}</span></div>`).join('')+`<div><span>Meta</span><i style="width:100%"></i><span>5</span></div>`;
+const f=document.getElementById('filt');
+f.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;f.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===t));const v=t.dataset.f;document.querySelectorAll('.card').forEach(c=>c.hidden=!(v==='all'||c.dataset.s===v))});
+const dlg=document.getElementById('dlg'),di=document.getElementById('dimg'),dc=document.getElementById('dcap');let k=0;
+const vis=()=>[...document.querySelectorAll('.card:not([hidden])')].map(c=>+c.dataset.k);
+const tg=document.getElementById('tog');
+const show=i=>{k=i;const x=all[i];const o=orig||!x.c;di.src='img/'+x.n+(o?'':'_nivel')+'.jpg';di.alt=x.n;tg.hidden=!x.c;tg.textContent=orig?'Ver corrigida':'Ver original';dc.textContent=`${x.n} · ${x.m}× · ${ST[x.s]}. ${x.o}`+(x.c?` Nível corrigido para visualização: branco ${x.c}. ${o?'Exibindo o original.':''}`:'')};
+tg.onclick=()=>{orig=!orig;show(k)};
+const step=d=>{const v=vis();const p=v.indexOf(k);show(v[(p+d+v.length)%v.length])};
+document.getElementById('main').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;show(+c.dataset.k);dlg.showModal()});
+document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);document.getElementById('close').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+addEventListener('keydown',e=>{if(!dlg.open)return;if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+}
+</script>
+</body>
+</html>
