@@ -1,0 +1,122 @@
+Bancada Comentada — 17 de dezembro de 2026
+
+1. Dense synapse-resolution connectomes: From fruit fly to zebrafish and mouse.
+
+Dense synapse-resolution connectomes: From fruit fly to zebrafish and mouse.. Dorkenwald S e colaboradores, Science advances, 2026.
+
+Racional. Avanços em aquisição de imagem e em computação permitiram reconstruir diagramas de conexão sináptica de cérebros inteiros de Drosophila e de volumes de milímetro cúbico de córtex de mamífero. Em Drosophila, o acesso a conectomas densos e completos mudou a forma de estudar circuitos, enquanto em vertebrados o ganho equivalente ainda não se materializou. Os autores perguntam por que os conectomas densos se tornaram rotineiramente úteis na mosca e quais princípios de desenho podem ser transferidos para peixe-zebra e camundongo. O problema de fundo é que arborizações neuronais maiores e estereotipia mais fraca nos vertebrados mudam o que é preciso reconstruir para responder a uma pergunta biológica.
+
+Método. Revisão, sem dados primários. Os autores examinam o progresso em aquisição de dados e reconstrução, o papel da anotação e da integração experimental, e o uso de dados de conectividade para restringir modelos de função de circuito. A partir desse exame, formulam quatro princípios de desenho: cobertura dos circuitos relevantes, acurácia de reconstrução ajustada à pergunta biológica, articulação com medidas complementares e ferramentas experimentais, e compartilhamento precoce por plataformas acessíveis e versionadas. As afirmações sobre as dificuldades em vertebrados derivam da literatura revisada, não de comparação quantitativa própria.
+
+Resultados. Os autores sustentam que a utilidade rotineira dos conectomas em Drosophila adulta decorre da combinação de densidade, completude e integração com ferramentas experimentais, acima do volume de dados tomado isoladamente. Apontam arborizações neuronais maiores e estereotipia mais fraca como os obstáculos próprios de peixe-zebra e camundongo, e defendem que a acurácia de reconstrução seja calibrada pela pergunta, com compartilhamento precoce e versionado dos volumes. Nenhuma métrica nova de acurácia, custo ou cobertura é produzida; o texto é síntese de princípios, com peso de opinião informada, e deve ser citado como tal.
+
+História do grupo. O autor sênior é Collman F, com 64 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Multiscale and multimodal connectomes of the mouse brain, em Sci Adv, 2026; Connecting single-cell transcriptomes to projectomes in the mouse visual cortex, em Nature, 2026; Functionally identified neuronal assemblies robustly encode stimuli and are structurally delineated by inhibition, em Cell Rep, 2026.
+
+2. Obesity, inflammation and immunity: trained innate memory, lasting immune dysfunction in the era of GLP-1 based weight loss.
+
+Obesity, inflammation and immunity: trained innate memory, lasting immune dysfunction in the era of GLP-1 based weight loss.. Ledwith AE e colaboradores, Frontiers in oncology, 2026.
+
+Racional. A obesidade reorganiza o compartimento imune inato de forma persistente, com consequências para a imunidade antitumoral. Os autores tratam a questão pela ótica da imunidade treinada, a memória codificada por alterações epigenéticas e metabólicas que células inatas e seus progenitores retêm depois que o estímulo indutor se resolve. A proposta central do texto é que a exposição a dieta hiperlipídica imprime um fenótipo treinado maladaptativo no compartimento de células-tronco e progenitoras hematopoéticas, gerando progênie mieloide cronicamente inflamatória e funcionalmente comprometida. A pergunta em aberto é se o que sustenta essa marca é a adiposidade ou a dislipidemia, a resistência à insulina e a hiperglicemia persistentes.
+
+Método. Revisão narrativa, sem dados primários. Os autores reúnem evidência experimental e epidemiológica sobre imunidade treinada induzida por dieta hiperlipídica, sobre a resposta diferencial de compartimentos linfocitário e mieloide à perda de peso dietética, e sobre o efeito de agonistas dos receptores de GLP-1 e de GIP. A argumentação é construída a partir de estudos de terceiros e explicita que não se sabe se as terapias incretínicas atuam sobre o nicho hematopoético. O texto não apresenta ensaio, coorte ou modelo animal próprio, e deve ser lido como síntese de hipóteses, não como evidência primária.
+
+Resultados. Os autores destacam evidência de que a perda de peso dietética restaura a função imune inata linfocitária sem restaurar a mieloide, e propõem que dislipidemia, resistência à insulina e hiperglicemia persistentes, mais do que a adiposidade, sustentam a marca hematopoética. Consideram as terapias incretínicas como alavanca metabólica capaz de resolver a função inata maladaptativa, e relatam que evidência epidemiológica e mecanística emergente sugere redução do risco de câncer associado à obesidade com esses fármacos. Registram como desconhecido se os agonistas agem sobre o nicho hematopoético. Nenhum número de efeito próprio é apresentado; as afirmações sobre incretinas são declaradamente hipotéticas.
+
+Conexões no acervo. Immunometabolic Memory in Obesity: Nutritional Drivers, Persistence, and Reversibility, Int J Mol Sci, 2026, que entrou no acervo em 16 de novembro de 2026. Revisão crítica sobre memória imunometabólica da obesidade: em modelos animais as alterações em hematopoese, imunidade inata e cromatina persistem após normalizar o peso; em humanos não há dado de reversão pela dieta nem de reexposição. Angiotensin II-induced hypertension induces innate immune memory and promotes atherosclerosis progression, Nat Cardiovasc Res, 2026, que entrou no acervo em 10 de dezembro de 2026. Angiotensina II induz imunidade treinada em progenitores hematopoiéticos: medula de camundongos tratados acelera aterosclerose quando transplantada em Ldlr-/- sem nova exposição, e os monócitos retêm assinatura de memória inata por até 14 semanas.
+
+História do grupo. O autor sênior é Roche HM, com 251 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Yeast β-glucan supplementation supports immunometabolic anti-tumor responses and reverses obesity-induced dysfunction via trained hematopoiesis, em Cell Rep, 2026; Ethics and Data in Precision Nutrition: A Roadmap for Responsible Innovation, em J Nutr, 2026; TWEAK is increased in ulcerative colitis and contributes to fibroblast-mediated monocyte activation via heterologous non-canonical NF-kB/STAT3 signaling, em J Crohns Colitis, 2026.
+
+3. In pediatric cerebral malaria, admission brain magnetic resonance imaging demonstrates that cerebral edema is associated with death but not neurological sequelae.
+
+In pediatric cerebral malaria, admission brain magnetic resonance imaging demonstrates that cerebral edema is associated with death but not neurological sequelae.. Birbeck GL e colaboradores, The Journal of infectious diseases, 2026.
+
+Racional. A malária cerebral pediátrica continua a causar morte e incapacidade na África subsaariana. Estudos de neuroimagem estabeleceram que o aumento de volume cerebral, com herniação subsequente, é a causa da morte, mas os mecanismos fisiopatológicos da lesão cerebral entre os sobreviventes permanecem pouco compreendidos. Os autores perguntaram se a gravidade do edema cerebral à admissão prediz tanto a morte quanto a sequela neurológica. A hipótese em teste é que os dois desfechos compartilhem o mesmo mecanismo, o que implicaria que reduzir edema reduziria morte e morbidade na mesma proporção.
+
+Método. Coorte clínica com crianças com malária cerebral admitidas no Queen Elizabeth Central Hospital, em Blantyre, Malawi, nas estações de malária de 2009 a 2014. O horário de início do coma foi apurado e todas as crianças fizeram ressonância magnética cerebral à admissão. O volume cerebral foi determinado de forma independente por dois radiologistas cegos ao desfecho, segundo critérios de escore previamente estabelecidos, e categorizado como leve ou menos, moderado ou grave. Os desfechos foram morte, sobrevida com sequela neurológica na alta e sobrevida sem sequela. Curvas de incidência cumulativa descreveram o tempo do início do coma ao desfecho, estratificadas por gravidade do edema.
+
+Resultados. Foram 266 crianças com ressonância de admissão, com idade média de 46 meses (intervalo interquartil 31 a 68). O edema foi leve em 110 (41,3 por cento), moderado em 58 (21,8 por cento) e grave em 34 (12,8 por cento). Entre os desfechos, 202 (75,9 por cento) sobreviveram sem sequela, 31 (11,4 por cento) com sequela e 33 (12,4 por cento) morreram. A morte ocorreu quase exclusivamente em crianças com edema grave, e o edema grave associou-se a morte mais precoce. Entre os sobreviventes sem sequela, edema maior associou-se a coma mais prolongado. A sobrevida com sequela neurológica foi independente da gravidade do edema. Os autores concluem que estratégias de redução de edema podem reduzir mortalidade sem reduzir morbidade; os dados mostram dissociação estatística entre os dois desfechos, sem identificar o mecanismo da lesão nos sobreviventes.
+
+Conexões no acervo. Metabolic profiling of brain and cerebrospinal fluid in cerebral malaria, iScience, 2026, que entrou no acervo em 23 de novembro de 2026. Metabolômica não direcionada de cérebro de camundongos com malária cerebral experimental e de cérebro e LCR de crianças com CM e coma não malárico: ECM altera energia e aminoácidos (ácidos pipecólico e lático); cérebro humano CM×NMC difere pouco; ácido glicérico sobe no LCR de CM. Gut microbiota remodeling is associated with neuro-inflammation and cerebral malaria severity, iScience, 2026, que entrou no acervo em 11 de dezembro de 2026. Em camundongos suscetíveis (C57BL/6) e resistentes (B6.WLA) infectados com P.
+
+História do grupo. O autor sênior é Johnson BA, com 852 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2026 e 2027: Adding Stereotactic Planning with Intentional Central Escalation to Stereotactic Body Radiation Therapy: Clinical Outcomes With Intentional Hotspot Design After Volumetric Modulated Arc Therapy Stereotactic Body Radiation Therapy for Early-Stage Non-Small Cell Lung Cancer, em Adv Radiat Oncol, 2027; PACU Pain Severity and Subsequent Stent-Associated Symptoms Following Ureteroscopy: Results from STENTS, em J Urol, 2026; Retrieving phytoplankton density in an optically complex lake using Sentinel-3 satellite data and stratified hydrological periods, em J Contam Hydrol, 2026.
+
+4. Micro-level effects of hydrometeorological factors on the abundance of Aedes albopictus in Shanghai, China.
+
+Micro-level effects of hydrometeorological factors on the abundance of Aedes albopictus in Shanghai, China.. Zhang Y e colaboradores, Frontiers in public health, 2026.
+
+Racional. A abundância de Aedes albopictus responde a condições hidrometeorológicas, e a maior parte das análises trata chuva e temperatura como preditores lineares, sem considerar efeitos não lineares nem defasagem temporal. Os autores perguntaram como condições de seca e de umidade excessiva, medidas em microescala, afetam a abundância do vetor em Xangai. A hipótese testada é que a relação entre déficit hídrico e abundância seja não monotônica, com um ótimo intermediário. Um problema metodológico acompanha a pergunta: a chuva reduz a captura em armadilha por efeito comportamental, o que pode ser confundido com queda populacional real.
+
+Método. Monitoramento semanal de densidade de adultos com armadilhas BG em 10 estações meteorológicas nacionais de Xangai. O algoritmo Boruta selecionou as variáveis climáticas relevantes e um modelo não linear de defasagem distribuída (DLNM) quantificou efeitos cumulativos e defasados do Índice Padronizado de Precipitação e Evapotranspiração (SPEI) sobre a abundância. Modelos lineares generalizados e valores SHAP avaliaram associações lineares e importância de variáveis. A análise de sensibilidade definiu semanas funcionalmente sem chuva (precipitação ≤ 3 mm) para separar dinâmica populacional real de supressão comportamental induzida por chuva na eficiência de captura.
+
+Resultados. Foram capturados 2230 Aedes albopictus. GLM e SHAP indicaram a temperatura mínima como principal determinante positivo da abundância, com duração de insolação e umidade relativa associadas negativamente. O DLNM mostrou resposta não linear às condições hidrometeorológicas de microescala: a abundância teve pico sob seca leve (SPEI = -0,71), com risco relativo de 2,52 (intervalo de confiança de 95 por cento: 1,46 a 4,35) e efeito de defasagem significativo de 1 a 3 semanas. Seca grave suprimiu a abundância, e os efeitos de umidade extrema ficaram inconclusivos por intervalos amplos. A análise de sensibilidade manteve o padrão após controle do viés de captura (pico em SPEI = -0,56, RR = 4,94). Os autores atribuem o pico sob seca leve a armazenamento artificial de água; essa interpretação é inferência, não medida do estudo.
+
+Conexões no acervo. Single-cell atlases of the midgut of four mosquito species reveal novel dengue virus pro-viral host factors in Aedes aegypti, PLoS biology, 2026, que entrou no acervo em 7 de dezembro de 2026. Atlas de célula única do intestino médio de Ae. Spatial genetic structure and distribution of knockdown resistance (kdr) mutations in Aedes albopictus across different climatic zones of China, Parasit Vectors, 2026, que entrou no acervo em 11 de dezembro de 2026. Estrutura genética e distribuição de mutações kdr em Aedes albopictus de 12 populações na China (zonas tropical, subtropical e temperada), com COI e genotipagem de sítios kdr; relaciona clima, dispersão e resistência a piretroides.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Two species of Aedes show altitudinal variation in temperature preference in the islands of the Gulf of Guinea.. Matute DR (1 autores) e colaboradores, Parasites & vectors, 2026. Duas espécies de Aedes das ilhas do Golfo da Guiné mostram variação altitudinal na preferência de temperatura, o que importa para a temperatura como variável de competência vetorial.
+
+Phenotypic insecticide resistance in Jamaican Aedes spp. and resistance-associated transcripts in Aedes aegypti.. Tai D e colaboradores, Parasites & vectors, 2026. Resistência fenotípica a inseticidas em Aedes spp. da Jamaica e transcritos associados à resistência em Aedes aegypti.
+
+Mosquito age-grading for malaria vector surveillance in sub-Saharan Africa: current practices and constraints.. Siria DJ e colaboradores, Malaria journal, 2026. Revisão das práticas e restrições da determinação de idade de Anopheles para vigilância de malária na África subsaariana. Idade determina a fração de fêmeas que sobrevive ao período de incubação extrínseca, ou seja, a capacidade vetorial.
+
+Clinical and immunometabolic profiles of overweight and obese patients with dengue: A matched cohort study.. Vuong NL e colaboradores, PLoS neglected tropical diseases, 2026. Coorte pareada de 150 pacientes com dengue (75 sobrepeso/obesos, 75 peso saudável): sem diferença na gravidade, mas mais acúmulo de fluido (64,1 por cento versus 41,5 por cento) e maior leptina, CRP, ferritina, colesterol e triglicerídeos com menos adiponectina e HDL.
+
+Hierarchical community structure of the adult Drosophila connectome reveals conserved circuit archetypes.. Betzel R e colaboradores, Science advances, 2026. Análise da estrutura de comunidades do conectoma adulto de Drosophila por modelos de blocos estocásticos aninhados: cerca de 1500 comunidades finas, em grande parte compactas e assortativas, agrupadas em 45 arquétipos de circuito.
+
+YWHAG Supports Macrophage Glycolytic Reprogramming and Inflammatory Responses During Sepsis.. Lv Y e colaboradores, Journal of inflammation research, 2026. YWHAG (14-3-3γ) sustenta a glicólise e a resposta inflamatória em macrófagos na sepse: a deleção mieloide reduz citocinas e melhora a sobrevida, com Hif1a e HK1 como mediadores (estabilidade do mRNA de Hif1a). Mecanismo de reprogramação glicolítica transferível ao eixo imunometabólico de hemócitos.
+
+Early Life Sleep Duration is Associated With Longevity in Drosophila.. Yeragi E e colaboradores, Journal of biological rhythms, 2026. Em Drosophila, o sono nos primeiros 10 dias de vida, e não depois, associa-se à longevidade, e restaurar o sono nesse período farmacologicamente aumenta a sobrevida.
+
+Distinct ecological signatures of prior chikungunya virus transmission in southern Thailand: Baseline results from a geographically structured, longitudinal study.. Rapheal E e colaboradores, PLoS neglected tropical diseases, 2026. Assinaturas ecológicas de transmissão prévia de chikungunya no sul da Tailândia: linha de base de estudo longitudinal geograficamente estruturado, comparável aos desenhos de soroprevalência usados para estimar subnotificação.
+
+Steroid hormone-dependent glial-neuronal interaction promotes brain development during Drosophila metamorphosis.. Imura E e colaboradores, Development (Cambridge, England), 2026. O ecdisteroide age principalmente nas células da glia, não nos neurônios, na remodelação do SNC de Drosophila na metamorfose: a poda dos lobos do corpo cogumelo depende de miogliana e do receptor de engolfamento draper induzidos pela glia.
+
+Climatic Predictors of Seasonal Aedes aegypti (Linnaeus, 1762) Infestation in the Brazilian Central-West.. Leite LTB e colaboradores, Zoonoses and public health, 2026. Preditores climáticos da infestação sazonal por Aedes aegypti no Centro-Oeste brasileiro (Zoonoses Public Health), relevante para a Epidemiologia de Precisão em contexto brasileiro.
+
+Bioconversion of kitchen wastewater into high-value larval biomass using black soldier fly larvae.. Liu K e colaboradores, Animal microbiome, 2026. Larvas de mosca-soldado-negra criadas em quatro substratos tiveram microbiota intestinal dominada por Firmicutes e Bacteroidota, com maior diversidade em esterco fresco e menor em resíduo de cozinha, e composição nutricional distinta por substrato.
+
+Rapid host species identification from dried bloodspots of Culex mosquito blood meals using mid-infrared spectroscopy.. Johnston ES e colaboradores, Parasites & vectors, 2026. Espectroscopia de infravermelho médio com aprendizado de máquina identificou a espécie hospedeira em repastos de Culex quinquefasciatus com 93,6 por cento de acurácia em laboratório (queda de cerca de 6 por cento após 30 h de digestão) e 67,9 por cento em campo (78 por cento com limiar de probabilidade, descartando 21 por cento).
+
+Complete mitochondrial genomes of Amazonian mosquitoes, including underrepresented Culex and Psorophora lineages.. Raez J e colaboradores, Research square, 2026. Preprint: mitogenomas completos por Nanopore de 10 mosquitos da Amazônia peruana, incluindo Culex e Psorophora sem referência prévia, com filogenia que melhora a representação de linhagens neotropicais. Útil como referência para identificação molecular de coletas amazônicas.
+
+Referências
+
+Referências dos trabalhos citados.
+
+Dense synapse-resolution connectomes: From fruit fly to zebrafish and mouse.. Dorkenwald S e colaboradores, Science advances, 2026. DOI 10.1126/sciadv.aeg8814.
+
+Obesity, inflammation and immunity: trained innate memory, lasting immune dysfunction in the era of GLP-1 based weight loss.. Ledwith AE e colaboradores, Frontiers in oncology, 2026. DOI 10.3389/fonc.2026.1984507.
+
+In pediatric cerebral malaria, admission brain magnetic resonance imaging demonstrates that cerebral edema is associated with death but not neurological sequelae.. Birbeck GL e colaboradores, The Journal of infectious diseases, 2026. DOI 10.1093/infdis/jiag597.
+
+Micro-level effects of hydrometeorological factors on the abundance of Aedes albopictus in Shanghai, China.. Zhang Y e colaboradores, Frontiers in public health, 2026. DOI 10.3389/fpubh.2026.1935545.
+
+Two species of Aedes show altitudinal variation in temperature preference in the islands of the Gulf of Guinea.. Matute DR (1 autores) e colaboradores, Parasites & vectors, 2026. DOI 10.1186/s13071-026-07662-0.
+
+Phenotypic insecticide resistance in Jamaican Aedes spp. and resistance-associated transcripts in Aedes aegypti.. Tai D e colaboradores, Parasites & vectors, 2026. DOI 10.1186/s13071-026-07666-w.
+
+Mosquito age-grading for malaria vector surveillance in sub-Saharan Africa: current practices and constraints.. Siria DJ e colaboradores, Malaria journal, 2026. DOI 10.1186/s12936-026-06140-3.
+
+Clinical and immunometabolic profiles of overweight and obese patients with dengue: A matched cohort study.. Vuong NL e colaboradores, PLoS neglected tropical diseases, 2026. DOI 10.1371/journal.pntd.0013858.
+
+Hierarchical community structure of the adult Drosophila connectome reveals conserved circuit archetypes.. Betzel R e colaboradores, Science advances, 2026. DOI 10.1126/sciadv.aef8956.
+
+YWHAG Supports Macrophage Glycolytic Reprogramming and Inflammatory Responses During Sepsis.. Lv Y e colaboradores, Journal of inflammation research, 2026. DOI 10.2147/JIR.S645723.
+
+Early Life Sleep Duration is Associated With Longevity in Drosophila.. Yeragi E e colaboradores, Journal of biological rhythms, 2026. DOI 10.1177/07487304261483297.
+
+Distinct ecological signatures of prior chikungunya virus transmission in southern Thailand: Baseline results from a geographically structured, longitudinal study.. Rapheal E e colaboradores, PLoS neglected tropical diseases, 2026. DOI 10.1371/journal.pntd.0014001.
+
+Steroid hormone-dependent glial-neuronal interaction promotes brain development during Drosophila metamorphosis.. Imura E e colaboradores, Development (Cambridge, England), 2026. DOI 10.1242/dev.205621.
+
+Climatic Predictors of Seasonal Aedes aegypti (Linnaeus, 1762) Infestation in the Brazilian Central-West.. Leite LTB e colaboradores, Zoonoses and public health, 2026. DOI 10.1111/zph.70114.
+
+Bioconversion of kitchen wastewater into high-value larval biomass using black soldier fly larvae.. Liu K e colaboradores, Animal microbiome, 2026. DOI 10.1186/s42523-026-00635-9.
+
+Rapid host species identification from dried bloodspots of Culex mosquito blood meals using mid-infrared spectroscopy.. Johnston ES e colaboradores, Parasites & vectors, 2026. DOI 10.1186/s13071-026-07703-8.
+
+Complete mitochondrial genomes of Amazonian mosquitoes, including underrepresented Culex and Psorophora lineages.. Raez J e colaboradores, Research square, 2026. DOI 10.21203/rs.3.rs-11447598/v1.
+
