@@ -1,0 +1,112 @@
+Bancada Comentada — 18 de dezembro de 2026
+
+1. Immunometabolic consequences of bacterial translocation in homeostasis, autoimmunity, and cancer.
+
+Immunometabolic consequences of bacterial translocation in homeostasis, autoimmunity, and cancer.. Jeevanandam A e colaboradores, Cell Metab, 2026.
+
+Racional. A microbiota intestinal regula imunidade e metabolismo de forma sistêmica, e a translocação bacteriana vinha sendo lida como sinal de falência de barreira. Dados recentes mostram passagem controlada de comensais viáveis e de produtos microbianos através de um espectro de estados fisiológicos e patológicos, o que desfaz a leitura binária. Esta perspectiva organiza a translocação como processo dependente de contexto, que remodela imunidade tecidual, metabolismo hospedeiro-microbiano e resposta terapêutica em câncer e autoimunidade.
+
+Método. Revisão narrativa, sem dados originais. Os autores sintetizam mecanismos de disseminação microbiana descritos na literatura, propõem a distinção entre translocação homeostática e translocação amplificadora de doença, e discutem como esse eixo poderia ser restringido ou aproveitado terapeuticamente. O texto é perspectiva de autores da área de imunologia de barreira e imunoterapia; as proposições mecanísticas apresentadas são hipóteses de trabalho, não evidência primária gerada aqui.
+
+Resultados. O argumento central é que o trânsito de bactérias e de seus produtos através do epitélio ocorre também fora de quadros de ruptura, e que o desfecho imune depende do contexto tecidual e do metabólito envolvido. A perspectiva propõe critérios para separar translocação homeostática da que amplifica doença, e aponta pontos do eixo que seriam manipuláveis. Por ser revisão, não traz medidas experimentais próprias e não estabelece relações de causa; as afirmações são leituras dos autores sobre estudos de terceiros.
+
+Conexões no acervo. Engineered probiotics potentiate radiotherapy-induced antitumor immunity in rectal cancer via spermine-mediated immunometabolic reprogramming, Acta Pharm Sin B, 2026, que entrou no acervo em 15 de dezembro de 2026. Estudo voltado à caracterização mecanística e funcional abordada em «Engineered probiotics potentiate radiotherapy-induced antitumor immunity in rectal cancer via spermine-mediated immunometabolic reprogramming.», no contexto de Repasto Sanguíneo HFHS & Metabolismo do Vetor. A proposed neutrophil-efferocytosis axis in the breast cancer microenvironment: a mechanistic framework integrating tumor repair, immunometabolic remodeling, and therapeutic reprogramming, Apoptosis, 2026, que entrou no acervo em 10 de dezembro de 2026. Estudo voltado à caracterização mecanística e funcional abordada em «A proposed neutrophil-efferocytosis axis in the breast cancer microenvironment: a mechanistic framework integrating tumor repair, immunometabolic remodeling, and therapeutic reprogramming», no contexto de Repasto Sanguíneo HFHS & Metabolismo do Vetor.
+
+História do grupo. O autor sênior é Meisel M, com 311 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Exploring the Link Between General and Workplace Descriptive Norms and Alcohol Consumption Among Recent College Graduates, em J Drug Educ, 2026; Perceived norms, interpersonal communication, and daily e-cigarette use frequency among young adults in the United States: A multilevel mediation analysis of egocentric networks, em J Health Psychol, 2026; [Communication in the resuscitation room: a core element of crew resource management (CRM) for safe patient care : Current developments, practical examples, and key information for resuscitation room training], em Med Klin Intensivmed Notfmed, 2026.
+
+2. Metabolic, epigenetic, and redox reprogramming of circulating Ly6C monocyte subsets in diabetic mice.
+
+Metabolic, epigenetic, and redox reprogramming of circulating Ly6C monocyte subsets in diabetic mice.. Sun L e colaboradores, Redox Biol, 2026.
+
+Racional. A diferenciação de monócitos inflamatórios participa de doenças cardiovasculares, metabólicas e degenerativas, e no diabetes essa diferenciação ocorre num sangue de composição alterada. Falta um mapa integrado de como os subtipos Ly6C-high e Ly6C-low reprogramam metabolismo, epigenética e redox sob diabetes tipo 1 e tipo 2, e de quais reguladores transcricionais amarram essas três camadas. O estudo testa se o subtipo inflamatório carrega uma assinatura metabólica própria que prediz menor capacidade antioxidante.
+
+Método. RNA-seq de monócitos Ly6C-high e Ly6C-low isolados por FACS do sangue circulante de camundongos controle, com diabetes tipo 1 e com diabetes tipo 2. Análise integrada de sete comparações pareadas, com reconstrução de redes metabólicas e anotação baseada em literatura. As razões redox (NAD+/NADH, FAD/FADH2, NADPH/NADP+) são inferidas da rede metabólica, sem medida bioquímica direta, o que o próprio trabalho declara. Análise de regulador a montante para identificar fatores de transcrição integradores.
+
+Resultados. Os monócitos Ly6C-high ativam glicólise (Pkm, Pfkm, Ldhb), via oxidativa das pentoses (Pgd, G6pdx), ciclo de Krebs (Idh1, Sdhd) e fosforilação oxidativa (Cox6b2, Uqcr11, Atp6v0c) em todas as condições. A elongação de ácidos graxos no retículo é aumentada em Ly6C-high sempre (Hacd4), enquanto a elongação mitocondrial é induzida seletivamente em T1DM (Oxsm) e T2DM (Mcat); a beta-oxidação cai em T1DM (Acsl3, Acsbg1) e sobe em controle e T2DM (Acadsb, Acaa1a). O metabolismo de um carbono fica desorganizado (Mthfr e Nt5m/c para cima, Ada para baixo), com predição de queda em NADPH/NADP+ e SAM/SAH. Soma-se hipometilação com supressão de metiltransferases (Prmt5, Smyd2, Dnmt3a) e hiperacetilação de histonas (Naa60 aumentado, Hdac9 reduzido). A análise aponta ativação de Cebpa e supressão de Myc como mecanismos integradores.
+
+Conexões no acervo. Immunometabolic basis of glutamine supplementation as a potential host-directed therapy for tuberculosis, Proc Natl Acad Sci U S A, 2026, que entrou no acervo em 25 de novembro de 2026. Em camundongos com TB, metabolômica dirigida e transcriptoma mostram que o controle agudo vem com ativação de mTORC1, glutaminólise, glicólise e metabolismo de arginina e serina; a infecção crônica reduz mTORC1, aumenta o catabolismo de BCAA e baixa a glutamina. Gut barrier stability, metabolic reprogramming, and microbiota shifts support toxin tolerance in Anastrepha acris (Diptera: Tephritidae) larvae, Anim Microbiome, 2026, que entrou no acervo em 10 de dezembro de 2026. Em Anastrepha acris, larva em dieta tóxica (fruto Hippomane mancinella) mantém integridade do intestino médio e reprograma metabolismo de detoxificação; antibiótico amplifica a queda de desempenho, indicando papel da microbiota na tolerância.
+
+3. Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites.
+
+Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites.. Nwankwo I e colaboradores, PLoS One, 2026.
+
+Racional. O polifosfato é um polímero linear de fosfato unido por ligações fosfoanidrido de alta energia, presente em todas as formas de vida, com papéis em armazenamento de energia e fosfato, sequestro de cátions, adaptação a estresse e osmorregulação. Em Plasmodium falciparum o polifosfato foi detectado há mais de duas décadas, mas suas funções permanecem em grande parte inexploradas. O trabalho caracteriza duas enzimas candidatas do metabolismo de polifosfato no parasito, a exopolifosfatase PfPPX1 (PF3D7_1402000) e a chaperona de transporte vacuolar PfVTC4 (PF3D7_0622300), para testar se a perturbação dessa via altera a fisiologia dos estágios sanguíneos.
+
+Método. Análises bioinformáticas das duas sequências, edição gênica por CRISPR/Cas9 na cepa 3D7 e depleção condicional de PfPPX1 e de PfVTC4. Localização subcelular de ambas as proteínas em parasitos de estágio sanguíneo. Ensaios de crescimento assexuado sob depleção e ensaios de estresse extracelular, incluindo temperatura febril, pH não fisiológico e privação de fosfato exógeno. Teste de sensibilidade a vários antimaláricos e ensaio de diferenciação sexual com formação de gametócitos.
+
+Resultados. PfPPX1 localiza-se no citosol do parasito, com localização adicional provavelmente associada a acidocalcissomos, organelas de armazenamento de polifosfato e cátions; PfVTC4 também parece associar-se a organelas intracelulares, provavelmente acidocalcissomos. A depleção condicional de qualquer uma das duas em parasitos assexuados não prejudica o crescimento nem a resposta aos estresses testados, incluindo temperatura febril, pH não fisiológico e privação de fosfato. A sensibilidade aos antimaláricos testados não muda sob depleção. A depleção também não afeta a capacidade de sofrer diferenciação sexual e formar gametócitos. Os autores concluem que o metabolismo de polifosfato pode ter papéis mais relevantes em outros estágios do ciclo, conclusão que extrapola o que os dados mostram, já que nenhum outro estágio foi testado aqui.
+
+Conexões no acervo. The ACDC domains of AP2-O3 and FD3 contribute to protein interactions and ookinete development, bioRxiv : the preprint server for biology, 2026, que entrou no acervo em 27 de novembro de 2026. A deleção do domínio ACDC de AP2-O3 e FD3, reguladores femininos de ApiAP2, em P. Mining-driven Forest Fragmentation Shapes Malaria Vector Ecology in the Venezuelan Amazon, Research square, 2026, que entrou no acervo em 27 de novembro de 2026. Em gradientes de mineração no sul da Amazônia venezuelana, a riqueza e abundância de anofelinos picou em bordas de floresta com fragmentação intermediária, e as poças de mineração ampliaram as populações.
+
+4. Directed evolution of the Drosophila microbiome improves intestinal health and extends life span.
+
+Directed evolution of the Drosophila microbiome improves intestinal health and extends life span.. Ulgherait M e colaboradores, PLoS Biol, 2026.
+
+Racional. O microbioma intestinal e seus metabólitos afetam metabolismo, resposta imune, inflamação intestinal, estresse oxidativo e longevidade do hospedeiro, e alterações patológicas nessa comunidade acompanham o envelhecimento. A hipótese corrente de que seria possível proteger contra o envelhecimento gerando mudanças benéficas no microbioma carecia de demonstração em que a mudança fosse produzida de forma dirigida e depois transplantada. O estudo faz evolução dirigida do microbioma fora do hospedeiro e testa se a comunidade resultante confere benefícios ao devolvê-la ao intestino.
+
+Método. Passagens seriadas ex vivo de um microbioma intestinal de Drosophila sob paraquat, toxina que gera estresse oxidativo, para selecionar uma comunidade resistente (PQR). Transplante da comunidade PQR e de uma comunidade controle de volta ao intestino de moscas. Medidas de resistência à ingestão de paraquat, de espécies reativas de oxigênio no intestino, de vazamento intestinal e de longevidade. Sequenciamento de isolados para identificar a espécie responsável e as mutações associadas aos isolados que estendem a vida. Alimentação direta de moscas com acetato para testar suficiência do metabólito.
+
+Resultados. O microbioma PQR transplantado conferiu ao hospedeiro maior resistência à ingestão de paraquat, redução de espécies reativas de oxigênio no intestino e extensão da longevidade, em comparação com o microbioma controle. A espécie benéfica foi identificada como Lactiplantibacillus plantarum, e os isolados que estendem a vida carregam mutações específicas ligadas a maior produção de acetato. A alimentação direta com acetato reduziu espécies reativas de oxigênio no intestino, diminuiu o vazamento intestinal típico da idade avançada e estendeu a longevidade, reproduzindo os efeitos das bactérias PQR. Os autores apresentam o resultado como prova de princípio. O abstract não traz as magnitudes de extensão de vida nem os níveis de ROS [A COMPLETAR — percentuais de sobrevida e medidas de ROS].
+
+História do grupo. O autor sênior é Shirasu-Hiza M, com 48 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Canonical insulin-like receptor DAF-2 signaling-independent patterning and role for FoxO/DAF- 16 in early embryos, em bioRxiv, 2026; Time-restricted eating promotes sustained fat loss in Drosophila, em bioRxiv, 2026; Directed evolution of the Drosophila microbiome improves intestinal health and extends lifespan, em bioRxiv, 2026.
+
+5. Genetic diversity of Plasmodium vivax metacaspase 2 and 3 core catalytic region: a Brazilian and global landscape.
+
+Genetic diversity of Plasmodium vivax metacaspase 2 and 3 core catalytic region: a Brazilian and global landscape.. Blanco CM e colaboradores, Acta Trop, 2026.
+
+Racional. Metacaspases são cisteíno-proteases apontadas como alvos antimaláricos promissores, e um alvo de fármaco só é viável se a região catalítica for conservada nas populações naturais do parasito. A diversidade genética e a dinâmica evolutiva dessas proteases em Plasmodium permaneciam inexploradas. O estudo caracteriza diversidade global, seleção natural e estrutura populacional do núcleo catalítico C14 predito das metacaspases 2 e 3 de P. vivax, a principal espécie causadora de malária nas Américas.
+
+Método. Análise de até 568 sequências, combinando sequências novas geradas a partir de amostras da Amazônia brasileira com dados públicos do projeto MalariaGEN. Cálculo de índices de diversidade, redes de haplótipos e diferenciação populacional por FST. Análises de seleção baseadas em códon para detectar seleção purificadora ou diversificadora em sítios específicos. Predição in silico do efeito funcional das variantes não sinônimas encontradas.
+
+Resultados. Os dois loci são altamente conservados e moldados por seleção purificadora forte, com diversidade nucleotídica π abaixo de 0,0003 e ausência de mutações truncantes. As análises por códon confirmam seleção purificadora disseminada em múltiplos códons, e os preditores funcionais indicam que as raras substituições não sinônimas não alteram resíduos envolvidos na atividade proteolítica, sendo predominantemente toleradas. A geografia separa os dois genes: PvMCA2 mostra estrutura populacional marcada, puxada pelos isolados africanos (FST = 0,277), enquanto PvMCA3 é homogêneo mundialmente (FST = 0,011). Os autores concluem que ambas as proteases são candidatas terapêuticas geneticamente estáveis, conclusão que se apoia em conservação de sequência e predição, sem ensaio funcional de inibição.
+
+Conexões no acervo. Genetic diversity of saglin in Anopheles stephensi: insights from Iranian isolates for malaria transmission-blocking vaccine development, Malar J, 2026, que entrou no acervo em 15 de dezembro de 2026. Análise de genética de populações do gene saglin (receptor salivar do esporozoito) em 30 Anopheles stephensi de três regiões endêmicas do Irã: 9 haplótipos e 5 SNPs sinônimos, Tajima D e dN-dS negativos, sem seleção positiva. Comparative whole-genome analysis of Aedes aegypti field isolates from Southern India reveals global relatedness and localized genetic differentiation, Parasit Vectors, 2026, que entrou no acervo em 11 de novembro de 2026. Genomas completos de isolados de campo de Ae.
+
+História do grupo. O autor sênior é Totino PRR, com 41 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Evaluation of genetic variability and its potential impact on the antigenicity of B-cell epitopes of the Pv41 protein in Brazilian isolates of Plasmodium vivax, em Acta Trop, 2026; Genetic polymorphism in Plasmodium falciparum MSPDBL1 and MSPDBL2 and their impact on B- and T-cell immunodominant epitopes in Brazilian malaria-endemic areas, em Acta Trop, 2026; Antibody Responses to the Conserved Plasmodium falciparum Vacuolar Sorting Protein 29 in the Brazilian Amazon, em Pathogens, 2026.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Malaria cytokine-induced memory-like NK cell differentiation enhances antibody-dependent function and enables therapeutic targeting.. Dick JK e colaboradores, Cell Rep, 2026. Células NK de memória induzidas por citocinas na malária perdem Siglec-7 e SYK, ganham GRAP2 e LCK, e apresentam ADCC e IFN-γ aumentados; o bloqueio de Siglec-7 reproduz parte do fenótipo.
+
+A multiscale statistical analysis of the relationship between climate variability and dengue incidence in Mexico.. Tecuapetla-Gómez I e colaboradores, Math Biosci Eng, 2026. Análise estatística multiescala da relação entre variabilidade climática e incidência de dengue no México.
+
+An Organotypic Human Skin Model for Arbovirus Infection. Asuzano AJ e colaboradores, bioRxiv (preprint), 2026. Equivalente de pele humana organotípico em interface ar-líquido (ALI-Skin), com injeção intradérmica que mimetiza a picada: ZIKV replica várias ordens de magnitude em 5 dias, com assinatura de interferon tipo I; NITD008 reduz a replicação em 2,67 log10.
+
+Silent neuroinvasion and lethal disease: a Collaborative Cross mouse model of peripheral St. Louis encephalitis virus infection. Flores Rodriguez MA e colaboradores, bioRxiv (preprint), 2026. Modelo de camundongo Collaborative Cross de infecção periférica por vírus da encefalite de St. Louis: neuroinvasão silenciosa e doença letal.
+
+Differences in the bacterial microbiome between larvae and adults of Antarctica's only endemic insect, Belgica antarctica (Diptera: Chironomidae).. Brayley ODM e colaboradores, Front Microbiol, 2026. Compara o microbioma bacteriano de larvas e adultos de Belgica antarctica: composição distinta entre estágios, mudança ontogenética do microbioma.
+
+Genetic association between social environment, immune peptide load and growth of an intestinal tumor model in Drosophila.. Delamotte P e colaboradores, Fly (Austin), 2026. Associação genética entre ambiente social, carga de peptídeos imunes e crescimento de tumor intestinal em Drosophila.
+
+Blood-meal analysis reveals host sharing between humans and non-commensal rodents by Culex pipiens in Tanzania. De Kesel W e colaboradores, bioRxiv (preprint), 2026. Metabarcoding por Nanopore de repastos de 291 Culex pipiens s.l. de Morogoro (Tanzânia): humanos 49,4 por cento, roedores não comensais 16,9 por cento, corvos 13,9 por cento; 29,6 por cento alimentaram-se em mais de um grupo de hospedeiros; sem arbovírus patogênico humano detectado, só vírus específicos de inseto e Bagaza em aves.
+
+Referências
+
+Referências dos trabalhos citados.
+
+Immunometabolic consequences of bacterial translocation in homeostasis, autoimmunity, and cancer.. Jeevanandam A e colaboradores, Cell Metab, 2026. DOI 10.1016/j.cmet.2026.11.017.
+
+Metabolic, epigenetic, and redox reprogramming of circulating Ly6C monocyte subsets in diabetic mice.. Sun L e colaboradores, Redox Biol, 2026. DOI 10.1016/j.redox.2026.104522.
+
+Characterization of exopolyphosphatase and vacuolar transporter chaperone 4 in the asexual and sexual blood stages of Plasmodium falciparum malaria parasites.. Nwankwo I e colaboradores, PLoS One, 2026. DOI 10.1371/journal.pone.0364455.
+
+Directed evolution of the Drosophila microbiome improves intestinal health and extends life span.. Ulgherait M e colaboradores, PLoS Biol, 2026. DOI 10.1371/journal.pbio.3004162.
+
+Genetic diversity of Plasmodium vivax metacaspase 2 and 3 core catalytic region: a Brazilian and global landscape.. Blanco CM e colaboradores, Acta Trop, 2026. DOI 10.1016/j.actatropica.2026.108450.
+
+Malaria cytokine-induced memory-like NK cell differentiation enhances antibody-dependent function and enables therapeutic targeting.. Dick JK e colaboradores, Cell Rep, 2026. DOI 10.1016/j.celrep.2026.118490.
+
+A multiscale statistical analysis of the relationship between climate variability and dengue incidence in Mexico.. Tecuapetla-Gómez I e colaboradores, Math Biosci Eng, 2026. DOI 10.3934/mbe.2026118.
+
+An Organotypic Human Skin Model for Arbovirus Infection. Asuzano AJ e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.16.774479.
+
+Silent neuroinvasion and lethal disease: a Collaborative Cross mouse model of peripheral St. Louis encephalitis virus infection. Flores Rodriguez MA e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.16.774539.
+
+Differences in the bacterial microbiome between larvae and adults of Antarctica's only endemic insect, Belgica antarctica (Diptera: Chironomidae).. Brayley ODM e colaboradores, Front Microbiol, 2026. DOI 10.3389/fmicb.2026.1936441.
+
+Genetic association between social environment, immune peptide load and growth of an intestinal tumor model in Drosophila.. Delamotte P e colaboradores, Fly (Austin), 2026. DOI 10.1080/19336934.2026.2770959.
+
+Blood-meal analysis reveals host sharing between humans and non-commensal rodents by Culex pipiens in Tanzania. De Kesel W e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.11.10.765634.
+
