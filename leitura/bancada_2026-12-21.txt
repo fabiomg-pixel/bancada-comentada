@@ -1,0 +1,206 @@
+Bancada Comentada — 21 de dezembro de 2026
+
+1. Insulin-like peptide secretion is mediated by peroxisome-Golgi interplay
+
+Insulin-like peptide secretion is mediated by peroxisome-Golgi interplay. Kucharowski N e colaboradores, Science advances, 2026.
+
+Racional. Peroxissomos metabolizam lipídios e formam sítios de contato com outras organelas, e o comprometimento desse metabolismo foi associado a apoptose de células beta e a falha de secreção de insulina a partir de vesículas densas derivadas do Golgi. Em Drosophila, três peptídeos semelhantes à insulina são secretados como neuropeptídeos por células produtoras de insulina no cérebro. A lacuna tratada é mecanística: como o peroxissomo contribui para essa secreção. A hipótese é que a interação peroxissomo-Golgi condiciona a maturação das vesículas secretoras.
+
+Método. Os autores usaram células produtoras de insulina de Drosophila melanogaster para demonstrar interação entre peroxissomos e aparelho de Golgi. A secreção do peptídeo semelhante à insulina 2 foi avaliada em mutantes sem o fator de montagem peroxissomal Pex19. A composição lipídica foi medida após perda de peroxissomos metabolicamente funcionais, com foco em esfingolipídios e fosfoinositídeos. O desenho separou fatores de montagem de membrana peroxissomal de fatores de importação de matriz, estratégia que dissocia a função estrutural da função metabólica da organela.
+
+Resultados. A secreção do peptídeo semelhante à insulina 2 ficou comprometida em mutantes Pex19. A perda de peroxissomos funcionais levou à incorporação de ácidos graxos de cadeia mais longa em esfingolipídios e fosfoinositídeos, com alteração das membranas das vesículas densas, sem comprometer diretamente a secreção do peptídeo. Os fatores de montagem de membrana peroxissomal, e não os de importação de matriz, foram os requeridos para secreção eficiente. Os autores propõem que Pex19 interage com proteínas de membrana do Golgi e molda a composição de fosfoinositídeos necessária à maturação vesicular.
+
+Conexões no acervo. A nanoscale atlas of extracellular vesicles and particles in Drosophila olfactory sensilla, bioRxiv (preprint), 2026, que entrou no acervo em 12 de novembro de 2026. Atlas de partículas extracelulares e vesículas em 352 sensilos olfativos da antena de Drosophila (cerca de 70 por cento do total) por SBF-SEM após criofixação; mais de 7.800 partículas segmentadas separam populações por morfologia, tamanho, densidade eletrônica e classe de sensilo.
+
+História do grupo. O autor sênior é Bülow MH, com 24 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Drosophila CerS homeodomain sites differentially alter insulin resistance, em BMC Biol, 2026; Sample preparation of Drosophila melanogaster larvae for MALDI imaging, em Anal Bioanal Chem, 2026; Smooth muscle cell spheroids as 3D model of phenotypic plasticity and matrix deposition revealed by 2D-3D proteomics, em Sci Rep, 2026.
+
+2. A Monoclonal Antibody Against the Plasmodium vivax Circumsporozoite Protein Repeat Domain Confers Sterile Protection in a Murine Malaria Model
+
+A Monoclonal Antibody Against the Plasmodium vivax Circumsporozoite Protein Repeat Domain Confers Sterile Protection in a Murine Malaria Model. Clark HH e colaboradores, The Journal of infectious diseases, 2026.
+
+Racional. As únicas vacinas antimaláricas aprovadas pela Organização Mundial da Saúde são baseadas na proteína circumsporozoíta de Plasmodium falciparum, e anticorpos monoclonais humanos contra essa proteína avançam como profiláticos de ação rápida. A ausência de cultura contínua in vitro de Plasmodium vivax restringiu o desenvolvimento de candidatos contra essa espécie. A lacuna tratada é a falta de monoclonais protetores contra a circumsporozoíta de P. vivax. O estudo buscou ampliar o repertório de anticorpos anti-PvCSP e identificar candidatos protetores.
+
+Método. Os autores geraram uma nova linhagem de parasito transgênico repórter e a usaram junto a parasitos transgênicos previamente publicados para avaliar a eficácia de monoclonais murinos novos contra PvCSP. A especificidade dos anticorpos foi determinada por domínio, separando os dirigidos à região de repetição central dos demais. Os ensaios in vitro empregaram esporozoítos de P. vivax. Os ensaios in vivo usaram dois parasitos transgênicos e duas linhagens de camundongo, desenho que controla dependência de fundo genético do hospedeiro.
+
+Resultados. A triagem identificou um monoclonal com alta eficácia tanto in vitro quanto in vivo. O anticorpo protetor tem como alvo a região de repetição central de PvCSP. A proteção descrita pelos autores é estéril no modelo murino. O resumo não traz títulos, doses protetoras nem percentuais de proteção por grupo [A COMPLETAR — dose, número de animais por grupo e percentual de proteção].
+
+Conexões no acervo. mRNA delivery of Plasmodium vivax circumsporozoite protein fused to HBsAg virus-like particles elicits protective immunity in a malaria mouse model, NPJ vaccines, 2026, que entrou no acervo em 1 de dezembro de 2026. mRNA que codifica PvCSP fundida a HBsAg forma VLPs e protege camundongos contra esporozoítos P. Temporal and form-dependent dynamics of culturable midgut bacteria in Anopheles stephensi during Plasmodium berghei infection, Malaria journal, 2026, que entrou no acervo em 21 de dezembro de 2026. Em Anopheles stephensi alimentados em camundongos com P.
+
+História do grupo. O autor sênior é Yadava A, com 45 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2024 e 2025: mRNA-LNP vaccine encoding the Plasmodium vivax circumsporozoite protein is highly immunogenic and confers protection in mice, em Mol Ther Nucleic Acids, 2025; Low-Dose Clozapine in Schizophrenia With Aggression After a Single Failed Antipsychotic Trial, em Prim Care Companion CNS Disord, 2025; Early onset of aridity in the past millennium: Insights from vegetation dynamics and climate change in the alpine, cold-desert region of Trans Himalaya, India, em PLoS One, 2024.
+
+3. Streamlining large-scale high-resolution electron tomography with VolWeaver
+
+Streamlining large-scale high-resolution electron tomography with VolWeaver. Bregy I e colaboradores, Journal of microscopy, 2026.
+
+Racional. Estudos in situ por microscopia eletrônica enfrentam um compromisso entre resolução estrutural e preservação de contexto celular. A tomografia crioeletrônica entrega detalhe quase molecular em campos de visão pequenos, e as abordagens de microscopia eletrônica de volume capturam volumes celulares grandes em resolução menor. A lacuna tratada é a ligação entre informação nanométrica e arquitetura celular ampla. Os autores propõem um fluxo que preserva as duas escalas no mesmo conjunto de dados.
+
+Método. Os autores otimizaram um fluxo de tomografia eletrônica de transmissão para parasitos da malária embebidos em resina. O protocolo cobre preparo de amostra, aquisição de tomogramas e reconstrução, com visualização de regiões de interesse em resolução nanométrica mantendo vários micrômetros de contexto celular ao redor. O VolWeaver é apresentado como arcabouço de processamento que integra conjuntos tomográficos de alta resolução a reconstruções de volume por secção seriada. O resumo não informa espessura de secção, dose eletrônica nem resolução alcançada em números [A COMPLETAR — parâmetros de aquisição e resolução medida].
+
+Resultados. O fluxo permite visualizar regiões alvo em resolução nanométrica com contexto celular de vários micrômetros preservado. O VolWeaver integra os tomogramas de alta resolução às reconstruções de volume de secção seriada, permitindo interpretar estruturas ultraestruturais dentro do ambiente celular mais amplo. As palavras-chave indicam aplicação a mitocôndria de Plasmodium falciparum. Os autores apresentam o trabalho como pipeline de melhores práticas, sem comparação quantitativa com fluxos alternativos.
+
+Conexões no acervo. Development and application of a high-resolution melting assay for rapid detection of Plasmodium falciparum Kelch 13 mutations associated with artemisinin partial resistance, The Journal of international medical research, 2026, que entrou no acervo em 21 de dezembro de 2026. Estudo voltado à caracterização mecanística e funcional abordada em «Development and application of a high-resolution melting assay for rapid detection of Plasmodium falciparum Kelch 13 mutations associated with artemisinin partial resistance», no contexto de Biologia Celular de Plasmodium & Bloqueio de Transmissão. Subnational impact of RTS,S and R21 malaria vaccination in Benin: An age-structured transmission modeling study, Infectious Disease Modelling, 2026, que entrou no acervo em 21 de dezembro de 2026. Estudo voltado à caracterização mecanística e funcional abordada em «Subnational impact of RTS,S and R21 malaria vaccination in Benin: An age-structured transmission modeling study», no contexto de Biologia Celular de Plasmodium & Bloqueio de Transmissão.
+
+História do grupo. O autor sênior é van Niftrik L, com 68 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2026 e 2027: Identification and genomic characterization of the nitrifiers in a full-scale municipal wastewater treatment plant with efficient, year-round nitrogen removal, em Water Res, 2027; Epithelial responses to pneumococcal capsules drive leukocyte activation and functionality in a serotype-specific manner, em Microbiol Spectr, 2026; Purification, identification, and characterization of a bacterioferritin from the anammox bacterium Kuenenia stuttgartiensis, em Microbiol Spectr, 2026.
+
+4. Malaria vaccine candidates Pfs230 and Pfs48/45 have distinct sex-specific functions
+
+Malaria vaccine candidates Pfs230 and Pfs48/45 have distinct sex-specific functions. Bekkering e colaboradores, bioRxiv (preprint), 2026.
+
+Racional. Pfs230 e Pfs48/45 são candidatos vacinais de bloqueio de transmissão de Plasmodium falciparum, dirigidos a estágios sexuados do parasito. A relação funcional entre as duas proteínas e a contribuição de cada uma para fertilidade masculina e feminina não estava resolvida. A lacuna tratada é mecanística: que etapa da reprodução do parasito cada proteína sustenta. A hipótese é que as duas proteínas têm funções específicas de sexo, apesar de formarem complexo na membrana.
+
+Método. O trabalho é preprint e a descrição disponível é a do resumo depositado. Os autores construíram linhagens de P. falciparum com nocaute e com truncamento de pfs230 e de pfs48/45. As leituras incluíram contagem de centros de exflagelação, ensaios de alimentação de mosquitos com contagem de oocistos em Anopheles stephensi, e cruzamentos entre linhagens para atribuir o defeito ao gameta masculino ou feminino. O desenho de cruzamento é o controle que separa fertilidade masculina de fertilidade feminina.
+
+Resultados. Pfs48/45 é necessária para reter Pfs230 na membrana plasmática. A perda de pfs230 quase aboliu a formação de centros de exflagelação e reduziu em cerca de 90 por cento a intensidade de oocistos em An. stephensi. A perda de pfs48/45 reduziu a intensidade de oocistos em mais de 99 por cento. Nos cruzamentos, a infectividade do nocaute de pfs230 foi restaurada por machos sadios e a do nocaute de pfs48/45 por fêmeas sadias, atribuindo a Pfs230 um papel na fertilidade masculina e a Pfs48/45 na feminina.
+
+Conexões no acervo. Optimising experimental human-to-mosquito transmission of Plasmodium vivax to assess interventions: a single-centre, open-label, controlled human malaria infection study in the Netherlands, Lancet Microbe, 2026, que entrou no acervo em 11 de dezembro de 2026. Em 12 voluntários inoculados com o clone PvW1 de P. Plasmodium CAMSAP-like Protein Is Critical for Male Gametogenesis, ACS infectious diseases, 2026, que entrou no acervo em 16 de dezembro de 2026. Em P.
+
+História do grupo. O autor sênior é M. M., com 401 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2027: Multimodal depression and anxiety severity prediction using convolutional Kepler ResNeXt and lightweight equilibrium BLSTM explainable AI, em Psychiatry Res Neuroimaging, 2027; Detection of Efflux mediated drug resistance in clinical isolates of Acinetobacter baumannii in a tertiary care hospital, em Diagn Microbiol Infect Dis, 2027; A modified SDS-LiCl method for high quality RNA isolation from mucilage rich okra tissues and downstream virus detection, em J Virol Methods, 2027.
+
+5. Temporal and form-dependent dynamics of culturable midgut bacteria in Anopheles stephensi during Plasmodium berghei infection
+
+Temporal and form-dependent dynamics of culturable midgut bacteria in Anopheles stephensi during Plasmodium berghei infection. Maleki-Ravasan N e colaboradores, Malaria journal, 2026.
+
+Racional. A microbiota intestinal de Anopheles modula a competência vetorial para Plasmodium por ativação imune, competição metabólica e produção de metabólitos antimicrobianos. Anopheles stephensi, vetor importante na Ásia e ameaça emergente na África, compreende formas biológicas distintas com capacidades de transmissão divergentes. A lacuna tratada é a dinâmica das bactérias cultiváveis do intestino médio em resposta à infecção, particularmente nas formas mysorensis e intermediária. A hipótese é que a infecção reorganiza a comunidade cultivável ao longo do tempo.
+
+Método. Os autores acompanharam bactérias aeróbias cultiváveis do intestino médio de An. stephensi de Chabahar (forma mysorensis) e de Bandar Abbas (forma intermediária) por 20 dias, cobrindo três ciclos gonotróficos. Os mosquitos foram alimentados em camundongos infectados com Plasmodium berghei ou em camundongos não infectados. Os intestinos médios foram dissecados diariamente, com n igual a 5 por dia por grupo. Os isolados bacterianos foram identificados por sequenciamento do gene 16S rRNA e analisados quanto a recuperação relativa, diversidade e associação com infecção.
+
+Resultados. Entre 298 isolados, foram identificadas 17 espécies bacterianas, dominadas por Proteus mirabilis (44,3 por cento), Serratia marcescens (27,2 por cento) e Providencia vermicola (13,8 por cento). P. mirabilis e P. vermicola foram significativamente enriquecidas em mosquitos infectados, e S. marcescens, bactéria antiplasmodial produtora de prodigiosina, apareceu em abundância menor nos infectados. Os mosquitos infectados exibiram diversidade reduzida na fração cultivável (índice de Shannon). A competência divergiu entre as formas: 77 por cento dos mosquitos mysorensis desenvolveram esporozoítos em glândula salivar contra 20 por cento dos intermediários, com as maiores mudanças microbianas nos primeiros 10 dias após infecção, período que coincide com invasão por oocineto e formação de oocisto.
+
+Conexões no acervo. Limitation of pantothenate bioavailability inby second-generation pantazines enhances restriction ofdevelopment, Sci Rep, 2026, que entrou no acervo em 13 de novembro de 2026. Duas pantazinas de segunda geração (PZ-3022, PZ-3883) reduzem o pantotenato no mosquito, não afetam o crescimento do parasito in vitro e diminuem o número de oocistos no intestino médio e de esporozoítos na glândula salivar de duas espécies de Plasmodium. Optimising experimental human-to-mosquito transmission of Plasmodium vivax to assess interventions: a single-centre, open-label, controlled human malaria infection study in the Netherlands, Lancet Microbe, 2026, que entrou no acervo em 11 de dezembro de 2026. Em 12 voluntários inoculados com o clone PvW1 de P.
+
+História do grupo. O autor sênior é Ahmadvand R, com 13 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2024 e 2025: Neuromorphic robust framework for integrated estimation and control in dynamical systems using spiking neural networks, em Sci Rep, 2025; Selenium nanoparticles conferred drought tolerance in tomato plants by altering the transcription pattern of microRNA-172 (miR-172), bZIP, and CRTISO genes, upregulating the antioxidant system, and stimulating secondary metabolism, em Protoplasma, 2024; Corrigendum: CRISPR/Cas StNRL1 gene knockout increases resistance to late blight and susceptibility to early blight in potato, em Front Plant Sci, 2024.
+
+6. Diversity in the Strength and Timing of the Dengue Response to the El Niño-Southern Oscillation Across the Indonesian Archipelago
+
+Diversity in the Strength and Timing of the Dengue Response to the El Niño-Southern Oscillation Across the Indonesian Archipelago. Karnauskas KB e colaboradores, GeoHealth, 2026.
+
+Racional. A dengue, transmitida principalmente por Aedes aegypti, responde a mudanças de temperatura e precipitação, e essas variáveis são moduladas pelo El Niño-Oscilação Sul (ENSO). A Indonésia, com 288 milhões de habitantes distribuídos por mais de 13 por cento da circunferência terrestre, oferece um gradiente geográfico amplo para testar essa resposta. A lacuna tratada é a variação espacial na força e no tempo da resposta ao ENSO dentro de um mesmo país. A hipótese é que não há um único modelo de previsão aplicável a todo o arquipélago.
+
+Método. Os autores usaram dados de vigilância de dengue e dados climáticos cobrindo 18 anos (2007-2024). As anomalias mensais de casos foram calculadas por média de ilha e correlacionadas com índices de ENSO em diferentes defasagens. A decomposição separou duas etapas: do ENSO às anomalias locais de temperatura e precipitação, e dessas anomalias aos casos. A projeção para 2026-2027 combinou regressões por ilha com o conjunto de previsões de ENSO de meados de 2026.
+
+Resultados. As correlações de pico entre ENSO e anomalia de casos variaram de 0,50 (Sumatra) a 0,75 (Bornéu), com defasagens de quase zero (Bornéu) a 5 meses (Java). A relação entre temperatura e casos respondeu pela maior parte da variabilidade na força, e a relação entre precipitação e casos pela maior parte da variabilidade no tempo. A projeção indica elevação de casos nas quatro ilhas principais, com cerca de 48.000 casos excedentes, aproximadamente 61 por cento acima do normal, entre julho de 2026 e março de 2027. A incerteza é dominada pela relação clima-doença, e não pela dispersão da previsão de ENSO.
+
+Conexões no acervo. Increasing dengue outbreaks in temperate Brazil are associated with Aedes aegypti invasion and infestation levels, Nat Commun, 2026, que entrou no acervo em 25 de novembro de 2026. Integra dados entomológicos, epidemiológicos e ambientais de 2015 a 2023 no Rio Grande do Sul com 665 novos genomas de DENV: Aedes aegypti se expandiu pelos municípios, quase metade superou 20 casos/100 mil hab. Detection of dengue virus in Aedes albopictus following imported dengue cases and absence of detections after vector control, Ticino Canton, Switzerland, August to September 2026, Euro surveillance : bulletin Europeen sur les maladies transmissibles = European communicable disease bulletin, 2026, que entrou no acervo em 20 de novembro de 2026. Detecção de DENV em Ae.
+
+História do grupo. O autor sênior é Shioda K, com 205 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2026 e 2027: Temporal changes in immunization information systems across U.S. states and jurisdictions, 2000-2024, em Vaccine, 2027; Impact of hand hygiene on the detection of multidrug-resistant organisms and other pathogens of epidemiologic significance after implementation of an automated hand hygiene monitoring system, em Infect Control Hosp Epidemiol, 2026; A Novel Transmission Model-based Method to Evaluate Population Attribution Methods for Norovirus and Rotavirus Diarrhea, em Epidemiology, 2026.
+
+7. Midgut lyophilization affects Vip3Aa but not Cry1Ac binding to midgut brush border membrane vesicles
+
+Midgut lyophilization affects Vip3Aa but not Cry1Ac binding to midgut brush border membrane vesicles. Abdelgaffar H e colaboradores, Journal of invertebrate pathology, 2026.
+
+Racional. Estudos de ligação com proteínas inseticidas Cry de Bacillus thuringiensis usam vesículas de borda em escova preparadas de intestino médio fresco ou congelado. A liofilização do intestino larval traz vantagens logísticas, sobretudo em remessas internacionais em que o transporte em gelo seco é difícil e ciclos repetidos de congelamento e descongelamento comprometem a amostra. A lacuna tratada é se a liofilização preserva as características de ligação de outras proteínas inseticidas além das Cry. A hipótese testada é que o efeito do método de preservação depende da toxina e da espécie.
+
+Método. Os autores avaliaram a ligação de Cry1Ac e de Vip3Aa em vesículas de borda em escova preparadas de intestino médio de Spodoptera frugiperda e de Helicoverpa zea. As vesículas foram obtidas de intestinos liofilizados e de intestinos congelados, em comparação direta. Os ensaios usaram proteínas marcadas com Alexa Fluor em competição homóloga. As leituras incluíram o componente de ligação não deslocável e os valores aparentes de concentração inibitória média.
+
+Resultados. Cry1Ac marcado exibiu competição homóloga comparável entre vesículas de intestino liofilizado e de intestino congelado nas duas espécies. A ligação de Vip3Aa diferiu conforme o método de preservação em S. frugiperda, com vesículas de intestino liofilizado exibindo componente não deslocável significativamente maior. H. zea mostrou aumento semelhante de ligação residual com liofilização, sem significância estatística e com assíntota inferior estimada com menor precisão. Os valores aparentes de concentração inibitória média de Vip3Aa não foram afetados pelo método de preservação em nenhuma das espécies.
+
+Conexões no acervo. Low survival on Cry1Ab + Vip3Aa corn, fitness costs and Vip3Aa binding in Helicoverpa zea strains resistant to Cry1Ac, Vip3Aa or both, Pest management science, 2026, que entrou no acervo em 1 de dezembro de 2026. Helicoverpa zea resistente a Cry1Ac, Vip3Aa ou ambos: sobrevivência de 0,8 por cento em milho Cry1Ab+Vip3Aa (0 por cento nas linhagens resistentes a uma só), custo de aptidão e ligação de Vip3Aa a vesículas de membrana do intestino médio preservada. Chlorantraniliprole-loaded mesoporous silica nanoparticles enhance insecticidal activity against Spodoptera frugiperda via disruption of cuticle barrier and modulation of midgut metabolism, Pest Manag Sci, 2026, que entrou no acervo em 9 de dezembro de 2026. Nanopartículas de sílica mesoporosa carregadas com clorantraniliprole elevam a toxicidade em Spodoptera frugiperda (coeficientes sinérgicos 2,21 e 2,32), reduzem proteína cuticular, quitinase e enzimas digestivas do intestino médio; RNAi de SfPCP36 e SfCYP9E2 aumenta a suscetibilidade.
+
+História do grupo. O autor sênior é Jurat-Fuentes JL, com 117 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: New tools for an old pest: HiPlex targeted sequencing for Bt corn resistance screening in Ostrinia nubilalis (Lepidoptera: Crambidae) from Canada, em J Econ Entomol, 2026; Pyramiding of cry genes in high-dose transgenic eucalyptus provides control of Thyrinteina arnobia (Lepidoptera: Geometridae) and reduces the risk of resistance, em GM Crops Food, 2026; Low survival on Cry1Ab + Vip3Aa corn, fitness costs and Vip3Aa binding in Helicoverpa zea strains resistant to Cry1Ac, Vip3Aa or both, em Pest Manag Sci, 2026.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Investigating Wolbachia Infection Across Aedes caspius, Culex pipiens, Anopheles sacharovi, and Aedes zammitii in Türkiye. Bursali F e colaboradores, Ecology and evolution, 2026. 350 mosquitos de campo do Egeu (Aedes caspius, Ae. zammitii, Anopheles sacharovi, Culex pipiens): 22,3 por cento positivos para 16S rRNA e 10,6 por cento para wsp; Ae. caspius 41,9 por cento, Cx. pipiens 31,6 por cento, An. sacharovi 4,2 por cento.
+
+Cellular Reservoirs of Trained Immunity: From Myeloid and Lymphoid Cells to Endothelial and Epithelial Barriers. Ruelas-Ruiz LC e colaboradores, Journal of infection in developing countries, 2026. Revisão dos reservatórios celulares da imunidade treinada: ILCs, NK, monócitos, macrófagos, neutrófilos, células dendríticas, células-tronco hematopoiéticas e barreiras endotelial e epitelial, por mecanismos epigenéticos, metabólicos e transcricionais.
+
+Trained Immunity in Health and Diseases. Olowu BI e colaboradores, MedComm, 2026. Revisão que discute quando assinaturas imunometabólicas e epigenéticas são imunidade treinada de fato e quando são reprogramação semelhante, tolerância ou inflamação persistente, integrando contextos protetores e patológicos (PRR, rewiring metabólico, cromatina, progenitores hematopoiéticos).
+
+ACOD1/Itaconate Immunometabolism: A Critical Factor With Emerging Impact on Human Health, Diseases, and Treatment. Yang W e colaboradores, MedComm, 2026. Revisão sobre ACOD1 (IRG1) e itaconato como regulador imunometabólico (inibição de succinato desidrogenase, Nrf2, ROS, inflamassoma, modificação eletrofílica de proteínas), com efeitos bidirecionais e dependentes de contexto.
+
+A single spliced catalytic domain residue regulates mucin-type O-glycosyltransferase activity in salivary gland function. Kumar P e colaboradores, Communications biology, 2026. Em glândula salivar de Drosophila, a perda de pgant5 gera grânulos de secreção irregulares, altera o empacotamento de mucina e a secreção; só a isoforma pgant5A, mais expressa na glândula, resgata parcialmente o fenótipo. Um único resíduo no bolso de substrato aumenta atividade e especificidade in vitro por mucinas da glândula.
+
+Cell Line-dependent Recovery and Maintenance of a CPER-derived DENV-2-HiBiT Reporter Virus Following a Co-culture and Serial Passages. Ermawati DE e colaboradores, The Kobe journal of medical sciences, 2026. DENV-2 repórter com HiBiT no C-terminal de NS1, montado por CPER, foi recuperado após co-cultura de HEK293T transfectadas com Huh-7.5 ou C6/36: Huh-7.5 deu recuperação inicial mais eficiente; em passagens seriadas, C6/36 rendeu títulos infecciosos, RNA e luciferase maiores e mais sustentados. O HiBiT foi retido até o passe 4 com cinética igual à do vírus parental.
+
+Role of MRI in cerebral malaria: a scoping review protocol. Wasti SA e colaboradores, BMJ public health, 2026. Protocolo de revisão de escopo (JBI, PRISMA-ScR) que mapeará o uso de ressonância magnética na malária cerebral, em cinco bases e pacientes de qualquer idade (difusão, suscetibilidade, perfusão, espectroscopia). Sem resultados ainda.
+
+The distribution and abundance of African vectors of malaria. Ryan e colaboradores, bioRxiv (preprint), 2026. Modelo bayesiano com três verossimilhanças (contagem, presença-ausência, presença apenas), que corrige viés de coleta, estima abundância esperada em captura em isca humana, probabilidade de ocorrência e incerteza para 18 espécies de Anopheles da África; mapas disponíveis para baixar. Preprint.
+
+Susceptibility and disease progression in Calomys callosus: a robust rodent model for investigating malaria-related anemia. Mendes LS e colaboradores, Laboratory animal research, 2026. Calomys callosus infectado com P. berghei ANKA: 1 vezes 107 hemácias parasitadas dá maior parasitemia, sinais clínicos e achados histológicos, com anemia (neutrofilia, trombocitopenia, anisocitose, menor hematócrito e sobrevida).
+
+Machine Learning Algorithms for the Prediction of Dengue Epidemics in Martinique: Prediction Model Study. Flobinus S e colaboradores, JMIR public health and surveillance, 2026. Predição de epidemias de dengue na Martinica com SVM, random forest, redes neurais, ARIMAX e ARIMA sobre dados heterogêneos, para reduzir o atraso de semanas entre o aumento de casos e a declaração da fase epidêmica.
+
+Climate-Change-Driven Shifts in the Population Dynamics of the Invasive Tiger Mosquito (Aedes albopictus) in the Alps. Blaha M e colaboradores, Global change biology, 2026. Modelo de aprendizado de máquina de população de Aedes albopictus, treinado em dados entomológicos de vigilância e em clima (observações e simulações regionais), projeta distribuição e sazonalidade nos Alpes para 2036–2055 e 2066–2085.
+
+Transfluthrin Resistance as Risk for Mosquitoborne Disease Control using Spatial Emanators. Kokkas E e colaboradores, Emerging infectious diseases, 2026. Resistência a piretroides de contato (mutações de alvo e P450) confere resistência à transflutrina; mosquitos resistentes mostram menor ativação de voo e menor inibição da alimentação, correlacionadas à intensidade da resistência, o que indica risco de falha dos emanadores espaciais.
+
+Influence of Pre-Feeding Starvation Duration on the Blood-Feeding Success of Anopheles cracens Under Laboratory Conditions. Ahmad Zaki AHB e colaboradores, Journal of arthropod-borne diseases, 2026. Fêmeas de Anopheles cracens (vetor de P. knowlesi) em jejum de 6 a 16 h antes do repasto (25 fêmeas por grupo, três repetições): a taxa de alimentação cresce com o jejum, até 68 por cento em 16 h, sem diferença significativa entre grupos por alta variabilidade.
+
+Connectomic and Functional Neural Circuits of Wide-Field TH2 Amacrine Cells in the Mouse Retina. Wang W e colaboradores, eNeuro, 2026. Conectoma de uma célula amácrina TH2 reconstruído no volume SBF-EM público Eyewire II e pareado a patch-clamp: entrada dominada por bipolares T4 OFF e T5t ON, saídas em bipolares, amácrinas e ganglionares, com conexões frequentemente bidirecionais com bipolares individuais.
+
+A pilot in vivo study to investigate the biodistribution of a contrast agent in the Periplaneta americana cockroach using magnetic resonance imaging (MRI). Galloux M e colaboradores, Journal of insect physiology, 2026. Protocolo de RM 3D fast spin echo em barata Periplaneta americana viva, com contraste de gadolínio ingerido: a água melhora só o trato digestivo, o contraste delineia vaso dorsal e gânglios e mostra o transporte ao longo do trato digestivo. Estudo-piloto.
+
+SpaceExpress enables differential spatial transcriptomics with natural coordinate systems. Kim Y e colaboradores, Proceedings of the National Academy of Sciences of the United States of America, 2026. Ferramenta estatística de expressão espacial diferencial entre fenótipos: rede neural embute várias amostras em espaço latente comum e regressão por splines testa mudança de padrão espacial por gene, com controle de falsas descobertas; demonstrada em dados sintéticos e reais de abelhas e camundongos.
+
+Integrated proteomics and PTM analysis reveal early molecular connectivity alterations in congenital Zika syndrome mice models. Sosa-Acosta P e colaboradores, Molecular & cellular proteomics : MCP, 2026. Proteômica e PTMômica em modelos murinos de síndrome congênita do Zika, leve e grave: alterações de dinâmica de microtúbulos nos dois, tubulina diretamente modulada nos graves, alterações em organização de sinapse química e, no leve, menor comprimento e ramificação dendrítica.
+
+Integrative transcriptomic and microRNA analysis of a conserved host ER stress module in Zika and dengue virus infection. Dutta e colaboradores, bioRxiv (preprint), 2026. Reanálise de scRNA-seq e três séries bulk (40 bibliotecas, seis contrastes): em progenitores neurais ZIKV e DENV compartilham 856 genes diferencialmente expressos com 95,56 por cento de concordância direcional; oito genes co-ativados de proteostase do retículo; 17 miRNAs comuns. Ligação a RNA viral e efeito de fármacos não validados. Preprint.
+
+Nucleotide deletions in dengue virus 3' untranslated region compromises protein translation of live attenuated dengue vaccine strains. Kumar K e colaboradores, NPJ vaccines, 2026. No DENV-3 da vacina TV003, a deleção Δ30/31 na 3'UTR reduz a ligação de EIF3D e EIF3K e a tradução do genoma viral; a Δ30 isolada não.
+
+Genome-wide identification and evolutionary analysis of aminopeptidase N genes in lepidoptera with expression profiles in Plutella xylostella and Helicoverpa armigera. Meng F e colaboradores, Pest management science, 2026. 162 genes de aminopeptidase N em 12 lepidópteros, em 13 subfamílias: 66,7 por cento GPI-ancoradas, 14,8 por cento transmembrana, 18,5 por cento atípicas; expansão do clado APN1-9 por duplicação em tandem e seleção positiva em APN7 e APN9. O clado APN1-9 é enriquecido no intestino médio em Plutella xylostella e Helicoverpa armigera; os demais têm expressão mais ampla.
+
+Também entraram hoje
+
+Mais 3 trabalhos entraram na edição sem espaço nesta leitura. Estão na revista, por título: MXRA8 Enables Chikungunya Virus Entry through Unconventional Endocytosis; An Insect Symbiotic Virus Sabotages the Cross-Kingdom Infection of a Plant Arbovirus; First evidence for Umatilla virus circulation in the Netherlands.
+
+Referências
+
+Referências dos trabalhos citados.
+
+Insulin-like peptide secretion is mediated by peroxisome-Golgi interplay. Kucharowski N e colaboradores, Science advances, 2026. DOI 10.1126/sciadv.aeh5044.
+
+A Monoclonal Antibody Against the Plasmodium vivax Circumsporozoite Protein Repeat Domain Confers Sterile Protection in a Murine Malaria Model. Clark HH e colaboradores, The Journal of infectious diseases, 2026. DOI 10.1093/infdis/jiag537.
+
+Streamlining large-scale high-resolution electron tomography with VolWeaver. Bregy I e colaboradores, Journal of microscopy, 2026. DOI 10.1111/jmi.70223.
+
+Malaria vaccine candidates Pfs230 and Pfs48/45 have distinct sex-specific functions. Bekkering e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.18.775132.
+
+Temporal and form-dependent dynamics of culturable midgut bacteria in Anopheles stephensi during Plasmodium berghei infection. Maleki-Ravasan N e colaboradores, Malaria journal, 2026. DOI 10.1186/s12936-026-06178-3.
+
+Diversity in the Strength and Timing of the Dengue Response to the El Niño-Southern Oscillation Across the Indonesian Archipelago. Karnauskas KB e colaboradores, GeoHealth, 2026. DOI 10.1029/2026GH002136.
+
+Midgut lyophilization affects Vip3Aa but not Cry1Ac binding to midgut brush border membrane vesicles. Abdelgaffar H e colaboradores, Journal of invertebrate pathology, 2026. DOI 10.1016/j.jip.2026.108824.
+
+Investigating Wolbachia Infection Across Aedes caspius, Culex pipiens, Anopheles sacharovi, and Aedes zammitii in Türkiye. Bursali F e colaboradores, Ecology and evolution, 2026. DOI 10.1002/ece3.74893.
+
+Cellular Reservoirs of Trained Immunity: From Myeloid and Lymphoid Cells to Endothelial and Epithelial Barriers. Ruelas-Ruiz LC e colaboradores, Journal of infection in developing countries, 2026. DOI 10.3855/jidc.22238.
+
+Trained Immunity in Health and Diseases. Olowu BI e colaboradores, MedComm, 2026. DOI 10.1002/mco2.71205.
+
+ACOD1/Itaconate Immunometabolism: A Critical Factor With Emerging Impact on Human Health, Diseases, and Treatment. Yang W e colaboradores, MedComm, 2026. DOI 10.1002/mco2.71176.
+
+A single spliced catalytic domain residue regulates mucin-type O-glycosyltransferase activity in salivary gland function. Kumar P e colaboradores, Communications biology, 2026. DOI 10.1038/s42003-026-10918-1.
+
+Cell Line-dependent Recovery and Maintenance of a CPER-derived DENV-2-HiBiT Reporter Virus Following a Co-culture and Serial Passages. Ermawati DE e colaboradores, The Kobe journal of medical sciences, 2026. DOI 10.24546/0100506350.
+
+Role of MRI in cerebral malaria: a scoping review protocol. Wasti SA e colaboradores, BMJ public health, 2026. DOI 10.1136/bmjph-2026-006643.
+
+The distribution and abundance of African vectors of malaria. Ryan e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.17.774761.
+
+Susceptibility and disease progression in Calomys callosus: a robust rodent model for investigating malaria-related anemia. Mendes LS e colaboradores, Laboratory animal research, 2026. DOI 10.1186/s42826-026-00303-8.
+
+Machine Learning Algorithms for the Prediction of Dengue Epidemics in Martinique: Prediction Model Study. Flobinus S e colaboradores, JMIR public health and surveillance, 2026. DOI 10.2196/99618.
+
+Climate-Change-Driven Shifts in the Population Dynamics of the Invasive Tiger Mosquito (Aedes albopictus) in the Alps. Blaha M e colaboradores, Global change biology, 2026. DOI 10.1111/gcb.71233.
+
+Transfluthrin Resistance as Risk for Mosquitoborne Disease Control using Spatial Emanators. Kokkas E e colaboradores, Emerging infectious diseases, 2026. DOI 10.3201/eid3301.260783.
+
+Influence of Pre-Feeding Starvation Duration on the Blood-Feeding Success of Anopheles cracens Under Laboratory Conditions. Ahmad Zaki AHB e colaboradores, Journal of arthropod-borne diseases, 2026. DOI 10.18502/jad.v20i3.23173.
+
+Connectomic and Functional Neural Circuits of Wide-Field TH2 Amacrine Cells in the Mouse Retina. Wang W e colaboradores, eNeuro, 2026. DOI 10.1523/ENEURO.0315-26.2026.
+
+A pilot in vivo study to investigate the biodistribution of a contrast agent in the Periplaneta americana cockroach using magnetic resonance imaging (MRI). Galloux M e colaboradores, Journal of insect physiology, 2026. DOI 10.1016/j.jinsphys.2026.105113.
+
+SpaceExpress enables differential spatial transcriptomics with natural coordinate systems. Kim Y e colaboradores, Proceedings of the National Academy of Sciences of the United States of America, 2026. DOI 10.1073/pnas.2632265123.
+
+Integrated proteomics and PTM analysis reveal early molecular connectivity alterations in congenital Zika syndrome mice models. Sosa-Acosta P e colaboradores, Molecular & cellular proteomics : MCP, 2026. DOI 10.1016/j.mcpro.2026.101733.
+
+Integrative transcriptomic and microRNA analysis of a conserved host ER stress module in Zika and dengue virus infection. Dutta e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.15.774074.
+
+Nucleotide deletions in dengue virus 3' untranslated region compromises protein translation of live attenuated dengue vaccine strains. Kumar K e colaboradores, NPJ vaccines, 2026. DOI 10.1038/s41541-026-01578-7.
+
+Genome-wide identification and evolutionary analysis of aminopeptidase N genes in lepidoptera with expression profiles in Plutella xylostella and Helicoverpa armigera. Meng F e colaboradores, Pest management science, 2026. DOI 10.1002/ps.71586.
+
