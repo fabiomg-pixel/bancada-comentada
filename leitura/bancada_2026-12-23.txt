@@ -1,0 +1,134 @@
+Bancada Comentada — 23 de dezembro de 2026
+
+1. It is about timeless: mosquito fitness and malaria susceptibility.
+
+It is about timeless: mosquito fitness and malaria susceptibility.. Rund SSC e colaboradores, Trends in parasitology, 2026.
+
+Racional. Anopheles stephensi avança sobre a África e ocupa ambientes urbanos em aquecimento, o que torna necessário entender sua adaptação ao calor e as consequências para a transmissão de malária. O relógio circadiano governa ritmos de acasalamento, de alimentação e de resposta imune, e variantes nesses genes podem deslocar mais de um traço ao mesmo tempo. A lacuna tratada é o acoplamento entre adaptação térmica, aptidão reprodutiva e suscetibilidade a Plasmodium no vetor. O comentário discute se um ganho de aptidão sob calor vem acompanhado de perda de controle imune sobre o parasito.
+
+Método. O item é um comentário do tipo spotlight publicado em Trends in Parasitology, que discute o trabalho primário de Wang e colaboradores, e não apresenta delineamento experimental próprio. O trabalho comentado envolve uma deleção no gene de relógio circadiano timeless em Anopheles stephensi, com avaliação de sucesso de acasalamento de machos sob estresse térmico e de imunidade de fêmeas contra Plasmodium. [A COMPLETAR — delineamento do estudo primário: cepas, regime térmico, espécie de Plasmodium, tamanho amostral e leituras imunes; esses dados estão no artigo comentado, não no comentário.]
+
+Resultados. Segundo o comentário, Wang e colaboradores encontraram que uma deleção em timeless aumenta o sucesso de acasalamento dos machos sob estresse térmico e, ao mesmo tempo, prejudica a imunidade das fêmeas contra Plasmodium. A combinação levanta a questão de como essa variante afeta o risco de malária em cenário de invasão urbana por An. stephensi. O texto é comentário editorial e não evidência primária; os números e os controles estão no artigo original. [A COMPLETAR — magnitude dos efeitos sobre acasalamento e sobre carga de oocistos: não reportada no comentário.]
+
+Conexões no acervo. A natural mutation of timeless enhances mosquito thermal adaptation and malaria parasite transmission, Cell, 2026, que entrou no acervo em 20 de novembro de 2026. Em colônia de An. Malaria vaccine candidates Pfs230 and Pfs48/45 have distinct sex-specific functions, bioRxiv (preprint), 2026, que entrou no acervo em 21 de dezembro de 2026. Linhagens de P.
+
+História do grupo. O autor sênior é Reece SE, com 104 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2025 e 2026: Plasmodium chabaudi malaria parasites adjust liver stage development to synchronise egressing blood stages with host daily rhythms, em Commun Biol, 2026; Revitalizing the "biology" in "chronobiology", em NPJ Biol Timing Sleep, 2026; Do microbes mediate rhythmic malaria parasite-mosquito vector interactions?, em Trends Parasitol, 2025.
+
+2. Oropouche virus infection and dissemination in laboratory populations of Culex quinquefasciatus and Aedes aegypti.
+
+Oropouche virus infection and dissemination in laboratory populations of Culex quinquefasciatus and Aedes aegypti.. Terhzaz S e colaboradores, mSphere, 2026.
+
+Racional. O vírus Oropouche é um RNA vírus segmentado de sentido negativo do gênero Orthobunyavirus e causa febre do Oropouche na América do Sul e Central. A expansão geográfica da epidemia de 2024, somada a relatos de doença grave e de transmissão vertical, aumentou a preocupação com o potencial epidêmico do vírus. Os fatores virais e vetoriais por trás dessa expansão permanecem incompletamente entendidos, e falta saber se as cepas contemporâneas ganharam vantagem replicativa ou se novos vetores entraram no ciclo. Os autores testam infecção e disseminação de cepas contemporâneas e da cepa protótipo em duas espécies de mosquito.
+
+Método. Foram desenvolvidos sistemas de genética reversa para duas cepas de Oropouche, BC89 e BC90 (AM0059 e AM0088), isoladas de pacientes brasileiros durante a epidemia de 2024, permitindo comparação com a cepa protótipo BeAn19991 também derivada de genética reversa. Infecção, disseminação e tropismo tecidual foram avaliados em Culex quinquefasciatus e em duas populações de Aedes aegypti após exposição oral a rBeAn19991 ou a rBC90. Análises comparativas de replicação foram feitas em linhagens celulares de mamífero, de mosquito e de maruim. A detecção incluiu títulos corporais, presença de vírus infeccioso em cabeças e em glândulas salivares, com apoio de imunomarcação tecidual.
+
+Resultados. As análises comparativas não revelaram vantagem replicativa consistente das cepas contemporâneas em células de mamífero, de mosquito ou de maruim. Culex quinquefasciatus sustentou infecção limitada, e vírus infeccioso não foi detectado em cabeças. Aedes aegypti sustentou infecção disseminada, com títulos corporais significativamente maiores e prevalência de disseminação numericamente maior na população Paea do que na malaia após exposição a rBeAn19991. Vírus infeccioso rBeAn19991 foi recuperado de 10 por cento das amostras de glândula salivar da população Paea, com apoio de imunomarcação tecidual. A cepa contemporânea rBC90 não exibiu infecção nem disseminação aumentadas em nenhuma das duas espécies.
+
+Conexões no acervo. Enhancing salivary gland siRNA activity through transgenic Dicer-2 overexpression restricts arbovirus transmission in Aedes aegypti, Nature communications, 2026, que entrou no acervo em 7 de dezembro de 2026. Em Ae. Sublethal insecticide exposure and temperature interact to shape West Nile virus transmission potential of Culex pipiens, Parasit Vectors, 2026, que entrou no acervo em 15 de dezembro de 2026. Larvas de Culex pipiens expostas a permetrina subletal (0,01 mg/L) demoraram mais a emergir e as fêmeas viveram mais.
+
+História do grupo. O autor sênior é Brennan B, com 432 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2026 e 2027: Echinocandin-Resistant and Panresistant Candida auris Infections, United States, 2023-2024, em Emerg Infect Dis, 2027; Normothermic Machine Perfusion, Patient-Centered Recovery, and Graft Survival After Donation-After-Circulatory-Death Liver Transplantation, em J Am Coll Surg, 2027; Circulating Tumor DNA Profiling Across Phase II/III Ewing Sarcoma Trials Identifies High-Risk Patients With TP53, STAG2, and CDKN2A Alterations, em J Clin Oncol, 2026.
+
+3. Lactylated histones mark virulence gene families in the malaria parasite Plasmodium falciparum
+
+Lactylated histones mark virulence gene families in the malaria parasite Plasmodium falciparum. Jabre e colaboradores, bioRxiv (preprint), 2026.
+
+Racional. A lactilação de histonas liga o estado metabólico da célula ao estado da cromatina, e em Plasmodium falciparum o controle da expressão das famílias de genes de virulência permanece sem um mapa de marcas derivadas do metabolismo. O parasito vive de glicólise intensa no estágio intraeritrocítico e gera lactato em abundância, o que torna a marca plausível como leitura do fluxo glicolítico sobre a cromatina. A lacuna mecanística é saber se a lactil-histona ocupa posições definidas no genoma e se essas posições coincidem com genes de citoaderência e de remodelação da célula hospedeira. A hipótese testada é que a lactilação de histonas marca de forma seletiva as famílias de genes de virulência e varia ao longo do ciclo.
+
+Método. O trabalho perfila marcas de lactil-histona por ChIP-seq e CUT&Tag em dois estágios do ciclo intraeritrocítico de P. falciparum. O mesmo perfilamento foi aplicado a parasitos obtidos diretamente de seis pacientes, a partir de volumes de sangue menores que 1 mL, o que indica protocolo de baixa entrada de material. [A COMPLETAR — cepas de laboratório usadas, anticorpos e resíduos específicos de lactilação, controles de especificidade e profundidade de sequenciamento: o depósito traz só o resumo da curadoria e o preprint não foi lido na íntegra.]
+
+Resultados. A marca de lactil-histona concentra-se em famílias de genes de virulência ligadas à citoaderência e à remodelação da célula hospedeira. A distribuição muda entre os dois estágios analisados, o que caracteriza a marca como dinâmica no ciclo e não como assinatura fixa. O padrão também aparece em parasitos de seis pacientes, estendendo o achado para além da cultura de laboratório. [A COMPLETAR — números de picos, enriquecimento relativo e correlação com níveis de transcrito; o resumo disponível não traz quantificação.]
+
+Conexões no acervo. Genetic variation in Plasmodium falciparum CX3CL1-binding protein genes and their association with severe malaria in Thailand, Malaria journal, 2026, que entrou no acervo em 22 de dezembro de 2026. Em 473 isolados tailandeses de P. A Monoclonal Antibody Against the Plasmodium vivax Circumsporozoite Protein Repeat Domain Confers Sterile Protection in a Murine Malaria Model, The Journal of infectious diseases, 2026, que entrou no acervo em 21 de dezembro de 2026. Anticorpos monoclonais murinos contra a proteína circumsporozoíta de P.
+
+História do grupo. O autor sênior é C. J., com 73 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Global Burden of Anorexia Nervosa and Bulimia Nervosa, 1990 to 2023, With Forecasts to 2050: A Global Burden of Disease Study 2023 Analysis, em JAMA Psychiatry, 2026; Evaluating Golden and Recurring Esthetic Dental (RED) Proportions Using Two Methods in an Urban Tirupati Population, em Cureus, 2026; Authors' response, em Indian J Med Res, 2026.
+
+4. Infection outcome is determined by reciprocal effects of D. melanogaster AMP-mediated immunity and S. marcescens anti-AMP counter-defenses.
+
+Infection outcome is determined by reciprocal effects of D. melanogaster AMP-mediated immunity and S. marcescens anti-AMP counter-defenses.. Lazzaro BP e colaboradores, PLoS pathogens, 2026.
+
+Racional. A infecção bacteriana em insetos começa com poucas células que atravessam uma barreira epitelial, e o desfecho depende do equilíbrio entre o controle imune do hospedeiro e a capacidade do patógeno de resistir a ele. Os peptídeos antimicrobianos são o braço rápido desse controle, por via constitutiva ou induzida, e o modo exato pela qual restringem a proliferação bacteriana in vivo permanece pouco definido. Falta também identificar quais defesas bacterianas anulam o efeito dos peptídeos no animal inteiro, e não apenas em cultura. A hipótese testada é que o desfecho da infecção resulta de efeitos recíprocos entre imunidade mediada por peptídeos antimicrobianos e contradefesas bacterianas dedicadas a eles.
+
+Método. Os autores usaram Drosophila melanogaster infectada com uma cepa de virulência moderada de Serratia marcescens, patógeno oportunista. O delineamento combina manipulação genética do hospedeiro e do patógeno em experimentos de epistasia entre espécies, cruzando mutantes de peptídeos antimicrobianos com mutantes bacterianos de defesa. Foram avaliados o sistema de dois componentes PhoPQ, que regula as contradefesas anti-peptídeo, e o sistema de secreção do tipo 1, testado tanto in vitro quanto em infecção disseminada in vivo. As leituras incluem proliferação bacteriana ao longo da infecção e desfecho do hospedeiro.
+
+Resultados. Drosophila depende de peptídeos antimicrobianos para restringir S. marcescens, e as atacinas aparecem como a classe predominante nesse controle. Do lado bacteriano, a infecção bem-sucedida depende das defesas anti-peptídeo reguladas pelo sistema PhoPQ. O sistema de secreção do tipo 1 confere proteção contra peptídeos antimicrobianos in vitro, possivelmente pela secreção de serralisinas que os degradam, e contribui pouco para a proteção contra a imunidade do hospedeiro durante infecção disseminada in vivo. A discrepância entre bancada em tubo e animal inteiro é o ponto que os autores destacam como resultado, e não como limitação.
+
+Conexões no acervo. Infection with the Entomopathogenic Fungus Metarhizium robertsii Suppresses Cellular Immunity and Activates Humoral Antibacterial Responses in Spodoptera frugiperda, Microorganisms, 2026, que entrou no acervo em 26 de novembro de 2026. Metarhizium robertsii é altamente virulento para Spodoptera frugiperda: induz apoptose e necrose de hemócitos e reduz o número de hemócitos circulantes, prejudica a dispersão dos plasmatócitos e suprime fagocitose, nodulação e encapsulação; ao mesmo tempo eleva pró-fenoloxidase nos hemócitos, a atividade de fenoloxidase na hemolinfa. Timing of early-life microbiome colonization has little effect on the transcriptome of adult Drosophila melanogaster, G3 (Bethesda, Md.), 2026, que entrou no acervo em 23 de dezembro de 2026. Colonização bacteriana na fase larval versus adulta de Drosophila gera poucos genes diferenciais (29), enriquecidos em imunidade; só 10 persistem, incluindo Akh.
+
+História do grupo. O autor sênior é Dörr T, com 106 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: The transcription factor Vca0578 (DsvR) mediated expression of ZapC is required to promote cell division during lytic transglycosylase insufficiency in Vibrio cholerae, em PLoS Genet, 2026; Quantifying the prevalence and impact of overreaching causal claims in social science, em Nat Hum Behav, 2026; The Media Bias Detector: A framework for annotating and analyzing the news, em Sci Adv, 2026.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Short-term lead exposure induces pathway-selective transcriptional memory of oxidative stress and inflammation in microglia via histone modifications.. Li X e colaboradores, Free radical biology & medicine, 2026. Exposição curta a chumbo cria memória transcricional em micróglia: genes antioxidantes e inflamatórios respondem mais forte à reexposição, por H3K27ac e H3K27me3 respectivamente, sem reprogramação metabólica persistente.
+
+Persistent trained immunity and glycolytic reprogramming define a reversible immunometabolic endotype following microbiological cure of pulmonary tuberculosis: A functional cohort study in South Asian adults.. Devganiya AA e colaboradores, The Indian journal of tuberculosis, 2026. Coorte pós-cura de tuberculose mostra imunidade treinada persistente com reprogramação glicolítica reversível.
+
+Fat body secreted SPARC promotes Ilp2 release and systemic growth in Drosophila larvae.. Carreno O e colaboradores, BMC biology, 2026. SPARC secretada pelo corpo gorduroso de Drosophila promove a liberação de Ilp2 pelas células neurossecretoras e o crescimento sistêmico; SPARC humana substitui a da mosca.
+
+Spatiotemporal transcriptomic niches of complement pathway and serine protease inhibitor activation in aging and infection.. Kern F e colaboradores, Genome biology, 2026. Atlas de transcriptômica espacial de seis órgãos de camundongo em 4, 17 e 26 meses, comparado com infecção por P. berghei ANKA: ativação comum do complemento (C4b) e de serpinas em nichos espaciais.
+
+Essential role and evolution of a hypervariable region in the dengue virus 3'UTR.. Ojeda DS e colaboradores, mBio, 2026. A região hipervariável da 3'UTR do DENV é espaçador essencial para a replicação em células de mamífero e de mosquito; evolução experimental mostra soluções sorotipo-específicas ligadas a xrRNA e sfRNA.
+
+Nowcasting, Hindcasting, and Forecasting Urban Vector Mosquitoes for Public Health Decision-Making. Palmer e colaboradores, bioRxiv (preprint), 2026. Preprint de nowcasting, hindcasting e previsão de mosquitos vetores urbanos para decisão em saúde pública.
+
+Harmonised climate and Aedes albopictus arboviral vector mosquito surveillance datasets for the European continent.. Biazzo I e colaboradores, Scientific data, 2026. Dois conjuntos harmonizados de vigilância de Aedes albopictus na Europa com clima ERA5-Land e CORDEX para benchmarking de modelos.
+
+A Hurdle Modelling Approach for Estimating Mosquito Abundance: An Anopheles farauti Case Study.. Mendiolar M e colaboradores, Ecology and evolution, 2026. Modelo em dois estágios (BRT para adequabilidade e random forest para contagens, com eficiência de armadilha) para abundância de An. farauti em Queensland.
+
+A cloud-enabled intelligent healthcare framework for district-level dengue risk forecasting using hybrid machine learning and climate-driven SIR modeling.. Ramanathan S e colaboradores, Technology and health care : official journal of the European Society for Engineering and Medicine, 2026. Arcabouço em nuvem com aprendizado de máquina híbrido e clima para previsão de risco de dengue em nível distrital.
+
+Phylogenetic insights into Wolbachia natural infections in sand flies of Northern Italy.. Carrera M e colaboradores, Parasites & vectors, 2026. Filogenia de infecções naturais por Wolbachia em flebotomíneos do norte da Itália, avaliando a bactéria como ferramenta de controle.
+
+Timing of early-life microbiome colonization has little effect on the transcriptome of adult Drosophila melanogaster.. Tian Z e colaboradores, G3 (Bethesda, Md.), 2026. Colonização bacteriana na fase larval versus adulta de Drosophila gera poucos genes diferenciais (29), enriquecidos em imunidade; só 10 persistem, incluindo Akh.
+
+The tobacco hornworm as a novel host for the study of bacterial virulence.. Spencer EK e colaboradores, PloS one, 2026. Larvas de 5º ínstar de Manduca sexta infectadas com Pseudomonas aeruginosa mostram mortalidade dose-dependente e servem de hospedeiro para virulência bacteriana.
+
+SEMI-FIELD EVALUATION OF GROUND-BASED ULTRA-LOW VOLUME APPLICATIONS OF DUOVEX AGAINST PYRETHROID-RESISTANT AEDES AEGYPTI IN COLLIER COUNTY, FL.. McDuffie D e colaboradores, Journal of the American Mosquito Control Association, 2026. Avaliação semi-campo de adulticida ULV dupla piretroide contra Aedes aegypti resistente na Flórida.
+
+FMRFamide signaling modulates olfactory memory through dopaminergic neurons in Drosophila.. Gao Z e colaboradores, Neuroscience research, 2026. FMRFamida e seu receptor em neurônios dopaminérgicos regulam memória olfativa de médio prazo em Drosophila, com efeito dependente de nutrição e idade.
+
+Hybridization and gene flow between two malaria vectors, Anopheles sinensis and Anopheles kleini: a potential challenge to malaria control strategies in the Republic of Korea.. Jeon J e colaboradores, Parasites & vectors, 2026. Hibridização e fluxo gênico entre Anopheles sinensis e An. kleini na Coreia, com implicação para resistência a inseticidas.
+
+Referências
+
+Referências dos trabalhos citados.
+
+It is about timeless: mosquito fitness and malaria susceptibility.. Rund SSC e colaboradores, Trends in parasitology, 2026. DOI 10.1016/j.pt.2026.12.006.
+
+Oropouche virus infection and dissemination in laboratory populations of Culex quinquefasciatus and Aedes aegypti.. Terhzaz S e colaboradores, mSphere, 2026. DOI 10.1128/msphere.00816-26.
+
+Lactylated histones mark virulence gene families in the malaria parasite Plasmodium falciparum. Jabre e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.08.12.744368.
+
+Infection outcome is determined by reciprocal effects of D. melanogaster AMP-mediated immunity and S. marcescens anti-AMP counter-defenses.. Lazzaro BP e colaboradores, PLoS pathogens, 2026. DOI 10.1371/journal.ppat.1014863.
+
+Short-term lead exposure induces pathway-selective transcriptional memory of oxidative stress and inflammation in microglia via histone modifications.. Li X e colaboradores, Free radical biology & medicine, 2026. DOI 10.1016/j.freeradbiomed.2026.12.027.
+
+Persistent trained immunity and glycolytic reprogramming define a reversible immunometabolic endotype following microbiological cure of pulmonary tuberculosis: A functional cohort study in South Asian adults.. Devganiya AA e colaboradores, The Indian journal of tuberculosis, 2026. DOI 10.1016/j.ijtb.2026.08.002.
+
+Fat body secreted SPARC promotes Ilp2 release and systemic growth in Drosophila larvae.. Carreno O e colaboradores, BMC biology, 2026. DOI 10.1186/s12915-026-02761-x.
+
+Spatiotemporal transcriptomic niches of complement pathway and serine protease inhibitor activation in aging and infection.. Kern F e colaboradores, Genome biology, 2026. DOI 10.1186/s13059-026-04385-4.
+
+Essential role and evolution of a hypervariable region in the dengue virus 3'UTR.. Ojeda DS e colaboradores, mBio, 2026. DOI 10.1128/mbio.02775-26.
+
+Nowcasting, Hindcasting, and Forecasting Urban Vector Mosquitoes for Public Health Decision-Making. Palmer e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.19.775505.
+
+Harmonised climate and Aedes albopictus arboviral vector mosquito surveillance datasets for the European continent.. Biazzo I e colaboradores, Scientific data, 2026. DOI 10.1038/s41597-026-08307-8.
+
+A Hurdle Modelling Approach for Estimating Mosquito Abundance: An Anopheles farauti Case Study.. Mendiolar M e colaboradores, Ecology and evolution, 2026. DOI 10.1002/ece3.74855.
+
+A cloud-enabled intelligent healthcare framework for district-level dengue risk forecasting using hybrid machine learning and climate-driven SIR modeling.. Ramanathan S e colaboradores, Technology and health care : official journal of the European Society for Engineering and Medicine, 2026. DOI 10.1177/09287329261519684.
+
+Phylogenetic insights into Wolbachia natural infections in sand flies of Northern Italy.. Carrera M e colaboradores, Parasites & vectors, 2026. DOI 10.1186/s13071-026-07578-9.
+
+Timing of early-life microbiome colonization has little effect on the transcriptome of adult Drosophila melanogaster.. Tian Z e colaboradores, G3 (Bethesda, Md.), 2026. DOI 10.1093/g3journal/jkag342.
+
+The tobacco hornworm as a novel host for the study of bacterial virulence.. Spencer EK e colaboradores, PloS one, 2026. DOI 10.1371/journal.pone.0347447.
+
+SEMI-FIELD EVALUATION OF GROUND-BASED ULTRA-LOW VOLUME APPLICATIONS OF DUOVEX AGAINST PYRETHROID-RESISTANT AEDES AEGYPTI IN COLLIER COUNTY, FL.. McDuffie D e colaboradores, Journal of the American Mosquito Control Association, 2026. DOI 10.2987/26-7345.
+
+FMRFamide signaling modulates olfactory memory through dopaminergic neurons in Drosophila.. Gao Z e colaboradores, Neuroscience research, 2026. DOI 10.1016/j.neures.2026.105178.
+
+Hybridization and gene flow between two malaria vectors, Anopheles sinensis and Anopheles kleini: a potential challenge to malaria control strategies in the Republic of Korea.. Jeon J e colaboradores, Parasites & vectors, 2026. DOI 10.1186/s13071-026-07707-4.
+
