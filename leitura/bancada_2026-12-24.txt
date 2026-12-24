@@ -1,0 +1,150 @@
+Bancada Comentada — 24 de dezembro de 2026
+
+1. Targeting lipid biosynthesis curtails Chikungunya infection in vertebrate host and reduces mosquito vector competence.
+
+Targeting lipid biosynthesis curtails Chikungunya infection in vertebrate host and reduces mosquito vector competence.. Pintong AR e colaboradores, Emerging microbes & infections, 2026.
+
+Racional. Arbovírus dependem do metabolismo lipídico do hospedeiro em etapas críticas do ciclo de vida, incluindo entrada, replicação e liberação. Essa dependência torna as vias lipídicas alvo acessível para inibir infecção, com a vantagem de agir sobre fator do hospedeiro e não sobre proteína viral sujeita a escape. Chikungunya é alfavírus sem terapia antiviral estabelecida e com artralgia persistente como desfecho. O trabalho testa se modular biossíntese lipídica reduz infecção no hospedeiro vertebrado e a competência do vetor.
+
+Método. Triagem de 280 compostos moduladores de lipídios contra vírus chikungunya em células de mamífero. Análises lipidômicas acompanharam a remodelação do lipidoma induzida pela infecção e sua reversão pelos compostos ativos. Estudos mecanísticos avaliaram interferência na entrada viral e na replicação intracelular, com microscopia do direcionamento de nsP1 a domínios de membrana ricos em colesterol associados a actina. In vivo, camundongos C57BL/6J imunocompetentes receberam sinvastatina por via oral. Em mosquitos Aedes albopictus, os autores testaram infecção e transmissão sob tratamento com sinvastatina.
+
+Resultados. Vários compostos alcançaram inibição de pelo menos 65 por cento da infecção por chikungunya com citotoxicidade mínima, com CC50 acima de 40 µM, incluindo HMN-214, sinvastatina, mevastatina, fluvastatina, atorvastatina, proflavina, fenretinida, avasimibe, AM251 e PF-2545920. Com exceção de PF-2545920, todos também inibiram orthoflavivírus clinicamente relevantes: dengue, Nilo Ocidental e Zika. A infecção por chikungunya induziu acúmulo acentuado de espécies de esfingomielina, ceramida, fosfatidilinositol e fosfatidilserina, revertido seletivamente por sinvastatina, fenretinida e proflavina. Em camundongos C57BL/6J, sinvastatina oral reduziu viremia sistêmica aguda e atenuou inflamação articular. Em Aedes albopictus, sinvastatina suprimiu infecção e transmissão por mecanismo dependente de mevalonato e isoprenoides, com indução de genes relacionados à imunidade nos mosquitos infectados.
+
+Conexões no acervo. Ciprofloxacin and levofloxacin confer antiviral activity against arboviruses via enhancing RNAi, Virologica Sinica, 2026, que entrou no acervo em 22 de dezembro de 2026. Ciprofloxacino e levofloxacino inibem cinco arbovírus (incluindo CHIKV e DENV-2) de forma dependente de Dicer, aumentando a carga de siRNA em AGO2, e protegem camundongos letais. Interleukin-34 promotes activation of disease-associated microglia-like cells and attenuates disease progression in West Nile virus infection, Virology, 2026, que entrou no acervo em 11 de dezembro de 2026. A IL-34 promove células tipo microglia associada à doença (DAM) e se associa à proteção contra o vírus do Nilo Ocidental, flavivírus transmitido por mosquito.
+
+História do grupo. O autor sênior é Missé D, com 136 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Sero-epidemiological survey of Crimean-Congo haemorrhagic fever virus in cattle from communal areas of Zimbabwe, em Acta Trop, 2026; Rectus diastasis repair: a systematic review and metanalysis of contemporary suture techniques and materials, em Hernia, 2026; The RLR-MAVS-IRF3 axis activates the IFN pathway to restrict Tonate virus infection, em PLoS Negl Trop Dis, 2026.
+
+2. Molecular physiology of the gut-brain axis: insights from insect-microbe interactions.
+
+Molecular physiology of the gut-brain axis: insights from insect-microbe interactions.. Zhao D e colaboradores, Current opinion in insect science, 2026.
+
+Racional. Microbiomas associados a insetos, de endossimbiontes obrigatórios a comunidades intestinais, influenciam a fisiologia do hospedeiro, e a sinalização entre órgãos em insetos foi descrita antes que em outros modelos. O eixo intestino-cérebro-microbioma reúne esses dois campos, com rotas moleculares ainda dispersas na literatura. Insetos têm sistemas nervosos comparativamente simples e microbiomas intestinais tratáveis experimentalmente, o que favorece a dissecção molecular do eixo. A revisão organiza como o microbioma modula esse eixo e molda comportamento e fisiologia.
+
+Método. Revisão narrativa que descreve a organização do eixo intestino-cérebro de insetos e as rotas moleculares pelas quais opera. Os autores sintetizam achados mecanísticos sobre modulação do eixo pelo microbioma por sensoriamento de nutrientes, sinalização por metabólitos e vias neuromoduladoras. Partem de descobertas no modelo Drosophila e de sistemas de insetos emergentes. Discutem ferramentas de multiômica e gnotobiótica aplicáveis ao problema. Não há dado primário novo.
+
+Resultados. A revisão reúne três rotas pelas quais o microbioma modula o eixo intestino-cérebro: sensoriamento de nutrientes, sinalização por metabólitos e vias neuromoduladoras. Os autores propõem que variação natural do microbioma contribua para variabilidade comportamental entre indivíduos. Apontam multiômica e gnotobiótica como ferramentas capazes de mudar a resolução desse campo. Projetam implicações que vão da descoberta básica ao manejo de pragas. Trata-se de revisão narrativa.
+
+Conexões no acervo. RNA Interference for Insect Pest Management: Linking dsRNA Structure-Function Relationships, Delivery Biology, and Field Performance, Biomolecules, 2026, que entrou no acervo em 26 de novembro de 2026. Revisão (Murtaza…Smagghe) que liga estrutura–função do dsRNA, estabilidade extracelular, nucleases, barreira intestinal, processamento endossomal e transporte sistêmico à variação de suscetibilidade ao RNAi entre insetos; avalia formulações com nanomateriais (quitosana, lipossomos, hidróxidos duplos lamelares), simbiontes, HIGS e SIGS, e conclui que o RNAi é componente.
+
+História do grupo. O autor sênior é Wong ACN, com 89 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2025 e 2026: Co-variation of insecticide resistance and host-microbe gene expression in geographically distant populations of German cockroaches (Blattodea: Blattellidae), em J Econ Entomol, 2026; Rare Taxa and Stochastic Drift Drive the Microbiome Assembly of the Invasive Pest Drosophila suzukii, While Host Filtering Structures the Grape Sour Rot Community, em Microb Ecol, 2026; Systematic analysis of nutrient-microbiome interactions and their effects on host phenotypes in Drosophila, em mBio, 2025.
+
+3. Anti-Malarial Antibody 3C1 Uses Elements of Highly Protective Antibodies 311 and CIS43 to Recognize Tandem PfCSP-Major Repeats.
+
+Anti-Malarial Antibody 3C1 Uses Elements of Highly Protective Antibodies 311 and CIS43 to Recognize Tandem PfCSP-Major Repeats.. Becker JE e colaboradores, Antibodies (Basel, Switzerland), 2026.
+
+Racional. A proteína circunsporozoítica de Plasmodium falciparum é o antígeno dominante de superfície do esporozoíto e alvo principal das vacinas antimaláricas disponíveis. As sequências repetitivas de PfCSP, com 30 a 40 repetições maiores do tetrapeptídeo NANP, complicam a proteção mediada por anticorpo, e as vacinas dirigidas a PfCSP alcançam proteção apenas parcial. O anticorpo 3C1 protege mais que o murino clássico 2A10, com epítopo preciso e detalhes moleculares de reconhecimento ainda indefinidos. O trabalho delineia como 3C1 reconhece PfCSP.
+
+Método. Ressonância plasmônica de superfície mediu afinidades de interação entre 3C1 e peptídeos de PfCSP. Os autores determinaram estruturas cristalográficas do fragmento de ligação ao antígeno de 3C1 em complexo com seis peptídeos distintos de PfCSP. As resoluções ficaram entre 1,4 e 2,0 Å. A comparação estrutural foi feita contra os anticorpos 311 e CIS43, descritos como altamente protetores.
+
+Resultados. O anticorpo 3C1 ligou quatro motivos distintos de PfCSP: a repetição maior, a repetição menor, o limite maior/menor e o limite menor/maior, com afinidade mais alta para a repetição maior. As estruturas mostram que 3C1 reconhece um hexapeptídeo central PNANPN e acomoda variação imediatamente antes e depois desse motivo, tolerando alanina e valina, assim como asparagina e ácido aspártico. 3C1 usa a fenda entre cadeias pesada e leve para reconhecer repetições maiores em tandem, a primeira em conformação estendida e a segunda estendida com pseudo-volta reversa. O reconhecimento usa elementos vistos em 311, pela pseudo-volta reversa, e em CIS43, pelo trio de tirosinas da cadeia leve que reconhece uma prolina.
+
+Conexões no acervo. A Monoclonal Antibody Against the Plasmodium vivax Circumsporozoite Protein Repeat Domain Confers Sterile Protection in a Murine Malaria Model, The Journal of infectious diseases, 2026, que entrou no acervo em 21 de dezembro de 2026. Anticorpos monoclonais murinos contra a proteína circumsporozoíta de P.
+
+História do grupo. O autor sênior é Morano NC, com 37 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Rationally designed chimeric HIV-1 envelope trimers simultaneously activate distinct broadly neutralizing antibody lineages, em Cell Rep, 2026; Near pan-alphavirus neutralization by an antibody-nanobody bispecific, em MAbs, 2026; Canonical Antibodies Adopt Distinct Binding Modes to Recognize Viral Glycan Shields, em Adv Sci (Weinh), 2026.
+
+4. Ecological Precision in Mosquito-Borne Disease Control: A Brazilian Perspective on Transmission Systems Beyond Vector Species.
+
+Ecological Precision in Mosquito-Borne Disease Control: A Brazilian Perspective on Transmission Systems Beyond Vector Species.. Filho AS e colaboradores, Tropical medicine and infectious disease, 2026.
+
+Racional. As doenças transmitidas por mosquitos persistem em regiões tropicais e subtropicais sob mudança socioambiental rápida, e densidade ou distribuição espacial do vetor isoladas não explicam a persistência e a expansão dos patógenos. A transmissão emerge de um sistema multiescala governado por competência vetorial, plasticidade comportamental, disponibilidade de hospedeiros, condições microclimáticas e vulnerabilidades humanas estruturais. No Brasil, ambientes urbanos, periurbanos, agrícolas e silvestres formam um contínuo cujas interfaces funcionam como corredores ecológicos. O artigo propõe um arcabouço operacional que trata a transmissão como sistema.
+
+Método. Artigo de opinião, sem dado primário novo. Os autores propõem critérios escalonados para resolução taxonômica na vigilância, ilustrados por comparação estruturada entre dengue urbana e febre amarela silvestre. Discutem resistência a inseticidas no Brasil e a ameaça de vetores invasores como Anopheles stephensi. Tratam da integração One Health e do alinhamento do controle vetorial com os Objetivos de Desenvolvimento Sustentável 3, 6, 10, 11 e 13.
+
+Resultados. O argumento central é que programas centrados numa única espécie-alvo podem deixar de fora outros vetores epidemiologicamente relevantes. A comparação entre dengue urbana e febre amarela silvestre é usada para mostrar em que nível taxonômico a vigilância precisa operar em cada sistema. Os autores sustentam que estratégias que abordam mecanismos ecológicos e determinantes estruturais produzem impacto mais duradouro que as centradas em densidade vetorial. O texto é opinião fundamentada, sem dado experimental próprio.
+
+Conexões no acervo. Life-history trade-offs: the constraints underlying mosquito-borne pathogen transmission, Trends in parasitology, 2026, que entrou no acervo em 17 de novembro de 2026. Perspectiva que propõe que sobrevivência, reprodução e imunidade do mosquito covariam por restrição de recursos (trade-offs), e que modelos de transmissão que tratam esses traços como independentes perdem previsões não intuitivas; a variação ambiental muda a alocação de recursos e, com ela, o potencial de. A comparative review of insect serpins, with emphasis on mosquito serpins and their potential application in vector control, Infect Genet Evol, 2026, que entrou no acervo em 10 de dezembro de 2026. Revisão das serpinas de inseto (estrutura, loop de centro reativo, mecanismo de inibição) com ênfase nas de mosquito: SRPN2 regula a melanização, e sua perda altera sobrevida, reprodução e desenvolvimento.
+
+História do grupo. O autor sênior é Alencar J, com 339 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: ARE THERE MOSQUITOES THAT ARE POTENTIAL VECTORS OF YELLOW FEVER IN THE PASSO FUNDO NATIONAL FOREST, SOUTHERN BRAZIL?, em J Am Mosq Control Assoc, 2026; 'Placebo' is a misnomer in clinical care: deceptive inert-use must be distinguished from contextual neuropsychological effects, em Einstein (Sao Paulo), 2026; Electrocardiographic principles for the diagnosis of occlusion myocardial infarction, em Eur Heart J Acute Cardiovasc Care, 2026.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Immunometabolic regulation and immune training of macrophages in diabetic periodontitis: From multimodal mechanism networks to precision interventions.. Shi N e colaboradores, Metabolism: clinical and experimental, 2026. Revisão sobre regulação imunometabólica e treinamento imune de macrófagos em periodontite diabética.
+
+Bone marrow immunometabolic reprogramming in atherosclerosis: mechanisms and therapeutic implications for residual cardiovascular risk.. Yu L e colaboradores, Frontiers in immunology, 2026. Revisão sobre reprogramação imunometabólica da medula óssea na aterosclerose.
+
+Generation and validation of polyclonal IgY antibodies for detection of endogenous Drosophila melanogaster insulin-like peptide 2.. Le HK e colaboradores, BMC molecular and cell biology, 2026. Geração e validação de anticorpos policlonais IgY para detectar Ilp2 endógeno de Drosophila.
+
+Camera-based Mosquito Escape Response Detection under Different Interferences.. Liu X e colaboradores, Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference, 2026. Detecção por câmera da resposta de fuga de mosquitos a sombras em expansão sob diferentes interferências.
+
+Phagocytosis Deficient Glia Display Phagosome Processing Defects and Macrophage Association With the Brain of Adult Drosophila melanogaster.. Liu G e colaboradores, Glia, 2026. Em Drosophila adulta, o knockdown glial de Draper deixa fagocitose residual com maturação de fagossomo ineficiente e acúmulo de carga; hemócitos periféricos aderem mais à barreira hemato-encefálica e fagocitam material glial.
+
+The 2D and 3D Ultrastructure of Symbiosomes and Associated Vesicular Structures in Lotus japonicus Root Nodule Symbiosis.. Gantner I e colaboradores, Microscopy and microanalysis : the official journal of Microscopy Society of America, Microbeam Analysis Society, Microscopical Society of Canada, 2026. Ultraestrutura 2D e 3D de simbiossomos em nódulos de Lotus japonicus por MET e reconstrução em volume.
+
+Nowcasting incomplete malaria surveillance reports and short-term forecasting in the Peruvian Amazon, 2023-2026.. de la Cruz Calderón NF e colaboradores, Acta tropica, 2026. Nowcasting de relatórios incompletos de malária e previsão de curto prazo na Amazônia peruana, 2023–2026.
+
+Climate Change and Malaria Transmission in Cameroon: Ten-Model CMIP6 Projections, VECTRI Simulations and a Regional Evaluation Against Routine and Survey Data.. Diouf I e colaboradores, Tropical medicine and infectious disease, 2026. Projeções CMIP6 e simulações VECTRI de transmissão de malária em Camarões, avaliadas contra dados de rotina.
+
+Synergistic non-neutralizing plasma antibodies to PfRH5 drive potent malaria growth inhibition.. Marchioni J e colaboradores, The Journal of experimental medicine, 2026. Anticorpos plasmáticos não neutralizantes contra PfRH5 atuam sinergicamente na inibição do crescimento de P. falciparum em sangue.
+
+Bionomic Characteristics of Major Vector Species and Malaria Transmission in Senegambian Border Areas in Senegal.. Niang EHA e colaboradores, Tropical medicine and infectious disease, 2026. Bionomia de vetores principais e transmissão de malária na fronteira Senegal–Gâmbia.
+
+Urban Outbreak of Plasmodium vivax Malaria Driven by Anopheles calderoni in Armenia, Colombia: Spatial Clustering and Clinical Severity.. Quintero-Álvarez L e colaboradores, Tropical medicine and infectious disease, 2026. Surto urbano de P. vivax em Armenia (Colômbia) associado a Anopheles calderoni, com agrupamento espacial e gravidade clínica.
+
+Approaches and Technical Considerations for Optical Redox Imaging of Human Peripheral Blood Mononuclear Cells.. Kollmar J e colaboradores, Advances in experimental medicine and biology, 2026. Considerações técnicas de imageamento redox óptico (NADH/FAD) em PBMCs humanas.
+
+Transcriptomic signatures of multiple insecticide resistance genes in a population of Aedes aegypti, arbovirus vector in Douala, Cameroon.. Yougang A.P. e colaboradores, bioRxiv (preprint), 2026. Preprint: assinaturas transcriptômicas de múltiplos genes de resistência a inseticida em Aedes aegypti de Douala, Camarões.
+
+Africa: understanding and addressing the global threat of Aedes-borne arboviruses.. Happi C e colaboradores, The Lancet. Infectious diseases, 2026. Comentário/perspectiva (Lancet ID) sobre a vigilância insuficiente de arboviroses transmitidas por Aedes na África frente à Ásia e Américas.
+
+Antiviral activity of cyclic peptidic furin inhibitors against orthoflaviviruses.. Brzuska G e colaboradores, Antiviral research, 2026. Inibidores peptídicos cíclicos de furina têm atividade antiviral contra ortoflavivírus.
+
+A Practical CRISPR/Cas9 Genome Editing Workflow in Plutella xylostella.. Wang D e colaboradores, Methods and protocols, 2026. Fluxo prático de edição CRISPR/Cas9 em Plutella xylostella, do preparo de embrião à seleção.
+
+Morphological, molecular, and behavioral characterization of a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis.. Zhong R e colaboradores, Nature communications, 2026. Anel nervoso oral em Nematostella: condensações neuronais, perfil molecular rico em receptores e papel de subunidade GABA no início da deglutição.
+
+Sulfur-polyphosphate coupling in enhanced biological phosphorus removal: Mechanistic pathways and an evidence-tiered framework for identifying sulfur-associated polyphosphate-accumulating organisms.. Liu J e colaboradores, Water research, 2026. Revisão que propõe quadro em camadas de evidência para acoplamento enxofre–polifosfato em EBPR.
+
+Relish-dependent defence against Rickettsiales with diverse cell wall architectures is largely independent of canonical peptidoglycan recognition in Drosophila melanogaster. Rogowska Van Der Molen M. e colaboradores, bioRxiv (preprint), 2026. Preprint: defesa dependente de Relish contra Rickettsiales em Drosophila é em grande parte independente do reconhecimento canônico de peptidoglicano.
+
+Referências
+
+Referências dos trabalhos citados.
+
+Targeting lipid biosynthesis curtails Chikungunya infection in vertebrate host and reduces mosquito vector competence.. Pintong AR e colaboradores, Emerging microbes & infections, 2026. DOI 10.1080/22221751.2026.2785239.
+
+Molecular physiology of the gut-brain axis: insights from insect-microbe interactions.. Zhao D e colaboradores, Current opinion in insect science, 2026. DOI 10.1016/j.cois.2026.101679.
+
+Anti-Malarial Antibody 3C1 Uses Elements of Highly Protective Antibodies 311 and CIS43 to Recognize Tandem PfCSP-Major Repeats.. Becker JE e colaboradores, Antibodies (Basel, Switzerland), 2026. DOI 10.3390/antib15060118.
+
+Ecological Precision in Mosquito-Borne Disease Control: A Brazilian Perspective on Transmission Systems Beyond Vector Species.. Filho AS e colaboradores, Tropical medicine and infectious disease, 2026. DOI 10.3390/tropicalmed11120367.
+
+Immunometabolic regulation and immune training of macrophages in diabetic periodontitis: From multimodal mechanism networks to precision interventions.. Shi N e colaboradores, Metabolism: clinical and experimental, 2026. DOI 10.1016/j.metabol.2026.156893.
+
+Bone marrow immunometabolic reprogramming in atherosclerosis: mechanisms and therapeutic implications for residual cardiovascular risk.. Yu L e colaboradores, Frontiers in immunology, 2026. DOI 10.3389/fimmu.2026.1974169.
+
+Generation and validation of polyclonal IgY antibodies for detection of endogenous Drosophila melanogaster insulin-like peptide 2.. Le HK e colaboradores, BMC molecular and cell biology, 2026. DOI 10.1186/s12860-026-00601-y.
+
+Camera-based Mosquito Escape Response Detection under Different Interferences.. Liu X e colaboradores, Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference, 2026. DOI 10.1109/EMBC60369.2026.11837659.
+
+Phagocytosis Deficient Glia Display Phagosome Processing Defects and Macrophage Association With the Brain of Adult Drosophila melanogaster.. Liu G e colaboradores, Glia, 2026. DOI 10.1002/glia.70255.
+
+The 2D and 3D Ultrastructure of Symbiosomes and Associated Vesicular Structures in Lotus japonicus Root Nodule Symbiosis.. Gantner I e colaboradores, Microscopy and microanalysis : the official journal of Microscopy Society of America, Microbeam Analysis Society, Microscopical Society of Canada, 2026. DOI 10.1093/mam/ozag147.
+
+Nowcasting incomplete malaria surveillance reports and short-term forecasting in the Peruvian Amazon, 2023-2026.. de la Cruz Calderón NF e colaboradores, Acta tropica, 2026. DOI 10.1016/j.actatropica.2026.108460.
+
+Climate Change and Malaria Transmission in Cameroon: Ten-Model CMIP6 Projections, VECTRI Simulations and a Regional Evaluation Against Routine and Survey Data.. Diouf I e colaboradores, Tropical medicine and infectious disease, 2026. DOI 10.3390/tropicalmed11120380.
+
+Synergistic non-neutralizing plasma antibodies to PfRH5 drive potent malaria growth inhibition.. Marchioni J e colaboradores, The Journal of experimental medicine, 2026. DOI 10.1084/jem.20260566.
+
+Bionomic Characteristics of Major Vector Species and Malaria Transmission in Senegambian Border Areas in Senegal.. Niang EHA e colaboradores, Tropical medicine and infectious disease, 2026. DOI 10.3390/tropicalmed11120352.
+
+Urban Outbreak of Plasmodium vivax Malaria Driven by Anopheles calderoni in Armenia, Colombia: Spatial Clustering and Clinical Severity.. Quintero-Álvarez L e colaboradores, Tropical medicine and infectious disease, 2026. DOI 10.3390/tropicalmed11120345.
+
+Approaches and Technical Considerations for Optical Redox Imaging of Human Peripheral Blood Mononuclear Cells.. Kollmar J e colaboradores, Advances in experimental medicine and biology, 2026. DOI 10.1007/978-3-032-42648-2_52.
+
+Transcriptomic signatures of multiple insecticide resistance genes in a population of Aedes aegypti, arbovirus vector in Douala, Cameroon.. Yougang A.P. e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.21.775730.
+
+Africa: understanding and addressing the global threat of Aedes-borne arboviruses.. Happi C e colaboradores, The Lancet. Infectious diseases, 2026. DOI 10.1016/S1473-3099(26)00521-9.
+
+Antiviral activity of cyclic peptidic furin inhibitors against orthoflaviviruses.. Brzuska G e colaboradores, Antiviral research, 2026. DOI 10.1016/j.antiviral.2026.106599.
+
+A Practical CRISPR/Cas9 Genome Editing Workflow in Plutella xylostella.. Wang D e colaboradores, Methods and protocols, 2026. DOI 10.3390/mps9060179.
+
+Morphological, molecular, and behavioral characterization of a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis.. Zhong R e colaboradores, Nature communications, 2026. DOI 10.1038/s41467-026-79343-6.
+
+Sulfur-polyphosphate coupling in enhanced biological phosphorus removal: Mechanistic pathways and an evidence-tiered framework for identifying sulfur-associated polyphosphate-accumulating organisms.. Liu J e colaboradores, Water research, 2026. DOI 10.1016/j.watres.2026.127580.
+
+Relish-dependent defence against Rickettsiales with diverse cell wall architectures is largely independent of canonical peptidoglycan recognition in Drosophila melanogaster. Rogowska Van Der Molen M. e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.19.775424.
+
