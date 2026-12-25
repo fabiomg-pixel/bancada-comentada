@@ -1,5 +1,10 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bancada Comentada · LUCHM</title>
+<meta name="theme-color" content="#18181b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bancada LUCHM">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -109,12 +114,59 @@
 [data-tema="radar"] { --t: var(--radar); --tf: var(--radar-f); --on-t: var(--on-tinta); }
 [data-tema="painel"] { --t: var(--painel); --tf: var(--painel-f); --on-t: var(--on-tinta); }
 [data-tema="mes"] { --t: var(--ocre-t); --tf: var(--ocre-f); --on-t: var(--on-ocre); }
+[data-tema="semana"] { --t: var(--vetor); --tf: var(--vetor-f); --on-t: var(--on-tinta); }
 .mes-filtros { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .mes-filtro-btn { font: 500 11px var(--f-mono); text-transform: uppercase; letter-spacing: .04em; padding: 5px 11px; border-radius: var(--pill); border: 1.5px solid var(--rule); background: var(--card); color: var(--muted); cursor: pointer; transition: all .15s ease; }
 .mes-filtro-btn:hover { border-color: var(--ink); color: var(--ink); }
 .mes-filtro-btn[aria-pressed="true"] { background: var(--tf); color: var(--on-t); border-color: var(--tf); }
 .mes-rank-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; font: 600 11px var(--f-mono); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
 .mes-rank-badge { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: var(--pill); background: var(--tf); color: var(--on-t); font-weight: 700; }
+
+/* Funil progressivo & Revisões (Semana / Mês) + Conexões Obsidian */
+.funil-bar { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 8px; padding: 12px 16px; border: 1.5px solid var(--rule); border-radius: 8px; background: var(--card); }
+.funil-step { all: unset; cursor: pointer; display: flex; flex-direction: column; gap: 2px; padding: 8px 12px; border-radius: 6px; border: 1.5px solid transparent; transition: all .15s ease; min-width: 0; }
+.funil-step:hover { background: rgba(0, 0, 0, .035); border-color: var(--rule); }
+.funil-step.ativo { background: var(--paper); border-color: var(--tf); box-shadow: inset 3px 0 0 var(--tf); }
+.funil-step .f-etapa { font: 700 10.5px var(--f-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.funil-step.ativo .f-etapa { color: var(--t); }
+.funil-step .f-num { font: 800 18px/1.15 var(--f-display); color: var(--ink); }
+.funil-step .f-desc { font: 400 11.5px/1.3 var(--f-body); color: var(--muted); }
+.funil-seta { font: 700 16px var(--f-mono); color: var(--muted); user-select: none; text-align: center; }
+@media (max-width: 720px) { .funil-bar { grid-template-columns: 1fr; gap: 6px; } .funil-seta { transform: rotate(90deg); font-size: 13px; } }
+
+.rev-pontes-box { border: 1.5px solid var(--rule); border-left: 4px solid var(--tf); border-radius: 8px; background: var(--card); padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+.rev-pontes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+.rev-ponte-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: 10px 12px; display: flex; flex-direction: column; gap: 5px; }
+.rev-ponte-card h4 { font: 700 13px/1.3 var(--f-body); color: var(--ink); }
+.rev-ponte-card p { font: 400 12px/1.45 var(--f-body); color: var(--muted); }
+
+.rev-lista { display: flex; flex-direction: column; gap: 16px; }
+.rev-card { border: 1.5px solid var(--rule); border-radius: 8px; background: var(--card); padding: 16px 18px; display: flex; flex-direction: column; gap: 11px; border-top: 3px solid var(--tf); }
+.rev-card.essencial-mes { border-top-width: 4px; }
+.rev-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
+.rev-head-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.rev-motivos { display: flex; flex-wrap: wrap; gap: 5px; }
+.rev-motivo { font: 500 10.5px var(--f-mono); text-transform: uppercase; letter-spacing: .03em; padding: 2px 7px; border-radius: 4px; background: var(--paper); border: 1px solid var(--rule); color: var(--muted); }
+.rev-tit { font: 800 clamp(16.5px, 1.8vw, 20px)/1.28 var(--f-display); color: var(--ink); letter-spacing: -.015em; }
+.rev-meta { font: 500 11.5px/1.4 var(--f-mono); color: var(--muted); }
+.rev-porque { font: 500 13px/1.48 var(--f-body); color: var(--ink); background: var(--paper); border-left: 3px solid var(--sinal); padding: 8px 12px; border-radius: 0 5px 5px 0; }
+.rev-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px 16px; }
+.rev-secao-item { display: flex; flex-direction: column; gap: 3px; }
+.rev-secao-rot { font: 700 10.5px var(--f-mono); text-transform: uppercase; letter-spacing: .05em; color: var(--t); }
+.rev-secao-txt { font: 400 13.5px/1.55 var(--f-body); color: var(--ink); }
+.rev-dialogo { background: var(--paper); border: 1px dashed var(--tf); border-radius: 6px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }
+.obs-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding-top: 8px; border-top: 1px solid var(--rule); }
+.obs-label { font: 700 10.5px var(--f-mono); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-right: 4px; }
+.obs-chip { display: inline-flex; align-items: center; gap: 4px; font: 600 11px var(--f-mono); padding: 3px 8px; border-radius: 99px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); text-decoration: none; transition: all .12s ease; max-width: 34ch; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.obs-chip:hover { border-color: var(--tf); color: var(--t); transform: translateY(-1px); }
+.obs-chip.obs-hip { border-color: rgba(168, 85, 247, .45); }
+.obs-chip.obs-ponte { border-color: rgba(217, 119, 6, .5); }
+.obs-chip.obs-paper { border-color: rgba(16, 185, 129, .5); }
+.rev-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 4px; }
+.rev-btn-prim { font: 700 11.5px var(--f-mono); text-transform: uppercase; letter-spacing: .04em; padding: 6px 12px; border-radius: 5px; border: 1.5px solid var(--ink); background: var(--ink); color: var(--paper); cursor: pointer; }
+.rev-btn-prim:hover { opacity: .9; }
+.rev-btn-sec { font: 600 11.5px var(--f-mono); text-transform: uppercase; letter-spacing: .04em; padding: 5px 10px; border-radius: 5px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); cursor: pointer; text-decoration: none; }
+.rev-btn-sec:hover { border-color: var(--ink); }
 
 * { box-sizing: border-box; }
 html { background: var(--paper); }
@@ -798,6 +850,10 @@ body { padding-bottom: 78px; }
         <button id="btn-user-switch" class="btn-sync" type="button" title="Alternar usuário do laboratório">
           <span>👤</span> <span id="label-user">Prof. Fábio</span>
         </button>
+        <button id="btn-offline-open" class="btn-sync" type="button" title="Baixar edição completa para leitura e áudio offline">
+          <span id="offline-dot">⬇</span>
+          <span id="offline-label">Offline</span>
+        </button>
         <button id="btn-sync-open" class="btn-sync highlight" type="button" title="Sincronizar escolhas e comentários com o Lab">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
           <span>Sincronizar</span>
@@ -898,6 +954,52 @@ body { padding-bottom: 78px; }
 
 <dialog class="ed dossie-dialog" id="dlg-dossie" aria-labelledby="dossie-tit"></dialog>
 
+<dialog class="ed" id="dlg-offline" aria-labelledby="offline-tit" style="max-width:500px;">
+  <div class="d-head">
+    <h3 id="offline-tit">📦 Modo Offline — Bancada Comentada</h3>
+    <button class="btn-icon" id="btn-offline-close" type="button" aria-label="Fechar">✕</button>
+  </div>
+  <div class="d-body sync-box">
+    <p id="offline-mode-desc" style="font-size:13.5px; color:var(--muted); margin:0; line-height:1.5;">
+      Baixe toda a edição atual (artigos, revisão da semana e do mês, grafo do Obsidian e podcast) para usar sem internet.
+    </p>
+    <div class="sync-stat-grid">
+      <div class="sync-stat-card">
+        <div class="num" id="off-stat-estado" style="font-size:18px;">Online</div>
+        <div class="lbl">Conexão</div>
+      </div>
+      <div class="sync-stat-card">
+        <div class="num" id="off-stat-mb">0 MB</div>
+        <div class="lbl">Cache Offline</div>
+      </div>
+      <div class="sync-stat-card">
+        <div class="num" id="off-stat-data" style="font-size:15px;">—</div>
+        <div class="lbl">Último Download</div>
+      </div>
+    </div>
+    <label style="display:flex; align-items:center; gap:8px; font-size:13px; cursor:pointer; background:var(--paper); padding:9px 11px; border:1px solid var(--rule); border-radius:6px;">
+      <input type="checkbox" id="off-include-audio" checked>
+      <span>Incluir podcast do dia em MP3 (~9,5 MB) para ouvir sem internet</span>
+    </label>
+    <div id="off-progress-wrap" style="display:none; flex-direction:column; gap:6px;">
+      <div style="width:100%; height:8px; background:var(--paper); border:1px solid var(--rule); border-radius:99px; overflow:hidden;">
+        <div id="off-progress-bar" style="width:0%; height:100%; background:var(--sinal); transition:width .18s ease;"></div>
+      </div>
+      <span id="off-progress-txt" class="mono" style="font-size:11px; color:var(--muted);">Preparando download…</span>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:8px;">
+      <button id="btn-offline-download" class="btn-sync highlight" type="button" style="justify-content:center; padding:10px; font-size:12px;">
+        ⬇ Baixar todo o conteúdo para offline
+      </button>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button id="btn-offline-refresh" class="btn-sync" type="button" style="flex:1; justify-content:center; padding:7px;">🔄 Atualizar status</button>
+        <button id="btn-offline-clear" class="btn-sync" type="button" style="flex:1; justify-content:center; padding:7px;">🗑 Limpar cache</button>
+      </div>
+    </div>
+    <p id="off-msg" class="mono" style="font-size:11px; color:var(--muted); margin:0;"></p>
+  </div>
+</dialog>
+
 <div class="sel-bar" id="sel-bar" role="toolbar" aria-label="Marcar o trecho selecionado"></div>
 
 <footer>
@@ -945,7 +1047,7 @@ body { padding-bottom: 78px; }
     metodos: { nome: "métodos", titulo: "métodos e relato", sub: "O que entra direto nos nossos POPs: escores clínicos, qPCR, triagem barata e padrões de relato." },
   };
   const ORDEM_TEMAS = ["cerebro", "vetor", "hospedeiro", "ciclo", "metodos"];
-  const ABAS = [["pauta", "pauta"], ["mes", "destaques do mês"], ...ORDEM_TEMAS.map((k) => [k, TEMAS[k].nome]), ["fronteira", "horizonte lateral"], ["radar", "radar"], ["importados", "importados"], ["painel", "painel"], ["clube", "clube"], ["fila", "minha fila"]];
+  const ABAS = [["pauta", "pauta"], ["semana", "revisão da semana"], ["mes", "revisão do mês"], ...ORDEM_TEMAS.map((k) => [k, TEMAS[k].nome]), ["fronteira", "horizonte lateral"], ["radar", "radar"], ["importados", "importados"], ["painel", "painel"], ["clube", "clube"], ["fila", "minha fila"]];
   const ESTADOS = { ok: ["ok", "●"], atencao: ["atenção", "▲"], critico: ["crítico", "■"], neutro: ["sem meta", "–"] };
   // Ciclo de vida: tudo o que o radar traz circula duas semanas nas abas de tema; depois vai para o
   // vault (se importa) ou é apagado. "Importa" = alta importância, ou alguém do grupo avaliou.
@@ -962,6 +1064,7 @@ body { padding-bottom: 78px; }
     selDia: null, meusSinais: {}, verTudoDia: false,
     lendo: null, texto: {}, meta: {}, anotMinhas: {}, anotTodas: [], pergunta: "", resposta: "", perguntando: false,
     radarCultural: null, selEdicaoFronteira: null, selMes: null, filtroMesTema: "todos", verTudoMes: {},
+    revisoes: null, selSemana: null, filtroSemanaTema: "todos", verSecundariosSemana: {}, verSecundariosMes: {},
     catalogoTodos: [], meuCatalogo: {}, diaTema: {}, verTudoTema: {}, importados: [],
     estado: { marcas: {}, fichas: {} }, triagem: {},
     carregou: {}, aba: "pauta", rasc: null, msg: "",
@@ -1625,6 +1728,203 @@ body { padding-bottom: 78px; }
 
     return [cabeca, topo, faixaAudioSintese, secDestaques, secOutros].filter(Boolean);
   }
+  function obsidianChips(obs) {
+    if (!obs || typeof obs !== "object") return null;
+    const chips = [];
+    for (const m of arr(obs.mocs)) {
+      chips.push(h("a", { class: "obs-chip", href: m.uri, title: `Abrir MOC no Obsidian: ${m.titulo}` }, `🗺 ${m.codigo || m.id}`));
+    }
+    for (const p of arr(obs.pontes)) {
+      chips.push(h("a", { class: "obs-chip obs-ponte", href: p.uri, title: `Ponte Epistêmica no Obsidian: ${p.titulo}` }, `🌉 ${str(p.titulo).replace(/^\d+\.\s*/, "")}`));
+    }
+    for (const hp of arr(obs.hipoteses)) {
+      chips.push(h("a", { class: "obs-chip obs-hip", href: hp.uri, title: `Hipótese no Obsidian: ${hp.titulo}` }, `🧠 ${str(hp.titulo)}`));
+    }
+    for (const ex of arr(obs.experimentos)) {
+      const ico = ex.tipo === "parecer" ? "📝" : "🧪";
+      chips.push(h("a", { class: "obs-chip", href: ex.uri, title: `Nota do cofre LUCHM_Brain: ${ex.titulo}` }, `${ico} ${str(ex.titulo)}`));
+    }
+    if (obs.paper_note && obs.paper_note.uri) {
+      chips.push(h("a", { class: "obs-chip obs-paper", href: obs.paper_note.uri, title: "Abrir nota completa deste artigo no Obsidian (LUCHM_Brain)" }, "📄 Nota no Obsidian"));
+    }
+    if (!chips.length) return null;
+    return h("div", { class: "obs-bar" },
+      h("span", { class: "obs-label" }, "Obsidian · LUCHM_Brain"),
+      ...chips);
+  }
+  function barraFunil(ativo, { nDia, nSem, nMes, descDia, descSem, descMes }) {
+    return h("section", { class: "wrap", style: "padding-top:12px;" },
+      h("div", { class: "funil-bar", role: "navigation", "aria-label": "Funil progressivo de curadoria" },
+        h("button", { type: "button", class: `funil-step${ativo === "pauta" ? " ativo" : ""}`, onclick: () => trocar("pauta") },
+          h("span", { class: "f-etapa" }, "1 · Diário (Pauta / Radar)"),
+          h("span", { class: "f-num" }, nDia != null ? `~${nDia} artigos/dia` : "Volume amplo"),
+          h("span", { class: "f-desc" }, descDia || "Varredura completa e triagem rápida")),
+        h("span", { class: "funil-seta", "aria-hidden": "true" }, "→"),
+        h("button", { type: "button", class: `funil-step${ativo === "semana" ? " ativo" : ""}`, onclick: () => trocar("semana") },
+          h("span", { class: "f-etapa" }, "2 · Revisão da Semana"),
+          h("span", { class: "f-num" }, nSem != null ? `${nSem} que não podiam passar` : "Top 10 / semana"),
+          h("span", { class: "f-desc" }, descSem || "Contextualização cruzada + links Obsidian")),
+        h("span", { class: "funil-seta", "aria-hidden": "true" }, "→"),
+        h("button", { type: "button", class: `funil-step${ativo === "mes" ? " ativo" : ""}`, onclick: () => trocar("mes") },
+          h("span", { class: "f-etapa" }, "3 · Revisão do Mês"),
+          h("span", { class: "f-num" }, nMes != null ? `${nMes} essenciais do mês` : "Top 10 / mês"),
+          h("span", { class: "f-desc" }, descMes || "Discussão aprofundada + Pontes Epistêmicas"))));
+  }
+  function semanaIsoDe(iso) {
+    const m = str(iso).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (!m) return "";
+    const d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+    const day = d.getUTCDay() || 7;
+    d.setUTCDate(d.getUTCDate() + 4 - day);
+    const yearStart = new Date(Date.UTC(d.getUTCFullYear(), 0, 1));
+    const wk = Math.ceil((((d - yearStart) / 86400000) + 1) / 7);
+    return `${d.getUTCFullYear()}-W${String(wk).padStart(2, "0")}`;
+  }
+  function semanasFallback() {
+    const porSem = new Map();
+    for (const a of S.artigos) {
+      if (a.programa === "Aviso Editorial / Retratação") continue;
+      const iso = str(a.visto_em || a.entrou_em || a.data_fonte).slice(0, 10);
+      const wk = semanaIsoDe(iso);
+      if (!wk) continue;
+      if (!porSem.has(wk)) porSem.set(wk, []);
+      porSem.get(wk).push(a);
+    }
+    return [...porSem.entries()].sort((a, b) => b[0].localeCompare(a[0])).map(([wk, todos]) => {
+      const eleg = todos.filter((a) => str(a.importancia) === "alta" || noCatalogo(a._id)).sort((a, b) => (b.score || 0) - (a.score || 0));
+      const sel = eleg.slice(0, 10);
+      const sec = eleg.slice(10).map((a) => a._id);
+      return {
+        id: wk,
+        rotulo: wk,
+        funil: { total_triado: todos.length, alta_total: eleg.length, selecionados: sel.length, taxa_filtro_pct: todos.length ? Math.round((1 - sel.length / todos.length) * 100) : 0 },
+        panorama: `Dos ${todos.length} artigos registrados em ${wk}, estes ${sel.length} são os de maior relevância para o LUCHM.`,
+        mocs_ativos: [], pontes_ativas: [],
+        itens: sel.map((a, idx) => ({
+          id: a._id, rank: idx + 1, data: str(a.visto_em || a.entrou_em).slice(0, 10),
+          score: a.score || 0, score_revisao: a.score || 0, motivos: [`Score LUCHM ${a.score || 0}`],
+          contextualizacao: {
+            por_que_importa: `Artigo de alta prioridade em ${a.programa || "LUCHM"} (score ${a.score || 0}).`,
+            racional: str((a.resumo_blocos || {}).racional || a.resumo),
+            achados: str((a.resumo_blocos || {}).resultados),
+            implicacao_luchm: str((a.resumo_blocos || {}).implicacoes || a.implicacao),
+            cruzamento_semana: "", faisca: str((a.resumo_blocos || {}).faisca_lateral || a.faisca_lateral),
+          },
+          obsidian: null,
+        })),
+        secundarios: sec,
+      };
+    });
+  }
+  function blocoRevisaoSemana() {
+    const rev = S.revisoes;
+    const semanas = (rev && arr(rev.semanas).length) ? arr(rev.semanas) : semanasFallback();
+    const semSel = semanas.find((s) => s.id === S.selSemana) || semanas[0] || null;
+    const mesesRev = (rev && arr(rev.meses)) || [];
+    const mesAtual = mesesRev[0] || null;
+    const filtro = S.filtroSemanaTema || "todos";
+    const itensBase = semSel ? arr(semSel.itens).map((it) => ({ it, a: porId(it.id) })).filter((x) => x.a) : [];
+    const itensFilt = filtro === "todos" ? itensBase : itensBase.filter(({ a }) => str(a.tema) === filtro);
+    const totalObsLinks = itensBase.reduce((acc, { it }) => acc + ((it.obsidian && it.obsidian.total_links) || 0), 0);
+
+    const cabeca = h("section", { class: "wrap cabeca", "data-tema": "semana" },
+      h("div", { style: "min-width:0" },
+        h("p", { class: "kick mono" }, `Revisão da Semana · ${semSel ? semSel.rotulo : "Acervo LUCHM"}`),
+        h("h2", null, "o que não podia passar"),
+        h("p", { class: "lede" }, "Filtro intermediário entre o radar diário e o cânone mensal: os artigos importantes da semana que não deveriam ter escapado, já com contextualização cruzada e conexões ao Obsidian (LUCHM_Brain)."),
+        semanas.length ? h("div", { class: "dias" },
+          h("label", { for: "sel-sem-rev" }, "Semana"),
+          h("select", { id: "sel-sem-rev", onchange: (e) => { S.selSemana = e.target.value; S.filtroSemanaTema = "todos"; render(); } },
+            semanas.map((s, i) => h("option", { value: s.id, selected: semSel && s.id === semSel.id ? true : null },
+              `${s.rotulo}${i === 0 ? " (atual)" : ""} — ${plural(arr(s.itens).length, "artigo", "artigos")} de ${s.funil.total_triado}`))),
+          h("span", { class: "conta" }, `${plural(semanas.length, "semana", "semanas")} no arquivo`)) : null,
+        h("div", { class: "mes-filtros", role: "group", "aria-label": "Filtrar revisão semanal por tema" },
+          h("button", { type: "button", class: "mes-filtro-btn", "aria-pressed": String(filtro === "todos"), onclick: () => { S.filtroSemanaTema = "todos"; render(); } }, `Todos (${itensBase.length})`),
+          ...ORDEM_TEMAS.map((tk) => {
+            const cnt = itensBase.filter(({ a }) => str(a.tema) === tk).length;
+            return h("button", { type: "button", class: "mes-filtro-btn", "aria-pressed": String(filtro === tk), onclick: () => { S.filtroSemanaTema = tk; render(); } }, `${TEMAS[tk].nome} (${cnt})`);
+          }))),
+      h("div", { class: "placar" },
+        h("p", { class: "mono", style: "color:var(--muted)" }, "Funil Semanal"),
+        h("div", null, h("span", null, "Selecionados"), h("b", null, semSel ? semSel.funil.selecionados : 0)),
+        h("div", null, h("span", null, "Alta na semana"), h("b", null, semSel ? semSel.funil.alta_total : 0)),
+        h("div", null, h("span", null, "Total triado"), h("b", null, semSel ? semSel.funil.total_triado : 0)),
+        h("div", null, h("span", null, "Links Obsidian"), h("b", null, totalObsLinks))));
+
+    if (!S.carregou.artigos) return [cabeca, estado("carregando revisão da semana", "Os artigos selecionados da semana aparecem assim que o acervo responder.")];
+    if (!semSel) return [cabeca, estado("nenhuma semana encontrada", "Aguarde a próxima captura da rotina diária.")];
+
+    const partes = [
+      cabeca,
+      barraFunil("semana", {
+        nDia: mesAtual ? mesAtual.funil.media_diaria : S.artigos.filter((a) => diaDe(a) === diaAtual()).length,
+        nSem: semSel.funil.selecionados,
+        nMes: mesAtual ? mesAtual.funil.selecionados : 10,
+        descSem: `Top ${semSel.funil.selecionados} de ${semSel.funil.total_triado} (${semSel.funil.taxa_filtro_pct}% filtrados)`,
+      }),
+    ];
+
+    partes.push(h("section", { class: "wrap secao", "data-tema": "semana", style: "padding-bottom:6px;" },
+      h("div", { class: "rev-pontes-box" },
+        h("strong", { class: "mono", style: "color:var(--t);" }, "🧭 Panorama da Semana & Conexões do Cofre"),
+        h("p", { style: "font-size:13.5px; line-height:1.5; color:var(--ink);" }, str(semSel.panorama)),
+        semSel.funil.so_vault ? h("p", { class: "mono", style: "font-size:10.5px; color:var(--muted);" }, "Nota: semana anterior à janela rolante de 14 dias (apenas artigos de alta prioridade preservados no Vault).") : null,
+        arr(semSel.mocs_ativos).length ? h("div", { style: "display:flex; flex-wrap:wrap; gap:6px; align-items:center;" },
+          h("span", { class: "obs-label" }, "MOCs ativos"),
+          ...arr(semSel.mocs_ativos).map((m) => h("a", { class: "obs-chip", href: m.uri, title: m.titulo }, `🗺 ${m.codigo || m.id} · ${m.titulo}`))) : null)));
+
+    if (!itensFilt.length) {
+      partes.push(estado("nenhum artigo neste filtro", "Escolha outro tema ou outra semana acima."));
+      return partes;
+    }
+
+    partes.push(h("section", { class: "wrap secao", "data-tema": "semana" },
+      h("div", { class: "sec-head" },
+        h("span", { class: "num", "aria-hidden": "true" }, String(itensFilt.length).padStart(2, "0")),
+        h("h3", null, filtro === "todos" ? "artigos que não deveriam ter passado" : `revisão semanal em ${TEMAS[filtro].nome}`),
+        h("p", null, "Ordenados por score de revisão (LUCHM + alto impacto + favoritos/fichas + vínculo com o Obsidian).")),
+      h("div", { class: "rev-lista" }, itensFilt.map(({ it, a }) => {
+        const ctx = it.contextualizacao || {};
+        const link = safeUrl(a.link_original);
+        const cat = noCatalogo(a._id);
+        return h("article", { class: "rev-card", "data-tema": str(a.tema) || "semana" },
+          h("div", { class: "rev-head" },
+            h("div", { class: "rev-head-left" },
+              h("span", { class: "mes-rank-badge" }, `#${it.rank} · Rev ${it.score_revisao}`),
+              h("span", { class: "rev-meta" }, [it.data ? dataCurta(it.data) : "", str(a.programa)].filter(Boolean).join(" · "))),
+            h("div", { class: "rev-motivos" }, arr(it.motivos).slice(0, 4).map((m) => h("span", { class: "rev-motivo" }, str(m))))),
+          h("h4", { class: "rev-tit" }, str(a.titulo)),
+          h("p", { class: "rev-meta" }, [str(a.autores).split(",").slice(0, 3).join(", "), str(a.revista), str(a.ano), a.pmid ? `PMID ${a.pmid}` : ""].filter(Boolean).join(" · ")),
+          ctx.por_que_importa ? h("div", { class: "rev-porque" }, h("strong", null, "Por que não podia passar: "), str(ctx.por_que_importa)) : null,
+          h("div", { class: "rev-grade" },
+            ctx.racional ? h("div", { class: "rev-secao-item" }, h("span", { class: "rev-secao-rot" }, "🎯 Contexto & Pergunta"), h("p", { class: "rev-secao-txt" }, str(ctx.racional))) : null,
+            ctx.achados ? h("div", { class: "rev-secao-item" }, h("span", { class: "rev-secao-rot" }, "📊 Achados Principais"), h("p", { class: "rev-secao-txt" }, str(ctx.achados))) : null,
+            ctx.implicacao_luchm ? h("div", { class: "rev-secao-item" }, h("span", { class: "rev-secao-rot" }, "💡 Implicação LUCHM"), h("p", { class: "rev-secao-txt" }, str(ctx.implicacao_luchm))) : null,
+            ctx.cruzamento_semana ? h("div", { class: "rev-secao-item" }, h("span", { class: "rev-secao-rot" }, "🔗 Cruzamento na Semana"), h("p", { class: "rev-secao-txt" }, str(ctx.cruzamento_semana))) : null),
+          obsidianChips(it.obsidian),
+          h("div", { class: "rev-acoes" },
+            h("button", { type: "button", class: "rev-btn-prim", onclick: () => abrirLeitor(a._id) }, "Abrir dossiê completo ↗"),
+            h("button", { type: "button", class: "rev-btn-sec", onclick: () => alternarCatalogo(a._id) }, cat ? "★ Salvo" : "☆ Salvar"),
+            h("button", { type: "button", class: "rev-btn-sec", onclick: () => marcar(a._id, arquivado(a._id) ? "" : "arquivado") }, arquivado(a._id) ? "Desarquivar" : "Arquivar"),
+            link ? h("a", { class: "rev-btn-sec", href: link, target: "_blank", rel: "noopener" }, "Artigo original ↗") : null));
+      }))));
+
+    const secIds = arr(semSel.secundarios);
+    if (secIds.length) {
+      const expandir = !!S.verSecundariosSemana[semSel.id];
+      const secArts = secIds.map(porId).filter(Boolean);
+      partes.push(h("section", { class: "wrap secao", "data-tema": "semana", style: "padding-top:0;" },
+        h("div", { class: "sec-head" },
+          h("span", { class: "num", "aria-hidden": "true" }, String(secArts.length).padStart(2, "0")),
+          h("h3", null, "outros de alta prioridade na semana"),
+          h("p", null, "Fora do corte principal de revisão, mas preservados para consulta rápida.")),
+        expandir ? h("div", { class: "fichas fichas-duas-colunas" }, secArts.map((a) => h("div", null, cardArtigo(a)))) : null,
+        h("button", { type: "button", class: "mk", style: "margin-top:10px;", onclick: () => { S.verSecundariosSemana = { ...S.verSecundariosSemana, [semSel.id]: !expandir }; render(); } },
+          expandir ? "Recolher lista secundária" : `Mostrar mais ${secArts.length} artigos de alta prioridade desta semana`)));
+    }
+
+    return partes;
+  }
   function mesDe(a) {
     const iso = str(a.visto_em || a.entrou_em || a.data_fonte).slice(0, 7);
     return /^\d{4}-\d{2}$/.test(iso) ? iso : "";
@@ -1635,96 +1935,154 @@ body { padding-bottom: 78px; }
     return `${MESES_EXT[+m[2] - 1]} de ${m[1]}`;
   }
   function essenciaisDoMes(ym) {
+    if (S.revisoes && arr(S.revisoes.meses).length) {
+      const m = S.revisoes.meses.find((x) => x.id === ym);
+      if (m) return arr(m.itens).map((it) => porId(it.id)).filter(Boolean);
+    }
     return S.artigos
       .filter((a) => mesDe(a) === ym && a.programa !== "Aviso Editorial / Retratação" && (str(a.importancia) === "alta" || a.prioridade === "essencial"))
-      .sort((a, b) => ((b.score || 0) - (a.score || 0)) || str(b.visto_em || b.entrou_em).localeCompare(str(a.visto_em || a.entrou_em)));
+      .sort((a, b) => ((b.score || 0) - (a.score || 0)) || str(b.visto_em || b.entrou_em).localeCompare(str(a.visto_em || a.entrou_em)))
+      .slice(0, 10);
   }
   function blocoDestaquesMes() {
-    const mesesDisp = [...new Set(S.artigos.map(mesDe).filter(Boolean))].sort().reverse();
+    const rev = S.revisoes;
+    const mesesRev = (rev && arr(rev.meses)) || [];
+    const mesesDisp = mesesRev.length ? mesesRev.map((m) => m.id) : [...new Set(S.artigos.map(mesDe).filter(Boolean))].sort().reverse();
     const mesSel = mesesDisp.includes(str(S.selMes)) ? str(S.selMes) : (mesesDisp[0] || "");
-    const todosMes = S.artigos.filter((a) => mesDe(a) === mesSel && a.programa !== "Aviso Editorial / Retratação");
-    const essMes = essenciaisDoMes(mesSel);
+    const mesObj = mesesRev.find((m) => m.id === mesSel) || null;
     const filtro = S.filtroMesTema || "todos";
-    const essFiltrados = filtro === "todos" ? essMes : essMes.filter((a) => str(a.tema) === filtro);
-    const progsUnicos = [...new Set(essMes.map((a) => str(a.programa)).filter(Boolean))];
-    const catalogadosMes = todosMes.filter((a) => noCatalogo(a._id)).length;
+
+    const itensBase = mesObj
+      ? arr(mesObj.itens).map((it) => ({ it, a: porId(it.id) })).filter((x) => x.a)
+      : essenciaisDoMes(mesSel).map((a, idx) => ({
+          a,
+          it: {
+            id: a._id, rank: idx + 1, data: str(a.visto_em || a.entrou_em).slice(0, 10),
+            score: a.score || 0, score_revisao: a.score || 0, motivos: [`Score LUCHM ${a.score || 0}`],
+            discussao: {
+              racional: str((a.resumo_blocos || {}).racional || a.resumo),
+              metodologia: str((a.resumo_blocos || {}).metodologia || a.metodo),
+              achados: str((a.resumo_blocos || {}).resultados),
+              implicacao_estrategica: str((a.resumo_blocos || {}).implicacoes || a.implicacao),
+              dialogo_obsidian: "",
+              faisca_lateral: str((a.resumo_blocos || {}).faisca_lateral || a.faisca_lateral),
+            },
+            obsidian: null,
+          },
+        }));
+    const itensFilt = filtro === "todos" ? itensBase : itensBase.filter(({ a }) => str(a.tema) === filtro);
+    const totalTriado = mesObj ? mesObj.funil.total_triado : S.artigos.filter((a) => mesDe(a) === mesSel && a.programa !== "Aviso Editorial / Retratação").length;
+    const altaTotal = mesObj ? mesObj.funil.alta_total : S.artigos.filter((a) => mesDe(a) === mesSel && str(a.importancia) === "alta").length;
+    const semAtual = (rev && arr(rev.semanas)[0]) || null;
 
     const cabeca = h("section", { class: "wrap cabeca", "data-tema": "mes" },
       h("div", { style: "min-width:0" },
-        h("p", { class: "kick mono" }, `Curadoria Mensal · ${mesSel ? nomeMesAno(mesSel) : "Acervo LUCHM"}`),
-        h("h2", null, "destaques do mês"),
-        h("p", { class: "lede" }, "Síntese mensal dos estudos essenciais (alta prioridade) capturados pela rotina v6 e ancorados nos 7 programas do LUCHM, ordenados por score de relevância experimental."),
+        h("p", { class: "kick mono" }, `Revisão do Mês · ${mesSel ? nomeMesAno(mesSel) : "Acervo LUCHM"}`),
+        h("h2", null, "os artigos essenciais"),
+        h("p", { class: "lede" }, "Afunilamento máximo da curadoria: apenas os estudos essenciais que definem decisões, protocolos ou hipóteses do mês no LUCHM — com discussão aprofundada e diálogo direto com o grafo do Obsidian."),
         mesesDisp.length ? h("div", { class: "dias" },
-          h("label", { for: "sel-mes-dest" }, "Mês da curadoria"),
-          h("select", { id: "sel-mes-dest", onchange: (e) => { S.selMes = e.target.value; S.verTudoMes = {}; render(); } },
+          h("label", { for: "sel-mes-dest" }, "Mês da revisão"),
+          h("select", { id: "sel-mes-dest", onchange: (e) => { S.selMes = e.target.value; S.filtroMesTema = "todos"; render(); } },
             mesesDisp.map((m, i) => {
-              const nEss = essenciaisDoMes(m).length;
+              const mo = mesesRev.find((x) => x.id === m);
+              const nEss = mo ? mo.funil.selecionados : essenciaisDoMes(m).length;
+              const tot = mo ? mo.funil.total_triado : 0;
               return h("option", { value: m, selected: m === mesSel ? true : null },
-                `${nomeMesAno(m)}${i === 0 ? " (mês atual)" : ""} — ${plural(nEss, "essencial", "essenciais")}`);
+                `${nomeMesAno(m)}${i === 0 ? " (atual)" : ""} — ${plural(nEss, "essencial", "essenciais")}${tot ? ` de ${tot}` : ""}`);
             })),
           h("span", { class: "conta" }, `${plural(mesesDisp.length, "mês", "meses")} arquivados`)) : null,
         h("div", { class: "mes-filtros", role: "group", "aria-label": "Filtrar por eixo temático" },
-          h("button", {
-            type: "button", class: "mes-filtro-btn", "aria-pressed": String(filtro === "todos"),
-            onclick: () => { S.filtroMesTema = "todos"; render(); }
-          }, `Todos (${essMes.length})`),
+          h("button", { type: "button", class: "mes-filtro-btn", "aria-pressed": String(filtro === "todos"), onclick: () => { S.filtroMesTema = "todos"; render(); } }, `Todos (${itensBase.length})`),
           ...ORDEM_TEMAS.map((tk) => {
-            const cnt = essMes.filter((a) => str(a.tema) === tk).length;
-            return h("button", {
-              type: "button", class: "mes-filtro-btn", "aria-pressed": String(filtro === tk),
-              onclick: () => { S.filtroMesTema = tk; render(); }
-            }, `${TEMAS[tk].nome} (${cnt})`);
+            const cnt = itensBase.filter(({ a }) => str(a.tema) === tk).length;
+            return h("button", { type: "button", class: "mes-filtro-btn", "aria-pressed": String(filtro === tk), onclick: () => { S.filtroMesTema = tk; render(); } }, `${TEMAS[tk].nome} (${cnt})`);
           }))),
       h("div", { class: "placar" },
-        h("p", { class: "mono", style: "color:var(--muted)" }, mesSel ? nomeMesAno(mesSel) : "Resumo"),
-        h("div", null, h("span", null, "Essenciais no mês"), h("b", null, essMes.length)),
-        h("div", null, h("span", null, "Total triado"), h("b", null, todosMes.length)),
-        h("div", null, h("span", null, "Programas ativos"), h("b", null, progsUnicos.length)),
-        h("div", null, h("span", null, "No catálogo"), h("b", null, catalogadosMes))));
+        h("p", { class: "mono", style: "color:var(--muted)" }, "Funil Mensal"),
+        h("div", null, h("span", null, "Essenciais"), h("b", null, itensBase.length)),
+        h("div", null, h("span", null, "Alta no mês"), h("b", null, altaTotal)),
+        h("div", null, h("span", null, "Total triado"), h("b", null, totalTriado)),
+        h("div", null, h("span", null, "Pontes Obsidian"), h("b", null, mesObj ? arr(mesObj.pontes_ativas).length : 0))));
 
-    if (!S.carregou.artigos) return [cabeca, estado("carregando destaques do mês", "Os artigos essenciais do mês aparecem aqui assim que o acervo responder.")];
-    if (!essFiltrados.length) return [cabeca, estado("nenhum destaque neste filtro", "Escolha outro eixo temático ou outro mês acima.")];
+    if (!S.carregou.artigos) return [cabeca, estado("carregando revisão do mês", "Os artigos essenciais do mês aparecem aqui assim que o acervo responder.")];
 
-    const podio = essFiltrados.slice(0, 8);
-    const restantes = essFiltrados.slice(8);
-    const partes = [cabeca];
+    const partes = [
+      cabeca,
+      barraFunil("mes", {
+        nDia: mesObj ? mesObj.funil.media_diaria : null,
+        nSem: semAtual ? semAtual.funil.selecionados : 10,
+        nMes: itensBase.length,
+        descMes: mesObj ? `Top ${mesObj.funil.selecionados} de ${mesObj.funil.total_triado} (${mesObj.funil.taxa_filtro_pct}% filtrados)` : "Apenas os essenciais do mês",
+      }),
+    ];
+
+    if (mesObj) {
+      partes.push(h("section", { class: "wrap secao", "data-tema": "mes", style: "padding-bottom:6px;" },
+        h("div", { class: "rev-pontes-box" },
+          h("strong", { class: "mono", style: "color:var(--t);" }, "🌉 Síntese Estratégica & Pontes Epistêmicas do Mês (Obsidian)"),
+          h("p", { style: "font-size:13.5px; line-height:1.52; color:var(--ink);" }, str(mesObj.sintese)),
+          mesObj.funil.so_vault ? h("p", { class: "mono", style: "font-size:10.5px; color:var(--muted);" }, "Nota: mês anterior à janela rolante de 14 dias (apenas artigos de alta prioridade preservados no Vault).") : null,
+          arr(mesObj.pontes_ativas).length ? h("div", { class: "rev-pontes-grid" },
+            arr(mesObj.pontes_ativas).map((p) => h("div", { class: "rev-ponte-card" },
+              h("h4", null, str(p.titulo)),
+              h("p", null, str(p.conexao)),
+              h("a", { class: "obs-chip obs-ponte", href: p.uri, style: "align-self:flex-start;" }, "🌉 Abrir no Obsidian")))) : null,
+          arr(mesObj.hipoteses_ativas).length ? h("div", { style: "display:flex; flex-wrap:wrap; gap:6px; align-items:center;" },
+            h("span", { class: "obs-label" }, "Hipóteses em diálogo"),
+            ...arr(mesObj.hipoteses_ativas).map((hp) => h("a", { class: "obs-chip obs-hip", href: hp.uri, title: hp.pergunta || hp.titulo }, `🧠 ${str(hp.titulo)}`))) : null)));
+    }
+
+    if (!itensFilt.length) {
+      partes.push(estado("nenhum essencial neste filtro", "Escolha outro eixo temático ou outro mês acima."));
+      return partes;
+    }
 
     partes.push(h("section", { class: "wrap secao", "data-tema": "mes" },
       h("div", { class: "sec-head" },
-        h("span", { class: "num", "aria-hidden": "true" }, String(podio.length).padStart(2, "0")),
-        h("h3", null, filtro === "todos" ? "pódio do mês — maiores scores LUCHM" : `pódio do mês em ${TEMAS[filtro].nome}`),
-        h("p", null, `Os ${podio.length} artigos de maior impacto e aderência experimental em ${nomeMesAno(mesSel)}.`)),
-      h("div", { class: "fichas fichas-duas-colunas" },
-        podio.map((a, idx) => h("div", null,
-          h("div", { class: "mes-rank-bar" },
-            h("span", { class: "mes-rank-badge" }, `#${idx + 1} · Score ${a.score || "—"}`),
-            h("span", null, [a.visto_em ? dataCurta(a.visto_em) : "", a.programa || ""].filter(Boolean).join(" · "))),
-          cardArtigo(a))))));
+        h("span", { class: "num", "aria-hidden": "true" }, String(itensFilt.length).padStart(2, "0")),
+        h("h3", null, filtro === "todos" ? `cânone essencial — ${nomeMesAno(mesSel)}` : `essenciais do mês em ${TEMAS[filtro].nome}`),
+        h("p", null, "Discussão completa em profundidade editorial com diálogo direto ao grafo LUCHM_Brain.")),
+      h("div", { class: "rev-lista" }, itensFilt.map(({ it, a }) => {
+        const d = it.discussao || {};
+        const link = safeUrl(a.link_original);
+        const cat = noCatalogo(a._id);
+        return h("article", { class: "rev-card essencial-mes", "data-tema": str(a.tema) || "mes" },
+          h("div", { class: "rev-head" },
+            h("div", { class: "rev-head-left" },
+              h("span", { class: "mes-rank-badge" }, `#${it.rank} Essencial · Rev ${it.score_revisao}`),
+              h("span", { class: "rev-meta" }, [it.data ? dataCurta(it.data) : "", str(a.programa)].filter(Boolean).join(" · "))),
+            h("div", { class: "rev-motivos" }, arr(it.motivos).slice(0, 4).map((m) => h("span", { class: "rev-motivo" }, str(m))))),
+          h("h4", { class: "rev-tit" }, str(a.titulo)),
+          h("p", { class: "rev-meta" }, [str(a.autores).split(",").slice(0, 4).join(", "), str(a.revista), str(a.ano), a.pmid ? `PMID ${a.pmid}` : ""].filter(Boolean).join(" · ")),
+          d.dialogo_obsidian ? h("div", { class: "rev-dialogo" },
+            h("span", { class: "rev-secao-rot" }, "🧠 Diálogo Epistêmico & Conexão Obsidian"),
+            h("p", { class: "rev-secao-txt" }, str(d.dialogo_obsidian))) : null,
+          h("div", { class: "rev-grade" },
+            d.racional ? h("div", { class: "rev-secao-item" }, h("span", { class: "rev-secao-rot" }, "1 · Racional & Pergunta"), h("p", { class: "rev-secao-txt" }, str(d.racional))) : null,
+            d.metodologia ? h("div", { class: "rev-secao-item" }, h("span", { class: "rev-secao-rot" }, "2 · Metodologia & Modelos"), h("p", { class: "rev-secao-txt" }, str(d.metodologia))) : null,
+            d.achados ? h("div", { class: "rev-secao-item" }, h("span", { class: "rev-secao-rot" }, "3 · Principais Achados"), h("p", { class: "rev-secao-txt" }, str(d.achados))) : null,
+            d.implicacao_estrategica ? h("div", { class: "rev-secao-item" }, h("span", { class: "rev-secao-rot" }, "4 · Implicação Estratégica LUCHM"), h("p", { class: "rev-secao-txt" }, str(d.implicacao_estrategica))) : null),
+          d.faisca_lateral ? h("div", { class: "rev-porque" }, h("strong", null, "5 · Faísca Lateral: "), str(d.faisca_lateral)) : null,
+          obsidianChips(it.obsidian),
+          h("div", { class: "rev-acoes" },
+            h("button", { type: "button", class: "rev-btn-prim", onclick: () => abrirLeitor(a._id) }, "Abrir dossiê completo ↗"),
+            h("button", { type: "button", class: "rev-btn-sec", onclick: () => alternarCatalogo(a._id) }, cat ? "★ Salvo" : "☆ Salvar"),
+            h("button", { type: "button", class: "rev-btn-sec", onclick: () => marcar(a._id, arquivado(a._id) ? "" : "arquivado") }, arquivado(a._id) ? "Desarquivar" : "Arquivar"),
+            link ? h("a", { class: "rev-btn-sec", href: link, target: "_blank", rel: "noopener" }, "Artigo original ↗") : null));
+      }))));
 
-    if (restantes.length) {
-      const porPrograma = new Map();
-      for (const a of restantes) {
-        const pNome = str(a.programa) || "Outros Programas LUCHM";
-        if (!porPrograma.has(pNome)) porPrograma.set(pNome, []);
-        porPrograma.get(pNome).push(a);
-      }
-      const gruposProg = [...porPrograma.entries()].sort((a, b) => b[1].length - a[1].length);
-      gruposProg.forEach(([pNome, lista], idx) => {
-        const chave = `${mesSel}-${filtro}-${pNome}`;
-        const mostrarTudo = !!S.verTudoMes[chave];
-        const TETO_MES = 6;
-        const visiveis = mostrarTudo ? lista : lista.slice(0, TETO_MES);
-        partes.push(h("section", { class: "wrap secao", "data-tema": "mes", style: "padding-top:0;" },
-          h("div", { class: "sec-head" },
-            h("span", { class: "num", "aria-hidden": "true" }, String(lista.length).padStart(2, "0")),
-            h("h3", null, pNome),
-            h("p", null, `${plural(lista.length, "estudo essencial adicional", "estudos essenciais adicionais")} em ${nomeMesAno(mesSel)}.`)),
-          h("div", { class: "fichas fichas-duas-colunas" }, visiveis.map((a) => h("div", null, cardArtigo(a)))),
-          !mostrarTudo && lista.length > TETO_MES
-            ? h("button", { class: "mk", type: "button", style: "margin-top:14px", onclick: () => { S.verTudoMes = { ...S.verTudoMes, [chave]: true }; render(); } },
-                `Mostrar todos os ${lista.length} artigos de ${pNome}`)
-            : null));
-      });
+    const secIds = mesObj ? arr(mesObj.secundarios) : [];
+    if (secIds.length) {
+      const expandir = !!S.verSecundariosMes[mesSel];
+      const secArts = secIds.map(porId).filter(Boolean);
+      partes.push(h("section", { class: "wrap secao", "data-tema": "mes", style: "padding-top:0;" },
+        h("div", { class: "sec-head" },
+          h("span", { class: "num", "aria-hidden": "true" }, String(secArts.length).padStart(2, "0")),
+          h("h3", null, "demais artigos de alta prioridade no mês"),
+          h("p", null, "Mantidos fora do top essencial para preservar foco analítico, disponíveis sob demanda.")),
+        expandir ? h("div", { class: "fichas fichas-duas-colunas" }, secArts.map((a) => h("div", null, cardArtigo(a)))) : null,
+        h("button", { type: "button", class: "mk", style: "margin-top:10px;", onclick: () => { S.verSecundariosMes = { ...S.verSecundariosMes, [mesSel]: !expandir }; render(); } },
+          expandir ? "Recolher fila secundária" : `Mostrar os outros ${secArts.length} artigos de alta prioridade de ${nomeMesAno(mesSel)}`)));
     }
 
     return partes;
@@ -3013,9 +3371,10 @@ body { padding-bottom: 78px; }
   /* ---------- render ---------- */
   function renderAbas() {
     const w = document.getElementById("abas");
-    const mesAtualIso = [...new Set(S.artigos.map(mesDe).filter(Boolean))].sort().reverse()[0] || "";
+    const mesAtualIso = (S.revisoes && arr(S.revisoes.meses)[0]) ? S.revisoes.meses[0].id : ([...new Set(S.artigos.map(mesDe).filter(Boolean))].sort().reverse()[0] || "");
+    const nSemAtual = (S.revisoes && arr(S.revisoes.semanas)[0]) ? arr(S.revisoes.semanas)[0].itens.length : (semanasFallback()[0] ? semanasFallback()[0].itens.length : 0);
     w.replaceChildren(...ABAS.map(([k, rot]) => {
-      const n = k === "pauta" ? 0 : k === "mes" ? (mesAtualIso ? essenciaisDoMes(mesAtualIso).length : 0) : (k === "fronteira" || k === "cultural") ? (S.radarCultural ? "revista" : 0) : k === "clube" ? S.sessoes.filter((s) => !str(s.apresentador) && str(s.data) >= new Date().toISOString().slice(0, 10)).length
+      const n = k === "pauta" ? 0 : k === "semana" ? nSemAtual : k === "mes" ? (mesAtualIso ? essenciaisDoMes(mesAtualIso).length : 0) : (k === "fronteira" || k === "cultural") ? (S.radarCultural ? "revista" : 0) : k === "clube" ? S.sessoes.filter((s) => !str(s.apresentador) && str(s.data) >= new Date().toISOString().slice(0, 10)).length
         : k === "fila" ? S.artigos.filter((a) => marcaDe(a._id) === "quero").length
         : k === "importados" ? S.importados.length
         : k === "radar" ? S.artigos.filter((a) => diaDe(a) === diaAtual()).length
@@ -3036,8 +3395,10 @@ body { padding-bottom: 78px; }
     desenharDlg();
     document.body.dataset.tema = S.aba === "pauta" ? "" : S.aba;
     const p = S.pauta;
+    const semAt = (S.revisoes && arr(S.revisoes.semanas).find((s) => s.id === S.selSemana)) || (S.revisoes && arr(S.revisoes.semanas)[0]) || null;
     document.getElementById("edline").textContent = S.aba === "pauta" && p ? `Semana de ${periodo(p.inicio, p.fim)}`
-      : S.aba === "mes" ? `Destaques do Mês · ${nomeMesAno(S.selMes || [...new Set(S.artigos.map(mesDe).filter(Boolean))].sort().reverse()[0] || "")}`
+      : S.aba === "semana" ? `Revisão da Semana · ${semAt ? semAt.rotulo : "O que não podia passar"}`
+      : S.aba === "mes" ? `Revisão do Mês · ${nomeMesAno(S.selMes || ((S.revisoes && arr(S.revisoes.meses)[0]) ? S.revisoes.meses[0].id : [...new Set(S.artigos.map(mesDe).filter(Boolean))].sort().reverse()[0] || ""))}`
       : (S.aba === "fronteira" || S.aba === "cultural") ? `Horizonte Lateral · ${(fronteiraAtual() || {}).edicao || "Revista Mensal"}` : S.aba === "clube" ? "Clube de leitura" : S.aba === "fila" ? "Sua fila"
       : S.aba === "importados" ? `Artigos Importados · ${S.importados.length} salvos`
       : S.aba === "radar" ? "Radar diário" : S.aba === "painel" ? "Painel do laboratório"
@@ -3046,7 +3407,7 @@ body { padding-bottom: 78px; }
     quem.textContent = S.msg ? S.msg : S.uid ? `Suas marcas e fichas ficam salvas${S.nomes[S.uid] ? " · " + S.nomes[S.uid] : ""}` : "Leitura sem conta: marcas valem só nesta visita";
     const main = document.getElementById("main");
     const y = window.scrollY;
-    const partes = S.aba === "pauta" ? blocoPauta() : S.aba === "mes" ? blocoDestaquesMes() : S.aba === "clube" ? blocoClube() : S.aba === "fila" ? blocoFila()
+    const partes = S.aba === "pauta" ? blocoPauta() : S.aba === "semana" ? blocoRevisaoSemana() : S.aba === "mes" ? blocoDestaquesMes() : S.aba === "clube" ? blocoClube() : S.aba === "fila" ? blocoFila()
       : S.aba === "importados" ? blocoImportados()
       : (S.aba === "fronteira" || S.aba === "cultural") ? blocoFronteira()
       : S.aba === "radar" ? blocoRadar() : S.aba === "painel" ? blocoPainel() : blocoTema(S.aba);
@@ -3296,6 +3657,17 @@ body { padding-bottom: 78px; }
       .then(imp => {
         if (imp && Array.isArray(imp.artigos)) {
           S.importados = imp.artigos;
+          render();
+        }
+      })
+      .catch(() => {});
+
+    // Carregar revisões progressivas (Semana & Mês) com conexões do Obsidian
+    fetch(`data/revisoes.json?t=${Date.now()}`)
+      .then(r => r.ok ? r.json() : null)
+      .then(rev => {
+        if (rev && typeof rev === "object") {
+          S.revisoes = rev;
           render();
         }
       })
@@ -3703,7 +4075,180 @@ body { padding-bottom: 78px; }
     }
     render();
     setupPersistentAudioListeners();
+    setupOfflineManager();
   })();
+
+  function setupOfflineManager() {
+    const dlg = document.getElementById("dlg-offline");
+    const btnOpen = document.getElementById("btn-offline-open");
+    const btnClose = document.getElementById("btn-offline-close");
+    const btnDl = document.getElementById("btn-offline-download");
+    const btnRef = document.getElementById("btn-offline-refresh");
+    const btnClear = document.getElementById("btn-offline-clear");
+    const chkAudio = document.getElementById("off-include-audio");
+    const progWrap = document.getElementById("off-progress-wrap");
+    const progBar = document.getElementById("off-progress-bar");
+    const progTxt = document.getElementById("off-progress-txt");
+    const statEstado = document.getElementById("off-stat-estado");
+    const statMb = document.getElementById("off-stat-mb");
+    const statData = document.getElementById("off-stat-data");
+    const offMsg = document.getElementById("off-msg");
+    const offDot = document.getElementById("offline-dot");
+    const offLabel = document.getElementById("offline-label");
+    const modeDesc = document.getElementById("offline-mode-desc");
+
+    const OFFLINE_CACHE = "bancada-luchm-offline-v1";
+    const isNative = () => !!(window.BancadaNative && typeof window.BancadaNative.downloadOfflineBundle === "function");
+
+    const fmtMb = (bytes) => {
+      const mb = (bytes || 0) / (1024 * 1024);
+      return mb >= 1 ? `${mb.toFixed(1)} MB` : `${Math.round((bytes || 0) / 1024)} KB`;
+    };
+    const fmtHora = (iso) => {
+      if (!iso) return "—";
+      try {
+        const d = new Date(iso);
+        return `${String(d.getDate()).padStart(2, "0")}/${String(d.getMonth() + 1).padStart(2, "0")} ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+      } catch (e) { return String(iso).slice(0, 10); }
+    };
+
+    if ("serviceWorker" in navigator && !isNative() && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+    }
+
+    async function atualizarStatusOffline() {
+      const online = navigator.onLine;
+      if (statEstado) statEstado.textContent = online ? "Online" : "Offline";
+      if (offDot) offDot.textContent = online ? "⬇" : "✈";
+
+      if (isNative()) {
+        if (modeDesc) modeDesc.textContent = "App Android nativo detectado: o pacote offline é salvo direto no armazenamento interno do aparelho e sobrevive sem conexão.";
+        try {
+          const st = JSON.parse(window.BancadaNative.getOfflineStatus() || "{}");
+          if (statMb) statMb.textContent = fmtMb(st.bytes || 0);
+          if (statData) statData.textContent = fmtHora(st.atualizado_em);
+          if (offLabel) offLabel.textContent = st.pronto ? "Offline ✓" : "Offline";
+        } catch (e) {}
+        return;
+      }
+
+      if ("caches" in window) {
+        try {
+          const cache = await caches.open(OFFLINE_CACHE);
+          const keys = await cache.keys();
+          let totalBytes = 0;
+          for (const k of keys) {
+            const resp = await cache.match(k);
+            if (!resp) continue;
+            const len = parseInt(resp.headers.get("content-length") || "0", 10);
+            if (len > 0) totalBytes += len;
+            else {
+              const blob = await resp.clone().blob();
+              totalBytes += blob.size;
+            }
+          }
+          if (statMb) statMb.textContent = fmtMb(totalBytes);
+          const savedAt = localStorage.getItem("bancada_offline_at") || "";
+          if (statData) statData.textContent = fmtHora(savedAt);
+          if (offLabel) offLabel.textContent = keys.length >= 4 ? "Offline ✓" : "Offline";
+        } catch (e) {}
+      }
+    }
+
+    window.__onOfflineProgress = (pct, label, done, total) => {
+      if (progWrap) progWrap.style.display = "flex";
+      if (progBar) progBar.style.width = `${Math.max(0, Math.min(100, pct || 0))}%`;
+      if (progTxt) progTxt.textContent = label || `${pct || 0}%`;
+      if (done) {
+        if (offMsg) offMsg.textContent = label || "✅ Pacote offline pronto!";
+        if (btnDl) { btnDl.disabled = false; btnDl.textContent = "⬇ Atualizar pacote offline"; }
+        atualizarStatusOffline();
+      }
+    };
+
+    async function baixarPacoteOffline() {
+      const incluirAudio = !!(chkAudio && chkAudio.checked);
+      if (btnDl) { btnDl.disabled = true; btnDl.textContent = "Baixando…"; }
+      if (offMsg) offMsg.textContent = "";
+      if (progWrap) progWrap.style.display = "flex";
+      if (progBar) progBar.style.width = "5%";
+      if (progTxt) progTxt.textContent = "Iniciando download…";
+
+      if (isNative()) {
+        window.BancadaNative.downloadOfflineBundle(incluirAudio);
+        return;
+      }
+
+      const lista = [
+        "index.html",
+        "manifest.webmanifest",
+        "icons/icon-192.png",
+        "icons/icon-512.png",
+        "data/edicao_atual.json",
+        "data/revisoes.json",
+        "data/obsidian_conexoes.json",
+        "data/interacoes.json",
+        "data/importados.json",
+        "audio/briefing_atual.txt",
+        "leitura/leitura_atual.epub",
+      ];
+      if (incluirAudio) lista.push("audio/briefing_atual.mp3");
+
+      try {
+        if (!("caches" in window)) throw new Error("Este navegador não suporta Cache API offline.");
+        const cache = await caches.open(OFFLINE_CACHE);
+        let ok = 0;
+        for (let i = 0; i < lista.length; i++) {
+          const item = lista[i];
+          const pct = Math.round(((i) / lista.length) * 100);
+          if (progBar) progBar.style.width = `${pct}%`;
+          if (progTxt) progTxt.textContent = `Baixando (${i + 1}/${lista.length}): ${item}`;
+          try {
+            const resp = await fetch(`${item}?offline=${Date.now()}`, { cache: "no-store" });
+            if (resp.ok) {
+              const urlNorm = new URL(item, location.href).href;
+              await cache.put(urlNorm, resp.clone());
+              ok++;
+            }
+          } catch (e) {}
+        }
+        localStorage.setItem("bancada_offline_at", new Date().toISOString());
+        if (progBar) progBar.style.width = "100%";
+        if (progTxt) progTxt.textContent = `Concluído: ${ok}/${lista.length} arquivos salvos para uso offline.`;
+        if (offMsg) offMsg.textContent = "✅ Tudo pronto! Você já pode ler e ouvir mesmo sem internet.";
+      } catch (e) {
+        if (offMsg) offMsg.textContent = `Erro: ${e.message || e}`;
+      } finally {
+        if (btnDl) { btnDl.disabled = false; btnDl.textContent = "⬇ Atualizar pacote offline"; }
+        atualizarStatusOffline();
+      }
+    }
+
+    async function limparCacheOffline() {
+      if (isNative()) {
+        window.BancadaNative.clearOfflineCache();
+        if (offMsg) offMsg.textContent = "Cache offline do app removido.";
+        atualizarStatusOffline();
+        return;
+      }
+      if ("caches" in window) {
+        await caches.delete(OFFLINE_CACHE);
+        localStorage.removeItem("bancada_offline_at");
+        if (offMsg) offMsg.textContent = "Cache offline removido.";
+        if (progWrap) progWrap.style.display = "none";
+        atualizarStatusOffline();
+      }
+    }
+
+    if (btnOpen && dlg) btnOpen.addEventListener("click", () => { atualizarStatusOffline(); dlg.showModal(); });
+    if (btnClose && dlg) btnClose.addEventListener("click", () => dlg.close());
+    if (btnDl) btnDl.addEventListener("click", baixarPacoteOffline);
+    if (btnRef) btnRef.addEventListener("click", atualizarStatusOffline);
+    if (btnClear) btnClear.addEventListener("click", limparCacheOffline);
+    window.addEventListener("online", atualizarStatusOffline);
+    window.addEventListener("offline", atualizarStatusOffline);
+    atualizarStatusOffline();
+  }
 })();
 </script>
 

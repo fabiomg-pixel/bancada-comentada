@@ -1,0 +1,77 @@
+name: Build APK Bancada Comentada
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - 'index.html'
+      - 'manifest.webmanifest'
+      - 'sw.js'
+      - 'icons/**'
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Configurar Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Embutir snapshot offline inicial em assets/www
+        run: |
+          DEST="android/app/src/main/assets/www"
+          rm -rf "$DEST"
+          mkdir -p "$DEST/data" "$DEST/icons" "$DEST/audio" "$DEST/leitura"
+          cp index.html manifest.webmanifest "$DEST/"
+          cp -r icons/* "$DEST/icons/"
+          for f in edicao_atual.json revisoes.json obsidian_conexoes.json interacoes.json importados.json; do
+            if [ -f "data/$f" ]; then cp "data/$f" "$DEST/data/"; fi
+          done
+          if [ -f "audio/briefing_atual.txt" ]; then cp "audio/briefing_atual.txt" "$DEST/audio/"; fi
+          if [ -f "leitura/leitura_atual.epub" ]; then cp "leitura/leitura_atual.epub" "$DEST/leitura/"; fi
+
+      - name: Compilar APK Release (assinado)
+        working-directory: android
+        run: |
+          gradle assembleRelease --no-daemon --stacktrace
+
+      - name: Preparar arquivo APK
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk BancadaComentada-LUCHM.apk
+          ls -lh BancadaComentada-LUCHM.apk
+
+      - name: Upload do APK como artefato
+        uses: actions/upload-artifact@v4
+        with:
+          name: BancadaComentada-LUCHM-APK
+          path: BancadaComentada-LUCHM.apk
+          retention-days: 90
+
+      - name: Publicar release fixa (apk-latest)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-latest
+          name: "Bancada Comentada APK (Última Versão)"
+          body: |
+            APK Android oficial da **Bancada Comentada — LUCHM/IBCCF/UFRJ**.
+
+            - Inclui snapshot offline inicial (edicao atual + revisão semanal e mensal + grafo Obsidian).
+            - Toque no botão **Offline** no topo do app para baixar a edição mais recente completa (incluindo o podcast MP3 do dia) para rodar 100% sem internet.
+            - Links `obsidian://` abrem notas direto no app Obsidian, se instalado no aparelho.
+          files: BancadaComentada-LUCHM.apk
+          make_latest: true

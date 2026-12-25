@@ -103,6 +103,16 @@ def executar():
         if code != 0 and err:
             print(f"   ⚠️ Aviso no enriquecimento: {err}")
 
+    # PASSO 4.5: Funil Progressivo (Revisão da Semana & Revisão do Mês + Conexões Obsidian)
+    revisoes_script = os.path.join(SCRIPTS_DIR, "gerar_revisoes.py")
+    if os.path.exists(revisoes_script):
+        print("\n[Passo 4.5/7] Atualizando revisões progressivas (Semana & Mês) com conexões do Obsidian...")
+        code, out, err = run_step([sys.executable, revisoes_script])
+        if code == 0:
+            print("   " + (out or "Revisões atualizadas.").replace("\n", "\n   "))
+        else:
+            print(f"   ⚠️ Aviso ao gerar revisões: {err}")
+
     # PASSO 5: Sincronização Curada e Não-Destrutiva com Obsidian (LUCHM_Brain)
     if os.path.exists(obsidian_script) and os.path.exists("/Users/fabiogomes/Documents/LUCHM_Brain"):
         print("\n[Passo 5/7] Sincronizando artigos essenciais e bookmarks com o Obsidian (LUCHM_Brain)...")

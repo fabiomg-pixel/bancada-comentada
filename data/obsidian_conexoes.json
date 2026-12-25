@@ -1,0 +1,1857 @@
+{
+  "vault": "LUCHM_Brain",
+  "disponivel": true,
+  "atualizado_em": "2026-12-25T10:44:37",
+  "resumo": {
+    "mocs": 14,
+    "hipoteses": 5,
+    "pontes": 4,
+    "experimentos_pareceres": 29,
+    "manuscritos": 49,
+    "papers_indexados": 209
+  },
+  "mocs": {
+    "MOC_00_LUCHM_Central": {
+      "id": "MOC_00_LUCHM_Central",
+      "codigo": "P00",
+      "titulo": "Segundo Cérebro LUCHM (Cofre Epistêmico)",
+      "path": "01_Atlas/MOC_00_LUCHM_Central.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_00_LUCHM_Central"
+    },
+    "MOC_01_Imunidade_e_Memoria": {
+      "id": "MOC_01_Imunidade_e_Memoria",
+      "codigo": "P01",
+      "titulo": "️ Programa 01: Imunidade Inata & Memória Imune",
+      "path": "01_Atlas/MOC_01_Imunidade_e_Memoria.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_01_Imunidade_e_Memoria"
+    },
+    "MOC_02_Alimentacao_Sanguinea_Aedes": {
+      "id": "MOC_02_Alimentacao_Sanguinea_Aedes",
+      "codigo": "P02",
+      "titulo": "️ Programa 02: Alimentação Sanguínea de Aedes & Imunometabolismo",
+      "path": "01_Atlas/MOC_02_Alimentacao_Sanguinea_Aedes.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_02_Alimentacao_Sanguinea_Aedes"
+    },
+    "MOC_03_Epidemiologia_de_Precisao": {
+      "id": "MOC_03_Epidemiologia_de_Precisao",
+      "codigo": "P03",
+      "titulo": "️ Programa 03: Epidemiologia de Precisão",
+      "path": "01_Atlas/MOC_03_Epidemiologia_de_Precisao.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_03_Epidemiologia_de_Precisao"
+    },
+    "MOC_04_PlasmoVet_Malaria": {
+      "id": "MOC_04_PlasmoVet_Malaria",
+      "codigo": "P04",
+      "titulo": "️ Programa 04: PlasmoVet & Malária",
+      "path": "01_Atlas/MOC_04_PlasmoVet_Malaria.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_04_PlasmoVet_Malaria"
+    },
+    "MOC_05_Ultraestrutura_e_Bioimagem": {
+      "id": "MOC_05_Ultraestrutura_e_Bioimagem",
+      "codigo": "P05",
+      "titulo": "️ Programa 05: Ultraestrutura Celular & Bioimagem Avançada",
+      "path": "01_Atlas/MOC_05_Ultraestrutura_e_Bioimagem.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_05_Ultraestrutura_e_Bioimagem"
+    },
+    "MOC_06_Xenovigilancia": {
+      "id": "MOC_06_Xenovigilancia",
+      "codigo": "P06",
+      "titulo": "️ Programa 06: Xenovigilância de Patógenos",
+      "path": "01_Atlas/MOC_06_Xenovigilancia.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_06_Xenovigilancia"
+    },
+    "MOC_07_SNC_Mosquitos": {
+      "id": "MOC_07_SNC_Mosquitos",
+      "codigo": "P07",
+      "titulo": "️ Programa 07: Sistema Nervoso Central & Neurobiologia de Vetores",
+      "path": "01_Atlas/MOC_07_SNC_Mosquitos.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_07_SNC_Mosquitos"
+    },
+    "MOC_08_Pragas_Agricolas_NEM": {
+      "id": "MOC_08_Pragas_Agricolas_NEM",
+      "codigo": "P08",
+      "titulo": "️ Programa 08: Pragas Agrícolas & Nematoides (NEM)",
+      "path": "01_Atlas/MOC_08_Pragas_Agricolas_NEM.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_08_Pragas_Agricolas_NEM"
+    },
+    "MOC_09_PolyP_Osso_Mesenquimal": {
+      "id": "MOC_09_PolyP_Osso_Mesenquimal",
+      "codigo": "P09",
+      "titulo": "️ Programa 09: Polifosfato em Osso e Célula Mesenquimal",
+      "path": "01_Atlas/MOC_09_PolyP_Osso_Mesenquimal.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_09_PolyP_Osso_Mesenquimal"
+    },
+    "MOC_10_Hemocitos_Intestino_Anticarsia_Bt": {
+      "id": "MOC_10_Hemocitos_Intestino_Anticarsia_Bt",
+      "codigo": "P10",
+      "titulo": "️ Programa 10: Hemócitos & Homeostase Intestinal — Anticarsia × Bt",
+      "path": "01_Atlas/MOC_10_Hemocitos_Intestino_Anticarsia_Bt.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_10_Hemocitos_Intestino_Anticarsia_Bt"
+    },
+    "MOC_11_PolyP_sem_VTC_Diplonemideos": {
+      "id": "MOC_11_PolyP_sem_VTC_Diplonemideos",
+      "codigo": "P11",
+      "titulo": "️ Programa 11: Polifosfato sem VTC em Diplonemídeos",
+      "path": "01_Atlas/MOC_11_PolyP_sem_VTC_Diplonemideos.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_11_PolyP_sem_VTC_Diplonemideos"
+    },
+    "MOC_PIV_Plataforma": {
+      "id": "MOC_PIV_Plataforma",
+      "codigo": "",
+      "titulo": "️ Plataforma de Imagem e Bioensaios (PIV)",
+      "path": "01_Atlas/MOC_PIV_Plataforma.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_PIV_Plataforma"
+    },
+    "MOC_PPGP_TBB_Gestao": {
+      "id": "MOC_PPGP_TBB_Gestao",
+      "codigo": "",
+      "titulo": "️ Coordenação PPGP-TBB (Ensino & Gestão)",
+      "path": "01_Atlas/MOC_PPGP_TBB_Gestao.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=01_Atlas/MOC_PPGP_TBB_Gestao"
+    }
+  },
+  "hipoteses": [
+    {
+      "id": "Hipotese_Materia_Escura_Epidemiologica_BRT",
+      "titulo": "Hipótese: \"Matéria Escura\" Epidemiológica — Barreiras Biológicas Explicam Hiatos de Transmissão de Dengue em Áreas de Alta Adequação Ambiental",
+      "status": "ativa",
+      "mocs": [
+        "MOC_03_Epidemiologia_de_Precisao"
+      ],
+      "alvos": [
+        "Aedes aegypti",
+        "Dengue",
+        "Boosted Regression Trees",
+        "Competência Vetorial",
+        "Microbiota",
+        "Viroma",
+        "Wolbachia"
+      ],
+      "pergunta": "Em municípios brasileiros onde modelos ambientais de alta resolução (*Boosted Regression Trees* — BRT) preveem alta adequação climática e urbana para transmissão de dengue, mas a incidência observada permanece sustentadamente baixa mesmo após controle para vieses socioeconômicos ",
+      "pmids_citados": [
+        "43117594",
+        "43118987",
+        "43131571",
+        "43132383",
+        "43132962"
+      ],
+      "path": "03_Conceitos/Hipoteses/Hipotese_Materia_Escura_Epidemiologica_BRT.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=03_Conceitos/Hipoteses/Hipotese_Materia_Escura_Epidemiologica_BRT"
+    },
+    {
+      "id": "Hipotese_Modulacao_Lipidica_e_Clearance_PlasmoVet",
+      "titulo": "Hipótese: Modulação Imunometabólica do Clearance Parasítico por Corpúsculos Lipídicos",
+      "status": "ativa",
+      "mocs": [
+        "MOC_04_PlasmoVet_Malaria"
+      ],
+      "alvos": [
+        "CD36",
+        "PPAR-gamma",
+        "Corpúsculos Lipídicos",
+        "Fagocitose"
+      ],
+      "pergunta": "O acúmulo patológico de corpúsculos lipídicos induzido pelo parasita atua como um mecanismo de reprogramação de macrófagos para um fenótipo tolerogênico, inibindo a digestão lisossomal e o clearance de hemoparasitas?",
+      "pmids_citados": [],
+      "path": "03_Conceitos/Hipoteses/Hipotese_Modulacao_Lipidica_e_Clearance_PlasmoVet.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=03_Conceitos/Hipoteses/Hipotese_Modulacao_Lipidica_e_Clearance_PlasmoVet"
+    },
+    {
+      "id": "Hipotese_PolyP_Dicotomia_Mineralizacao_Diferenciacao",
+      "titulo": "Hipótese: A Dicotomia Funcional do Polifosfato em Osso — Inibição Físico-Química da Mineralização vs. Sinalização Osteogênica Pró-Diferenciação",
+      "status": "ativa",
+      "mocs": [
+        "MOC_09_PolyP_Osso_Mesenquimal"
+      ],
+      "alvos": [
+        "Polifosfato Inorgânico",
+        "PolyP",
+        "Fosfatase Alcalina",
+        "TNAP",
+        "Diferenciação Osteogênica",
+        "Células Estromais Mesenquimais",
+        "Mineralização"
+      ],
+      "pergunta": "Por que a literatura clássica de polifosfato inorgânico (polyP) em osso exibe resultados contraditórios — demonstrando ora potente inibição físico-química da precipitação de hidroxiapatita (análogo ao pirofosfato), ora forte indução de osteogênese e mineralização em células-tronc",
+      "pmids_citados": [
+        "42933572",
+        "43079774",
+        "43134556"
+      ],
+      "path": "03_Conceitos/Hipoteses/Hipotese_PolyP_Dicotomia_Mineralizacao_Diferenciacao.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=03_Conceitos/Hipoteses/Hipotese_PolyP_Dicotomia_Mineralizacao_Diferenciacao"
+    },
+    {
+      "id": "Hipotese_PolyP_Sem_VTC_Diplonemideos",
+      "titulo": "Hipótese: Síntese e Compartimentalização de Polifosfato Inorgânico Independentes do Complexo VTC em Diplonemídeos",
+      "status": "a_planejar",
+      "mocs": [
+        "MOC_11_PolyP_sem_VTC_Diplonemideos"
+      ],
+      "alvos": [
+        "Polifosfato Inorgânico",
+        "PolyP",
+        "Complexo VTC",
+        "Diplonemídeos",
+        "Acidocalcissomo",
+        "IP6K1"
+      ],
+      "pergunta": "Diplonemídeos — protistas marinhos filogeneticamente próximos aos cinetoplastídeos (*Trypanosoma*, *Leishmania*), mas desprovidos do complexo canônico *Vacuolar Transporter Chaperone* (VTC) — sintetizam e armazenam polifosfato inorgânico (polyP) por uma **via enzimática alternati",
+      "pmids_citados": [
+        "42933572"
+      ],
+      "path": "03_Conceitos/Hipoteses/Hipotese_PolyP_Sem_VTC_Diplonemideos.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=03_Conceitos/Hipoteses/Hipotese_PolyP_Sem_VTC_Diplonemideos"
+    },
+    {
+      "id": "Hipotese_Trained_Immunity_Aag2_Independente_ROS",
+      "titulo": "Hipótese: Trained Immunity em Mosquitos Insetos Opera por Reprogramação Epigenética Independente de Burst de ROS Mitocondrial",
+      "status": "ativa_consolidada",
+      "mocs": [
+        "MOC_01_Imunidade_e_Memoria"
+      ],
+      "alvos": [
+        "Trained Immunity",
+        "Aag2",
+        "Respirometria",
+        "ROS Mitocondrial",
+        "Reprogramação Epigenética",
+        "Histona Metilação"
+      ],
+      "pergunta": "A imunidade treinada (memória imune inata) estabelecida em células de *Aedes aegypti* (Aag2) após priming com componentes microbianos requer uma hiperativação sustentada da cadeia respiratória mitocondrial com elevação de ROS, como reportado em certos modelos murinos/humanos, ou ",
+      "pmids_citados": [
+        "42996130",
+        "43044585",
+        "43118628"
+      ],
+      "path": "03_Conceitos/Hipoteses/Hipotese_Trained_Immunity_Aag2_Independente_ROS.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=03_Conceitos/Hipoteses/Hipotese_Trained_Immunity_Aag2_Independente_ROS"
+    }
+  ],
+  "pontes": [
+    {
+      "titulo": "1. Eixo PolyP × Imunidade Inata × VTC (P09 ↔ P11 ↔ P01)",
+      "programas_codigos": [
+        "P01",
+        "P09",
+        "P11"
+      ],
+      "conexao": "O polifosfato inorgânico (polyP) não atua apenas na biomineralização óssea (P09) ou em acidocalcissomos de protistas (P11); ele reprograma diretamente fagócitos e o microambiente imune.",
+      "pmids_citados": [
+        "42933572",
+        "43079774",
+        "43134556"
+      ],
+      "hipoteses": [
+        "Hipotese_PolyP_Dicotomia_Mineralizacao_Diferenciacao"
+      ],
+      "pareceres": [],
+      "path": "03_Conceitos/Pontes_Epistemicas_Interprogramas.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=03_Conceitos/Pontes_Epistemicas_Interprogramas"
+    },
+    {
+      "titulo": "2. Eixo Heme / Detoxificação × Memória Imune sem Burst de ROS (P02 ↔ P01)",
+      "programas_codigos": [
+        "P01",
+        "P02"
+      ],
+      "conexao": "A adaptação evolutiva de mosquitos hematófagos para tolerar cargas maciças de heme pró-oxidante após o repasto sanguíneo (P02) ajuda a explicar por que a imunidade treinada em células de Aedes aegypti (P01) opera por reprogramação epigenética desacoplada de burst crônico de ROS mitocondrial.",
+      "pmids_citados": [
+        "42996130",
+        "43118628"
+      ],
+      "hipoteses": [
+        "Hipotese_Trained_Immunity_Aag2_Independente_ROS"
+      ],
+      "pareceres": [],
+      "path": "03_Conceitos/Pontes_Epistemicas_Interprogramas.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=03_Conceitos/Pontes_Epistemicas_Interprogramas"
+    },
+    {
+      "titulo": "3. Eixo Volume EM / Deep Learning × Ultraestrutura de Parasitos e Mitocôndrias (P05 ↔ P04 ↔ P01 ↔ P11)",
+      "programas_codigos": [
+        "P01",
+        "P04",
+        "P05",
+        "P11"
+      ],
+      "conexao": "Métodos de segmentação profunda em microscopia eletrônica de volume (Volume EM) e difração eletrônica 3D (P05) convergem diretamente com três demandas experimentais do laboratório: morfologia de esporozoítos (P04), integridade de cristas mitocondriais no priming de Aag2 (P01) e caracterização de grânulos de polyP/acidocalcissomos (P09/P11).",
+      "pmids_citados": [
+        "43123163",
+        "43134553"
+      ],
+      "hipoteses": [],
+      "pareceres": [],
+      "path": "03_Conceitos/Pontes_Epistemicas_Interprogramas.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=03_Conceitos/Pontes_Epistemicas_Interprogramas"
+    },
+    {
+      "titulo": "4. Eixo LRRP (LRIM1 / APL1) × Competência Vetorial & Controle por Wolbachia (P01 ↔ P02 ↔ P03)",
+      "programas_codigos": [
+        "P01",
+        "P02",
+        "P03"
+      ],
+      "conexao": "Proteínas ricas em repetições de leucina (LRRPs como APL1 e LRIM1) modulam resposta a arbovírus e repasto sanguíneo em Aedes, conectando a biologia molecular de imunidade vetorial (P01/P02) aos dados de campo de longo prazo de controle de dengue (P03).",
+      "pmids_citados": [
+        "43131571",
+        "43132962"
+      ],
+      "hipoteses": [],
+      "pareceres": [
+        "2026-12-13_Parecer_Insects_4648351_r3",
+        "2026-12-03_Peer_Review_Frontiers_Immunol_2069762_v4"
+      ],
+      "path": "03_Conceitos/Pontes_Epistemicas_Interprogramas.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=03_Conceitos/Pontes_Epistemicas_Interprogramas"
+    }
+  ],
+  "experimentos": [
+    {
+      "id": "EXP-2026-10-PlasmoVet-Macrofagos",
+      "tipo": "experimento",
+      "titulo": "EXP-2026-10-PV: Efeito do Bloqueio de CD36 na Fagocitose e Corpúsculos Lipídicos",
+      "path": "02_Fontes/Experimentos/EXP-2026-10-PlasmoVet-Macrofagos.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos/EXP-2026-10-PlasmoVet-Macrofagos"
+    },
+    {
+      "id": "2026-06-30_Guia_Xenovigilancia_Rio_Portos",
+      "tipo": "analise",
+      "titulo": "Xenovigilância no Rio de Janeiro",
+      "path": "02_Fontes/Experimentos_e_Analises/2026-06-30_Guia_Xenovigilancia_Rio_Portos.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/2026-06-30_Guia_Xenovigilancia_Rio_Portos"
+    },
+    {
+      "id": "2026-06-30_Vigilancia_Arboviroses_Busca_Google_avaliacao",
+      "tipo": "analise",
+      "titulo": "Vigilância de arboviroses por busca no Google — avaliação da literatura e desenho para direcionar coleta entomológica",
+      "path": "02_Fontes/Experimentos_e_Analises/2026-06-30_Vigilancia_Arboviroses_Busca_Google_avaliacao.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/2026-06-30_Vigilancia_Arboviroses_Busca_Google_avaliacao"
+    },
+    {
+      "id": "2026-09-27_PolyP_Osso_Duas_Historias",
+      "tipo": "analise",
+      "titulo": "Polifosfato inorgânico em osso: duas histórias",
+      "path": "02_Fontes/Experimentos_e_Analises/2026-09-27_PolyP_Osso_Duas_Historias.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/2026-09-27_PolyP_Osso_Duas_Historias"
+    },
+    {
+      "id": "BRT_Training_Validation_Report_Epidemiologia",
+      "tipo": "analise",
+      "titulo": "Treinamento e Validação do Modelo Preditivo de Adequabilidade para Dengue no Brasil (2014–2024)",
+      "path": "02_Fontes/Experimentos_e_Analises/BRT_Training_Validation_Report_Epidemiologia.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/BRT_Training_Validation_Report_Epidemiologia"
+    },
+    {
+      "id": "Guia_Avaliacoes_Periodicas",
+      "tipo": "analise",
+      "titulo": "Guia de Avaliações Periódicas — Pesquisa",
+      "path": "02_Fontes/Experimentos_e_Analises/Guia_Avaliacoes_Periodicas.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/Guia_Avaliacoes_Periodicas"
+    },
+    {
+      "id": "PEW_BioHub_Meeting_Pest_Control_Prospects",
+      "tipo": "analise",
+      "titulo": "Prospecção — Pest Control / Tecnologias de Referência",
+      "path": "02_Fontes/Experimentos_e_Analises/PEW_BioHub_Meeting_Pest_Control_Prospects.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/PEW_BioHub_Meeting_Pest_Control_Prospects"
+    },
+    {
+      "id": "Racionalizacao_Colaboracoes_Fabio_Gomes",
+      "tipo": "analise",
+      "titulo": "Racionalização das Colaborações — Pesquisa Científica (Fabio Gomes, IBCCF/UFRJ)",
+      "path": "02_Fontes/Experimentos_e_Analises/Racionalizacao_Colaboracoes_Fabio_Gomes.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/Racionalizacao_Colaboracoes_Fabio_Gomes"
+    },
+    {
+      "id": "alphaearth_strategy",
+      "tipo": "analise",
+      "titulo": "Plano Estratégico: Precision Epidemiology com AlphaEarth (10m)",
+      "path": "02_Fontes/Experimentos_e_Analises/alphaearth_strategy.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/alphaearth_strategy"
+    },
+    {
+      "id": "analise_plano_microscopia",
+      "tipo": "analise",
+      "titulo": "Análise e Plano de Ação: Demandas de Microscopia - Revisão Nature Neuroscience (NN-A94666)",
+      "path": "02_Fontes/Experimentos_e_Analises/analise_plano_microscopia.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/analise_plano_microscopia"
+    },
+    {
+      "id": "bottleneck_report",
+      "tipo": "analise",
+      "titulo": "Relatório de Gargalos: Dados e Infraestrutura High-Res",
+      "path": "02_Fontes/Experimentos_e_Analises/bottleneck_report.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/bottleneck_report"
+    },
+    {
+      "id": "brt_training_validation_report",
+      "tipo": "analise",
+      "titulo": "Treinamento e Validação do Modelo Preditivo de Adequabilidade para Dengue no Brasil (2014–2024)",
+      "path": "02_Fontes/Experimentos_e_Analises/brt_training_validation_report.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/brt_training_validation_report"
+    },
+    {
+      "id": "brt_training_validation_report_v2",
+      "tipo": "analise",
+      "titulo": "Treinamento e Validação do Modelo Preditivo Geográfico para Dengue no Brasil (2014–2023)",
+      "path": "02_Fontes/Experimentos_e_Analises/brt_training_validation_report_v2.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/brt_training_validation_report_v2"
+    },
+    {
+      "id": "financiamento_RJ_Suecia",
+      "tipo": "analise",
+      "titulo": "Oportunidades de Financiamento — Colaboração RJ (Brasil) ↔ Suécia",
+      "path": "02_Fontes/Experimentos_e_Analises/financiamento_RJ_Suecia.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/financiamento_RJ_Suecia"
+    },
+    {
+      "id": "memoria_projeto_DINA_mosquito",
+      "tipo": "analise",
+      "titulo": "Memória do Projeto — DINA Mosquito (Colaboração Ankarklev / Kathy / Fabio)",
+      "path": "02_Fontes/Experimentos_e_Analises/memoria_projeto_DINA_mosquito.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/memoria_projeto_DINA_mosquito"
+    },
+    {
+      "id": "mismatch_divergence_note",
+      "tipo": "analise",
+      "titulo": "Nota Técnica: Divergência entre Visualizações de Mismatch",
+      "path": "02_Fontes/Experimentos_e_Analises/mismatch_divergence_note.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/mismatch_divergence_note"
+    },
+    {
+      "id": "models-scrna-seq",
+      "tipo": "analise",
+      "titulo": "Single-Cell RNA-seq Models",
+      "path": "02_Fontes/Experimentos_e_Analises/models-scrna-seq.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/models-scrna-seq"
+    },
+    {
+      "id": "multi_scale_validation_report",
+      "tipo": "analise",
+      "titulo": "Relatório de Validação Multiescala: Camada 1 (Macroescala)",
+      "path": "02_Fontes/Experimentos_e_Analises/multi_scale_validation_report.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/multi_scale_validation_report"
+    },
+    {
+      "id": "scientific_project_plan",
+      "tipo": "analise",
+      "titulo": "Investigação da \"Matéria Escura\" Epidemiológica",
+      "path": "02_Fontes/Experimentos_e_Analises/scientific_project_plan.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/scientific_project_plan"
+    },
+    {
+      "id": "session_inventory_recap",
+      "tipo": "analise",
+      "titulo": "Recapitulação e Inventário: Projeto Missing Cases (Epidemiologia de Precisão)",
+      "path": "02_Fontes/Experimentos_e_Analises/session_inventory_recap.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/session_inventory_recap"
+    },
+    {
+      "id": "visual_prototypes_report",
+      "tipo": "analise",
+      "titulo": "Relatório de Protótipos Visuais: Missing Cases Project",
+      "path": "02_Fontes/Experimentos_e_Analises/visual_prototypes_report.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/visual_prototypes_report"
+    },
+    {
+      "id": "visual_representation_alternatives_report",
+      "tipo": "analise",
+      "titulo": "Relatório de Alternativas de Representação Visual",
+      "path": "02_Fontes/Experimentos_e_Analises/visual_representation_alternatives_report.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/visual_representation_alternatives_report"
+    },
+    {
+      "id": "visual_representations_plan",
+      "tipo": "analise",
+      "titulo": "Plano de Representação Visual: Missing Cases Project (Epidemiologia de Precisão)",
+      "path": "02_Fontes/Experimentos_e_Analises/visual_representations_plan.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Experimentos_e_Analises/visual_representations_plan"
+    },
+    {
+      "id": "2026-09-01_Analise_Proposta_CNPq_406754-2026-8_Wolbachia_PE",
+      "tipo": "parecer",
+      "titulo": "Análise Crítica — Proposta CNPq/FNDCT nº 06/2026 (Universal, Faixa B)",
+      "path": "02_Fontes/Pareceres_Peer_Review/2026-09-01_Analise_Proposta_CNPq_406754-2026-8_Wolbachia_PE.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Pareceres_Peer_Review/2026-09-01_Analise_Proposta_CNPq_406754-2026-8_Wolbachia_PE"
+    },
+    {
+      "id": "2026-09-10_Analise_Proposta_CNPq_406754-2026-8_Wolbachia_PE_rev3",
+      "tipo": "parecer",
+      "titulo": "Análise Crítica — Proposta CNPq/FNDCT nº 06/2026 (Universal, Faixa B)",
+      "path": "02_Fontes/Pareceres_Peer_Review/2026-09-10_Analise_Proposta_CNPq_406754-2026-8_Wolbachia_PE_rev3.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Pareceres_Peer_Review/2026-09-10_Analise_Proposta_CNPq_406754-2026-8_Wolbachia_PE_rev3"
+    },
+    {
+      "id": "2026-09-11_Parecer_Campos_eFomento_CNPq_406754-2026-8",
+      "tipo": "parecer",
+      "titulo": "Parecer Ad Hoc — Campos para preenchimento no eFomento",
+      "path": "02_Fontes/Pareceres_Peer_Review/2026-09-11_Parecer_Campos_eFomento_CNPq_406754-2026-8.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Pareceres_Peer_Review/2026-09-11_Parecer_Campos_eFomento_CNPq_406754-2026-8"
+    },
+    {
+      "id": "2026-09-12_Parecer_Campos_eFomento_CNPq_406754-2026-8_v2",
+      "tipo": "parecer",
+      "titulo": "Parecer Ad Hoc — Campos para preenchimento no eFomento",
+      "path": "02_Fontes/Pareceres_Peer_Review/2026-09-12_Parecer_Campos_eFomento_CNPq_406754-2026-8_v2.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Pareceres_Peer_Review/2026-09-12_Parecer_Campos_eFomento_CNPq_406754-2026-8_v2"
+    },
+    {
+      "id": "2026-10-16_Parecer_Insects_MDPI_4648351_R1",
+      "tipo": "parecer",
+      "titulo": "Reviewer Report & Recommendations",
+      "path": "02_Fontes/Pareceres_Peer_Review/2026-10-16_Parecer_Insects_MDPI_4648351_R1.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Pareceres_Peer_Review/2026-10-16_Parecer_Insects_MDPI_4648351_R1"
+    },
+    {
+      "id": "2026-10-23_Parecer_Insects_MDPI_4648351_R2",
+      "tipo": "parecer",
+      "titulo": "Reviewer Report & Recommendations",
+      "path": "02_Fontes/Pareceres_Peer_Review/2026-10-23_Parecer_Insects_MDPI_4648351_R2.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Pareceres_Peer_Review/2026-10-23_Parecer_Insects_MDPI_4648351_R2"
+    }
+  ],
+  "manuscritos": [
+    {
+      "id": "2026-07-14_PLOS_Pearl_BloodMeal_Annotated_Outline",
+      "titulo": "PLOS Pathogens Pearl — Annotated Outline (working scaffold)",
+      "path": "04_Oficina/Manuscritos/2026-07-14_PLOS_Pearl_BloodMeal_Annotated_Outline.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-07-14_PLOS_Pearl_BloodMeal_Annotated_Outline"
+    },
+    {
+      "id": "2026-09-12_Dossie_Escrita_Cientifica_FMG",
+      "titulo": "Dossiê — Escrita de artigo científico: cânone moderno × sua voz",
+      "path": "04_Oficina/Manuscritos/2026-09-12_Dossie_Escrita_Cientifica_FMG.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-09-12_Dossie_Escrita_Cientifica_FMG"
+    },
+    {
+      "id": "2026-09-19_Verificacao_IMB-OA-26-153_v14_Trained_Immunity_Aag2",
+      "titulo": "Verificação — IMB-OA-26-153, versão v14 (19/09/2026)",
+      "path": "04_Oficina/Manuscritos/2026-09-19_Verificacao_IMB-OA-26-153_v14_Trained_Immunity_Aag2.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-09-19_Verificacao_IMB-OA-26-153_v14_Trained_Immunity_Aag2"
+    },
+    {
+      "id": "2026-10-21_Arcabouco_MiniReview_Frontiers",
+      "titulo": "Mini-Review Frontiers in Immunology — arcabouço e plano analítico",
+      "path": "04_Oficina/Manuscritos/2026-10-21_Arcabouco_MiniReview_Frontiers.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-10-21_Arcabouco_MiniReview_Frontiers"
+    },
+    {
+      "id": "2026-10-21_Arcabouco_MiniReview_Frontiers_v2",
+      "titulo": "Mini-Review Frontiers in Immunology — arcabouço e plano analítico",
+      "path": "04_Oficina/Manuscritos/2026-10-21_Arcabouco_MiniReview_Frontiers_v2.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-10-21_Arcabouco_MiniReview_Frontiers_v2"
+    },
+    {
+      "id": "2026-10-27_Arcabouco_Consolidado_MiniReview_Frontiers_v3",
+      "titulo": "Mini-Review Frontiers in Immunology — Consolidação Literária, Deliberação Estrutural e Plano Parágrafo a Parágrafo (v3)",
+      "path": "04_Oficina/Manuscritos/2026-10-27_Arcabouco_Consolidado_MiniReview_Frontiers_v3.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-10-27_Arcabouco_Consolidado_MiniReview_Frontiers_v3"
+    },
+    {
+      "id": "2026-11-09_Verificacao_Referencias_MiniReview_MS_final_v3",
+      "titulo": "Verificação das referências — mini-review Frontiers (MSfinalv3.docx, 29/10/2026)",
+      "path": "04_Oficina/Manuscritos/2026-11-09_Verificacao_Referencias_MiniReview_MS_final_v3.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-11-09_Verificacao_Referencias_MiniReview_MS_final_v3"
+    },
+    {
+      "id": "2026-11-25_Peer_Review_Frontiers_Immunol_2069762",
+      "titulo": "Peer Review — Frontiers in Immunology",
+      "path": "04_Oficina/Manuscritos/2026-11-25_Peer_Review_Frontiers_Immunol_2069762.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-11-25_Peer_Review_Frontiers_Immunol_2069762"
+    },
+    {
+      "id": "2026-11-25_Peer_Review_Frontiers_Immunol_2069762_v3",
+      "titulo": "Peer Review — Frontiers in Immunology",
+      "path": "04_Oficina/Manuscritos/2026-11-25_Peer_Review_Frontiers_Immunol_2069762_v3.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-11-25_Peer_Review_Frontiers_Immunol_2069762_v3"
+    },
+    {
+      "id": "2026-11-29_Auditoria_v8",
+      "titulo": "v8 — auditoria antes de enviar ao Marcelo (29/11/2026)",
+      "path": "04_Oficina/Manuscritos/2026-11-29_Auditoria_v8.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-11-29_Auditoria_v8"
+    },
+    {
+      "id": "2026-11-29_Conferencia_e_Mudancas_MS_final_v5",
+      "titulo": "Mini-review Frontiers — conferência e mudanças (v5, 29/11/2026)",
+      "path": "04_Oficina/Manuscritos/2026-11-29_Conferencia_e_Mudancas_MS_final_v5.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-11-29_Conferencia_e_Mudancas_MS_final_v5"
+    },
+    {
+      "id": "2026-11-29_Figura1_Ajustes",
+      "titulo": "Figura 1 — ajustes a fazer (29/11/2026, revisto para a v6)",
+      "path": "04_Oficina/Manuscritos/2026-11-29_Figura1_Ajustes.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-11-29_Figura1_Ajustes"
+    },
+    {
+      "id": "2026-11-29_Figura1_PROMPT",
+      "titulo": "Figura 1 — especificação completa para regerar",
+      "path": "04_Oficina/Manuscritos/2026-11-29_Figura1_PROMPT.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-11-29_Figura1_PROMPT"
+    },
+    {
+      "id": "2026-11-29_Reestruturacao_v6",
+      "titulo": "Mini-review Frontiers — v6: reestruturação de §3 e §4 (29/11/2026)",
+      "path": "04_Oficina/Manuscritos/2026-11-29_Reestruturacao_v6.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-11-29_Reestruturacao_v6"
+    },
+    {
+      "id": "2026-12-03_Nota_Confidencial_Editor_Frontiers_2069762",
+      "titulo": "Confidential comments to the Handling Editor",
+      "path": "04_Oficina/Manuscritos/2026-12-03_Nota_Confidencial_Editor_Frontiers_2069762.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-12-03_Nota_Confidencial_Editor_Frontiers_2069762"
+    },
+    {
+      "id": "2026-12-03_Peer_Review_Frontiers_Immunol_2069762_v4",
+      "titulo": "Peer Review — Frontiers in Immunology",
+      "path": "04_Oficina/Manuscritos/2026-12-03_Peer_Review_Frontiers_Immunol_2069762_v4.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-12-03_Peer_Review_Frontiers_Immunol_2069762_v4"
+    },
+    {
+      "id": "2026-12-13_Nota_Editor_Insects_4648351_r3",
+      "titulo": "CONFIDENTIAL — FOR THE HANDLING EDITOR ONLY. NOT TO BE TRANSMITTED TO THE AUTHORS.",
+      "path": "04_Oficina/Manuscritos/2026-12-13_Nota_Editor_Insects_4648351_r3.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-12-13_Nota_Editor_Insects_4648351_r3"
+    },
+    {
+      "id": "2026-12-13_Parecer_Insects_4648351_r3",
+      "titulo": "Reviewer Report — Third Round",
+      "path": "04_Oficina/Manuscritos/2026-12-13_Parecer_Insects_4648351_r3.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-12-13_Parecer_Insects_4648351_r3"
+    },
+    {
+      "id": "2026-12-21_Cover_Letter_Frontiers_Immunology",
+      "titulo": "2026-12-21 Cover Letter Frontiers Immunology",
+      "path": "04_Oficina/Manuscritos/2026-12-21_Cover_Letter_Frontiers_Immunology.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/2026-12-21_Cover_Letter_Frontiers_Immunology"
+    },
+    {
+      "id": "AGENTS",
+      "titulo": "Regras de Escrita e Revisão de Manuscritos (paperwriting)",
+      "path": "04_Oficina/Manuscritos/AGENTS.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/AGENTS"
+    },
+    {
+      "id": "Esboco_Manuscrito_2026-04-18",
+      "titulo": "Esboço do Manuscrito — HFHS × Malária Cerebral Experimental (MCE)",
+      "path": "04_Oficina/Manuscritos/Esboco_Manuscrito_2026-04-18.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/Esboco_Manuscrito_2026-04-18"
+    },
+    {
+      "id": "Literatura_Nova_e_Interpretacoes_2026-04-18",
+      "titulo": "Extensão da Análise de Literatura + Interpretações Revisadas",
+      "path": "04_Oficina/Manuscritos/Literatura_Nova_e_Interpretacoes_2026-04-18.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/Literatura_Nova_e_Interpretacoes_2026-04-18"
+    },
+    {
+      "id": "MS_final",
+      "titulo": "Chromatin Regulators, Immunometabolism, and Compartment-Specific Effector Kinetics in Mosquito Immune Priming",
+      "path": "04_Oficina/Manuscritos/MS_final.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/MS_final"
+    },
+    {
+      "id": "MS_final_v2",
+      "titulo": "Chromatin Regulators, Immunometabolism, and Compartment-Specific Effector Kinetics in Mosquito Immune Priming",
+      "path": "04_Oficina/Manuscritos/MS_final_v2.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/MS_final_v2"
+    },
+    {
+      "id": "MS_final_v3",
+      "titulo": "Chromatin Regulators, Immunometabolism, and Compartment-Specific Effector Kinetics in Mosquito Immune Priming",
+      "path": "04_Oficina/Manuscritos/MS_final_v3.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/MS_final_v3"
+    },
+    {
+      "id": "MS_final_v4",
+      "titulo": "Chromatin Regulators, Immunometabolism, and Compartment-Specific Effector Kinetics in Mosquito Immune Priming",
+      "path": "04_Oficina/Manuscritos/MS_final_v4.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/MS_final_v4"
+    },
+    {
+      "id": "MS_final_v5",
+      "titulo": "1. Insect Immune Priming as an Established Phenotype",
+      "path": "04_Oficina/Manuscritos/MS_final_v5.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/MS_final_v5"
+    },
+    {
+      "id": "MS_final_v6",
+      "titulo": "MS final v6",
+      "path": "04_Oficina/Manuscritos/MS_final_v6.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/MS_final_v6"
+    },
+    {
+      "id": "MS_final_v8",
+      "titulo": "1. Insect Immune Priming as an Established Phenotype",
+      "path": "04_Oficina/Manuscritos/MS_final_v8.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/MS_final_v8"
+    },
+    {
+      "id": "MS_r1",
+      "titulo": "Chromatin Regulators, Immunometabolism, and Compartment-Specific Effector Kinetics in Mosquito Immune Priming",
+      "path": "04_Oficina/Manuscritos/MS_r1.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/MS_r1"
+    },
+    {
+      "id": "MS_sub",
+      "titulo": "Chromatin Regulators, Immunometabolism, and Compartment-Specific Effector Kinetics in Mosquito Immune Priming",
+      "path": "04_Oficina/Manuscritos/MS_sub.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/MS_sub"
+    },
+    {
+      "id": "Manuscript_Draft_v01_2026-04-18",
+      "titulo": "Western-diet-induced obesity uncouples brain parasite burden from cerebral pathology in experimental cerebral malaria by blunting regional endothelial activation",
+      "path": "04_Oficina/Manuscritos/Manuscript_Draft_v01_2026-04-18.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/Manuscript_Draft_v01_2026-04-18"
+    },
+    {
+      "id": "Manuscript_Draft_v04_2026-04-18",
+      "titulo": "Regional silencing of cerebral endothelial activation uncouples brain parasite burden from lethal disease in high-fat–high-sucrose diet-fed mice infected with Plasmodium berghei ANKA",
+      "path": "04_Oficina/Manuscritos/Manuscript_Draft_v04_2026-04-18.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/Manuscript_Draft_v04_2026-04-18"
+    },
+    {
+      "id": "Planejamento_Experimentos_Complementares_2026-04-18",
+      "titulo": "Planejamento de Experimentos Complementares — HFHS × MCE",
+      "path": "04_Oficina/Manuscritos/Planejamento_Experimentos_Complementares_2026-04-18.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/Planejamento_Experimentos_Complementares_2026-04-18"
+    },
+    {
+      "id": "README",
+      "titulo": "Coleção Editora Fiocruz — livros a partir dos cursos de férias do IOC",
+      "path": "04_Oficina/Manuscritos/README.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/README"
+    },
+    {
+      "id": "RODADA-1-respostas",
+      "titulo": "Rodada 1 — respostas",
+      "path": "04_Oficina/Manuscritos/RODADA-1-respostas.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/RODADA-1-respostas"
+    },
+    {
+      "id": "RODADA-3-respostas",
+      "titulo": "Rodada 3 — Respostas e Changelog",
+      "path": "04_Oficina/Manuscritos/RODADA-3-respostas.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/RODADA-3-respostas"
+    },
+    {
+      "id": "Sintese_Dissertacao_Pamela_2026-04-18",
+      "titulo": "Síntese Analítica — Dissertação Pamela Liane Condori Huaman",
+      "path": "04_Oficina/Manuscritos/Sintese_Dissertacao_Pamela_2026-04-18.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/Sintese_Dissertacao_Pamela_2026-04-18"
+    },
+    {
+      "id": "carta_resposta_revisores",
+      "titulo": "Response to Reviewers — Chromatin Regulators, Immunometabolism, and Compartment-Specific Effector Kinetics in Mosquito Immune Priming",
+      "path": "04_Oficina/Manuscritos/carta_resposta_revisores.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/carta_resposta_revisores"
+    },
+    {
+      "id": "dossie_pareceres",
+      "titulo": "Dossie de pareceres — Chromatin Regulators, Immunometabolism, and Compartment-Specific Effector Kinetics in Mosquito Immune Priming",
+      "path": "04_Oficina/Manuscritos/dossie_pareceres.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/dossie_pareceres"
+    },
+    {
+      "id": "inventario_material",
+      "titulo": "Inventário de Material — Mini-Review Frontiers in Immunology (Fase 0)",
+      "path": "04_Oficina/Manuscritos/inventario_material.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/inventario_material"
+    },
+    {
+      "id": "manuscript",
+      "titulo": "A Trained Immunity-like Phenotype in Mosquito Cells Following Bacterial Challenge",
+      "path": "04_Oficina/Manuscritos/manuscript.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/manuscript"
+    },
+    {
+      "id": "mapa_tensoes",
+      "titulo": "Mapa de Tensões da Literatura — Mini-Review Frontiers in Immunology (Fase 2)",
+      "path": "04_Oficina/Manuscritos/mapa_tensoes.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/mapa_tensoes"
+    },
+    {
+      "id": "papers_aedes_metabolism_flavivirus",
+      "titulo": "papers aedes metabolism flavivirus",
+      "path": "04_Oficina/Manuscritos/papers_aedes_metabolism_flavivirus.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/papers_aedes_metabolism_flavivirus"
+    },
+    {
+      "id": "pendencias_r3",
+      "titulo": "Pendências da rodada 3 — Mini-Review Frontiers: Chromatin, Metabolism & Compartments in Mosquito Priming",
+      "path": "04_Oficina/Manuscritos/pendencias_r3.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/pendencias_r3"
+    },
+    {
+      "id": "perfil_publicacao",
+      "titulo": "Perfil de Publicação — Contrato de Estilo e Escopo (Fase 1)",
+      "path": "04_Oficina/Manuscritos/perfil_publicacao.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/perfil_publicacao"
+    },
+    {
+      "id": "revisao_nature_neuroscience",
+      "titulo": "Decision on Nature Neuroscience submission NN-A94666",
+      "path": "04_Oficina/Manuscritos/revisao_nature_neuroscience.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/revisao_nature_neuroscience"
+    },
+    {
+      "id": "revised_intro_temp",
+      "titulo": "revised intro temp",
+      "path": "04_Oficina/Manuscritos/revised_intro_temp.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/revised_intro_temp"
+    },
+    {
+      "id": "storyboard_manuscrito",
+      "titulo": "Storyboard Científico e Mapa de Conexões Conceituais",
+      "path": "04_Oficina/Manuscritos/storyboard_manuscrito.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=04_Oficina/Manuscritos/storyboard_manuscrito"
+    }
+  ],
+  "papers_by_pmid": {
+    "43211866": {
+      "id": "2026_Abdelgaffar_43211866_Midgut_lyophilization_affects_Vip3Aa_but_not_Cry1A",
+      "path": "02_Fontes/Papers/2026_Abdelgaffar_43211866_Midgut_lyophilization_affects_Vip3Aa_but_not_Cry1A.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Abdelgaffar_43211866_Midgut_lyophilization_affects_Vip3Aa_but_not_Cry1A"
+    },
+    "42945286": {
+      "id": "2026_Alahakoon_42945286_Tracking_West_Nile_virus_dynamics_using_viral_loads_from_trapped_mosquitoes.",
+      "path": "02_Fontes/Papers/2026_Alahakoon_42945286_Tracking_West_Nile_virus_dynamics_using_viral_loads_from_trapped_mosquitoes..md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Alahakoon_42945286_Tracking_West_Nile_virus_dynamics_using_viral_loads_from_trapped_mosquitoes."
+    },
+    "43188215": {
+      "id": "2026_Alvandi_43188215_Genetic_diversity_of_saglin_in_Anopheles_stephensi",
+      "path": "02_Fontes/Papers/2026_Alvandi_43188215_Genetic_diversity_of_saglin_in_Anopheles_stephensi.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Alvandi_43188215_Genetic_diversity_of_saglin_in_Anopheles_stephensi"
+    },
+    "43103020": {
+      "id": "2026_Alvarenga_43103020_Synchrotron_microtomography_as_a_tool_to_revitaliz",
+      "path": "02_Fontes/Papers/2026_Alvarenga_43103020_Synchrotron_microtomography_as_a_tool_to_revitaliz.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Alvarenga_43103020_Synchrotron_microtomography_as_a_tool_to_revitaliz"
+    },
+    "43039935": {
+      "id": "2026_Amato_43039935_Nuclear_adaptation_to_intracellular_mechanical_for",
+      "path": "02_Fontes/Papers/2026_Amato_43039935_Nuclear_adaptation_to_intracellular_mechanical_for.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Amato_43039935_Nuclear_adaptation_to_intracellular_mechanical_for"
+    },
+    "42932040": {
+      "id": "2026_Anbalagan_42932040_Presence_of_Heterozygous_V1016G_kdr_Mutation_in_Pyrethroid_Insecticide_Resistanc",
+      "path": "02_Fontes/Papers/2026_Anbalagan_42932040_Presence_of_Heterozygous_V1016G_kdr_Mutation_in_Pyrethroid_Insecticide_Resistanc.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Anbalagan_42932040_Presence_of_Heterozygous_V1016G_kdr_Mutation_in_Pyrethroid_Insecticide_Resistanc"
+    },
+    "42950005": {
+      "id": "2026_Andrade_42950005_Controlled_human_infection_with_Plasmodium_falcipa",
+      "path": "02_Fontes/Papers/2026_Andrade_42950005_Controlled_human_infection_with_Plasmodium_falcipa.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Andrade_42950005_Controlled_human_infection_with_Plasmodium_falcipa"
+    },
+    "43043975": {
+      "id": "2026_Arumugam_43043975_Robust_CD8_T-cell_response_generated_via_attenuate",
+      "path": "02_Fontes/Papers/2026_Arumugam_43043975_Robust_CD8_T-cell_response_generated_via_attenuate.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Arumugam_43043975_Robust_CD8_T-cell_response_generated_via_attenuate"
+    },
+    "43061583": {
+      "id": "2026_Asgarian_43061583_A_Standardized_Rearing_Procedure_for_Aedes_aegypti",
+      "path": "02_Fontes/Papers/2026_Asgarian_43061583_A_Standardized_Rearing_Procedure_for_Aedes_aegypti.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Asgarian_43061583_A_Standardized_Rearing_Procedure_for_Aedes_aegypti"
+    },
+    "10.648982026.11.13.763891": {
+      "id": "2026_Autores_10.648982026.11.13.763891_Parasite-induced_ER-PVM_contacts_promote_CERT-depe",
+      "path": "02_Fontes/Papers/2026_Autores_10.648982026.11.13.763891_Parasite-induced_ER-PVM_contacts_promote_CERT-depe.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Autores_10.648982026.11.13.763891_Parasite-induced_ER-PVM_contacts_promote_CERT-depe"
+    },
+    "43116840": {
+      "id": "2026_Azevedo_43116840_Fungal_Infection_Impacts_Oviposition_and_Lipid_Dyn",
+      "path": "02_Fontes/Papers/2026_Azevedo_43116840_Fungal_Infection_Impacts_Oviposition_and_Lipid_Dyn.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Azevedo_43116840_Fungal_Infection_Impacts_Oviposition_and_Lipid_Dyn"
+    },
+    "43170534": {
+      "id": "2026_Baidya_43170534_Host_gut_microbiome-malaria_axis_emerging_mechanis",
+      "path": "02_Fontes/Papers/2026_Baidya_43170534_Host_gut_microbiome-malaria_axis_emerging_mechanis.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Baidya_43170534_Host_gut_microbiome-malaria_axis_emerging_mechanis"
+    },
+    "43072483": {
+      "id": "2026_Balaji_43072483_Convergent_evolution_of_bt_resistance_in_insects_R",
+      "path": "02_Fontes/Papers/2026_Balaji_43072483_Convergent_evolution_of_bt_resistance_in_insects_R.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Balaji_43072483_Convergent_evolution_of_bt_resistance_in_insects_R"
+    },
+    "10.648982026.12.09.772800": {
+      "id": "2026_Barreaux_10.648982026.12.09.772800_Persistence_and_spread_of_the_malaria-blocking_sym",
+      "path": "02_Fontes/Papers/2026_Barreaux_10.648982026.12.09.772800_Persistence_and_spread_of_the_malaria-blocking_sym.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Barreaux_10.648982026.12.09.772800_Persistence_and_spread_of_the_malaria-blocking_sym"
+    },
+    "43010077": {
+      "id": "2026_Bavikatte_43010077_Comparative_whole-genome_analysis_of_Aedes_aegypti",
+      "path": "02_Fontes/Papers/2026_Bavikatte_43010077_Comparative_whole-genome_analysis_of_Aedes_aegypti.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Bavikatte_43010077_Comparative_whole-genome_analysis_of_Aedes_aegypti"
+    },
+    "10.648982026.12.18.775132": {
+      "id": "2026_Bekkering_10.648982026.12.18.775132_Malaria_vaccine_candidates_Pfs230_and_Pfs4845_have",
+      "path": "02_Fontes/Papers/2026_Bekkering_10.648982026.12.18.775132_Malaria_vaccine_candidates_Pfs230_and_Pfs4845_have.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Bekkering_10.648982026.12.18.775132_Malaria_vaccine_candidates_Pfs230_and_Pfs4845_have"
+    },
+    "43159478": {
+      "id": "2026_Berman_43159478_Structural_basis_and_spectral_engineering_of_the_n",
+      "path": "02_Fontes/Papers/2026_Berman_43159478_Structural_basis_and_spectral_engineering_of_the_n.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Berman_43159478_Structural_basis_and_spectral_engineering_of_the_n"
+    },
+    "43078841": {
+      "id": "2026_Bermann_43078841_Increasing_dengue_outbreaks_in_temperate_Brazil_ar",
+      "path": "02_Fontes/Papers/2026_Bermann_43078841_Increasing_dengue_outbreaks_in_temperate_Brazil_ar.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Bermann_43078841_Increasing_dengue_outbreaks_in_temperate_Brazil_ar"
+    },
+    "42968310": {
+      "id": "2026_Biglari_42968310_The_Fat-Body_Secreted_Neuropeptide_CCHa2_Signals_I",
+      "path": "02_Fontes/Papers/2026_Biglari_42968310_The_Fat-Body_Secreted_Neuropeptide_CCHa2_Signals_I.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Biglari_42968310_The_Fat-Body_Secreted_Neuropeptide_CCHa2_Signals_I"
+    },
+    "43197203": {
+      "id": "2026_Birbeck_43197203_In_pediatric_cerebral_malaria,_admission_brain_mag",
+      "path": "02_Fontes/Papers/2026_Birbeck_43197203_In_pediatric_cerebral_malaria,_admission_brain_mag.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Birbeck_43197203_In_pediatric_cerebral_malaria%2C_admission_brain_mag"
+    },
+    "42998188": {
+      "id": "2026_Bisht_42998188_The_hepatic_secretome-microglia_axis_in_huntington",
+      "path": "02_Fontes/Papers/2026_Bisht_42998188_The_hepatic_secretome-microglia_axis_in_huntington.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Bisht_42998188_The_hepatic_secretome-microglia_axis_in_huntington"
+    },
+    "43198728": {
+      "id": "2026_Blanco_43198728_Genetic_diversity_of_Plasmodium_vivax_metacaspase_",
+      "path": "02_Fontes/Papers/2026_Blanco_43198728_Genetic_diversity_of_Plasmodium_vivax_metacaspase_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Blanco_43198728_Genetic_diversity_of_Plasmodium_vivax_metacaspase_"
+    },
+    "43052374": {
+      "id": "2026_Bonfini_43052374_Microbes_and_diet_reshape_the_Drosophila_intestine",
+      "path": "02_Fontes/Papers/2026_Bonfini_43052374_Microbes_and_diet_reshape_the_Drosophila_intestine.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Bonfini_43052374_Microbes_and_diet_reshape_the_Drosophila_intestine"
+    },
+    "43021257": {
+      "id": "2026_Boundenga_43021257_Forgotten_reservoirs_an_attempt_to_revive_field_re",
+      "path": "02_Fontes/Papers/2026_Boundenga_43021257_Forgotten_reservoirs_an_attempt_to_revive_field_re.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Boundenga_43021257_Forgotten_reservoirs_an_attempt_to_revive_field_re"
+    },
+    "43131367": {
+      "id": "2026_Boys_43131367_A_trove_of_antiviral_TRIM_family_E3_ligases_in_rep",
+      "path": "02_Fontes/Papers/2026_Boys_43131367_A_trove_of_antiviral_TRIM_family_E3_ligases_in_rep.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Boys_43131367_A_trove_of_antiviral_TRIM_family_E3_ligases_in_rep"
+    },
+    "43209850": {
+      "id": "2026_Bregy_43209850_Streamlining_large-scale_high-resolution_electron_",
+      "path": "02_Fontes/Papers/2026_Bregy_43209850_Streamlining_large-scale_high-resolution_electron_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Bregy_43209850_Streamlining_large-scale_high-resolution_electron_"
+    },
+    "43224340": {
+      "id": "2026_Buthchumsaeng_43224340_Genetic_variation_in_Plasmodium_falciparum_CX3CL1-",
+      "path": "02_Fontes/Papers/2026_Buthchumsaeng_43224340_Genetic_variation_in_Plasmodium_falciparum_CX3CL1-.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Buthchumsaeng_43224340_Genetic_variation_in_Plasmodium_falciparum_CX3CL1-"
+    },
+    "43108677": {
+      "id": "2026_Carrière_43108677_Low_survival_on_Cry1Ab_+_Vip3Aa_corn,_fitness_cost",
+      "path": "02_Fontes/Papers/2026_Carrière_43108677_Low_survival_on_Cry1Ab_+_Vip3Aa_corn,_fitness_cost.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Carri%C3%A8re_43108677_Low_survival_on_Cry1Ab_%2B_Vip3Aa_corn%2C_fitness_cost"
+    },
+    "43194530": {
+      "id": "2026_Chakraborty_43194530_Plasmodium_CAMSAP-like_Protein_Is_Critical_for_Mal",
+      "path": "02_Fontes/Papers/2026_Chakraborty_43194530_Plasmodium_CAMSAP-like_Protein_Is_Critical_for_Mal.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Chakraborty_43194530_Plasmodium_CAMSAP-like_Protein_Is_Critical_for_Mal"
+    },
+    "43191821": {
+      "id": "2026_Chen_43191821_The_Armigeres_subalbatus_Genome_Reveals_the_Recent",
+      "path": "02_Fontes/Papers/2026_Chen_43191821_The_Armigeres_subalbatus_Genome_Reveals_the_Recent.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Chen_43191821_The_Armigeres_subalbatus_Genome_Reveals_the_Recent"
+    },
+    "43112974": {
+      "id": "2026_Choudhury_43112974_Cerebral_Malaria_Revisited_Clinical_Spectrum,_Mole",
+      "path": "02_Fontes/Papers/2026_Choudhury_43112974_Cerebral_Malaria_Revisited_Clinical_Spectrum,_Mole.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Choudhury_43112974_Cerebral_Malaria_Revisited_Clinical_Spectrum%2C_Mole"
+    },
+    "42958614": {
+      "id": "2026_Chung_42958614_Molecular_Packaging,_Liquid-Crystalline_Order,_and",
+      "path": "02_Fontes/Papers/2026_Chung_42958614_Molecular_Packaging,_Liquid-Crystalline_Order,_and.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Chung_42958614_Molecular_Packaging%2C_Liquid-Crystalline_Order%2C_and"
+    },
+    "43219292": {
+      "id": "2026_Clark_43219292_A_Monoclonal_Antibody_Against_the_Plasmodium_vivax",
+      "path": "02_Fontes/Papers/2026_Clark_43219292_A_Monoclonal_Antibody_Against_the_Plasmodium_vivax.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Clark_43219292_A_Monoclonal_Antibody_Against_the_Plasmodium_vivax"
+    },
+    "43053073": {
+      "id": "2026_Coelho-Rocha_43053073_Identification_of_vertebrate_hosts_of_mosquito_blo",
+      "path": "02_Fontes/Papers/2026_Coelho-Rocha_43053073_Identification_of_vertebrate_hosts_of_mosquito_blo.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Coelho-Rocha_43053073_Identification_of_vertebrate_hosts_of_mosquito_blo"
+    },
+    "42957696": {
+      "id": "2026_Cuddapah_42957696_Clock_neurons_modulate_seizure_timing_through_a_di",
+      "path": "02_Fontes/Papers/2026_Cuddapah_42957696_Clock_neurons_modulate_seizure_timing_through_a_di.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Cuddapah_42957696_Clock_neurons_modulate_seizure_timing_through_a_di"
+    },
+    "43086442": {
+      "id": "2026_Cui_43086442_A_gut-brain_sensory-motor_circuit_regulates_sugar_",
+      "path": "02_Fontes/Papers/2026_Cui_43086442_A_gut-brain_sensory-motor_circuit_regulates_sugar_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Cui_43086442_A_gut-brain_sensory-motor_circuit_regulates_sugar_"
+    },
+    "43079132": {
+      "id": "2026_Dallere_43079132_Volume_Electron_Microscopy_of_Cortical_Organoids_M",
+      "path": "02_Fontes/Papers/2026_Dallere_43079132_Volume_Electron_Microscopy_of_Cortical_Organoids_M.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Dallere_43079132_Volume_Electron_Microscopy_of_Cortical_Organoids_M"
+    },
+    "43019082": {
+      "id": "2026_Debebe_43019082_Limitation_of_pantothenate_bioavailability_inby_se",
+      "path": "02_Fontes/Papers/2026_Debebe_43019082_Limitation_of_pantothenate_bioavailability_inby_se.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Debebe_43019082_Limitation_of_pantothenate_bioavailability_inby_se"
+    },
+    "43164643": {
+      "id": "2026_Denoncourt_43164643_Regulation_of_polyphosphate_homeostasis_in_S._cere",
+      "path": "02_Fontes/Papers/2026_Denoncourt_43164643_Regulation_of_polyphosphate_homeostasis_in_S._cere.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Denoncourt_43164643_Regulation_of_polyphosphate_homeostasis_in_S._cere"
+    },
+    "43100525": {
+      "id": "2026_Dong_43100525_Expanded_representation_and_function_of_PDF_neuron",
+      "path": "02_Fontes/Papers/2026_Dong_43100525_Expanded_representation_and_function_of_PDF_neuron.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Dong_43100525_Expanded_representation_and_function_of_PDF_neuron"
+    },
+    "43145106": {
+      "id": "2026_Dong_43145106_Enhancing_salivary_gland_siRNA_activity_through_tr",
+      "path": "02_Fontes/Papers/2026_Dong_43145106_Enhancing_salivary_gland_siRNA_activity_through_tr.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Dong_43145106_Enhancing_salivary_gland_siRNA_activity_through_tr"
+    },
+    "43223988": {
+      "id": "2026_Dong_43223988_mTORC1_remodels_monocyte-derived_S100A6^hi^_alveol",
+      "path": "02_Fontes/Papers/2026_Dong_43223988_mTORC1_remodels_monocyte-derived_S100A6^hi^_alveol.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Dong_43223988_mTORC1_remodels_monocyte-derived_S100A6%5Ehi%5E_alveol"
+    },
+    "43197841": {
+      "id": "2026_Dorkenwald_43197841_Dense_synapse-resolution_connectomes_From_fruit_fl",
+      "path": "02_Fontes/Papers/2026_Dorkenwald_43197841_Dense_synapse-resolution_connectomes_From_fruit_fl.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Dorkenwald_43197841_Dense_synapse-resolution_connectomes_From_fruit_fl"
+    },
+    "43007515": {
+      "id": "2026_Drelichowska_43007515_Diagnostic_and_prognostic_biomarkers_for_pediatric",
+      "path": "02_Fontes/Papers/2026_Drelichowska_43007515_Diagnostic_and_prognostic_biomarkers_for_pediatric.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Drelichowska_43007515_Diagnostic_and_prognostic_biomarkers_for_pediatric"
+    },
+    "10.648982026.11.24.768957": {
+      "id": "2026_Du_10.648982026.11.24.768957_Nanoscale_architecture_of_malaria_sporozoite_forma",
+      "path": "02_Fontes/Papers/2026_Du_10.648982026.11.24.768957_Nanoscale_architecture_of_malaria_sporozoite_forma.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Du_10.648982026.11.24.768957_Nanoscale_architecture_of_malaria_sporozoite_forma"
+    },
+    "43134553": {
+      "id": "2026_Du_43134553_Nanoscale_architecture_of_malaria_sporozoite_forma",
+      "path": "02_Fontes/Papers/2026_Du_43134553_Nanoscale_architecture_of_malaria_sporozoite_forma.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Du_43134553_Nanoscale_architecture_of_malaria_sporozoite_forma"
+    },
+    "43166528": {
+      "id": "2026_Duncan_43166528_Safety,_feasibility,_and_frequency_of_relapsing_Pl",
+      "path": "02_Fontes/Papers/2026_Duncan_43166528_Safety,_feasibility,_and_frequency_of_relapsing_Pl.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Duncan_43166528_Safety%2C_feasibility%2C_and_frequency_of_relapsing_Pl"
+    },
+    "43161428": {
+      "id": "2026_Dungan_43161428_Angiotensin_II-induced_hypertension_induces_innate",
+      "path": "02_Fontes/Papers/2026_Dungan_43161428_Angiotensin_II-induced_hypertension_induces_innate.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Dungan_43161428_Angiotensin_II-induced_hypertension_induces_innate"
+    },
+    "43118987": {
+      "id": "2026_Ewerton_43118987_Global,_regional,_and_national_dengue_burden,_1990",
+      "path": "02_Fontes/Papers/2026_Ewerton_43118987_Global,_regional,_and_national_dengue_burden,_1990.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Ewerton_43118987_Global%2C_regional%2C_and_national_dengue_burden%2C_1990"
+    },
+    "43015796": {
+      "id": "2026_Faye_43015796_Role_of_Anopheles_funestus_in_sustaining_residual_",
+      "path": "02_Fontes/Papers/2026_Faye_43015796_Role_of_Anopheles_funestus_in_sustaining_residual_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Faye_43015796_Role_of_Anopheles_funestus_in_sustaining_residual_"
+    },
+    "43036147": {
+      "id": "2026_Ferreira_43036147_Temperature-dependent_bloodmeal_retention_is_assoc",
+      "path": "02_Fontes/Papers/2026_Ferreira_43036147_Temperature-dependent_bloodmeal_retention_is_assoc.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Ferreira_43036147_Temperature-dependent_bloodmeal_retention_is_assoc"
+    },
+    "43156121": {
+      "id": "2026_Fifer_43156121_Ecological_Genomics_of_Preference_for_Human_Hosts_",
+      "path": "02_Fontes/Papers/2026_Fifer_43156121_Ecological_Genomics_of_Preference_for_Human_Hosts_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Fifer_43156121_Ecological_Genomics_of_Preference_for_Human_Hosts_"
+    },
+    "43037205": {
+      "id": "2026_Filella_43037205_Phosphorus_limitation_shifts_cellular_phosphorus_a",
+      "path": "02_Fontes/Papers/2026_Filella_43037205_Phosphorus_limitation_shifts_cellular_phosphorus_a.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Filella_43037205_Phosphorus_limitation_shifts_cellular_phosphorus_a"
+    },
+    "10.648982026.11.27.769664": {
+      "id": "2026_Freckmann_10.648982026.11.27.769664_Where_Pretrained_Models_Fall_Short_Domain-specific",
+      "path": "02_Fontes/Papers/2026_Freckmann_10.648982026.11.27.769664_Where_Pretrained_Models_Fall_Short_Domain-specific.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Freckmann_10.648982026.11.27.769664_Where_Pretrained_Models_Fall_Short_Domain-specific"
+    },
+    "43166529": {
+      "id": "2026_Geraedts_43166529_Optimising_experimental_human-to-mosquito_transmis",
+      "path": "02_Fontes/Papers/2026_Geraedts_43166529_Optimising_experimental_human-to-mosquito_transmis.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Geraedts_43166529_Optimising_experimental_human-to-mosquito_transmis"
+    },
+    "43100610": {
+      "id": "2026_Grillet_43100610_Mining-driven_Forest_Fragmentation_Shapes_Malaria_",
+      "path": "02_Fontes/Papers/2026_Grillet_43100610_Mining-driven_Forest_Fragmentation_Shapes_Malaria_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Grillet_43100610_Mining-driven_Forest_Fragmentation_Shapes_Malaria_"
+    },
+    "43150721": {
+      "id": "2026_Guindo_43150721_Seasonal_and_species-specific_patterns_of_mosquito",
+      "path": "02_Fontes/Papers/2026_Guindo_43150721_Seasonal_and_species-specific_patterns_of_mosquito.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Guindo_43150721_Seasonal_and_species-specific_patterns_of_mosquito"
+    },
+    "42973081": {
+      "id": "2026_Guo_42973081_A_gut_symbiotic_bacterium_enhances_baculovirus_res",
+      "path": "02_Fontes/Papers/2026_Guo_42973081_A_gut_symbiotic_bacterium_enhances_baculovirus_res.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Guo_42973081_A_gut_symbiotic_bacterium_enhances_baculovirus_res"
+    },
+    "43053179": {
+      "id": "2026_Guo_43053179_An_actionable_field_practice_integrated_with_real-",
+      "path": "02_Fontes/Papers/2026_Guo_43053179_An_actionable_field_practice_integrated_with_real-.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Guo_43053179_An_actionable_field_practice_integrated_with_real-"
+    },
+    "42993832": {
+      "id": "2026_Hadjilaou_42993832_CD8+_T_cells_induce_RIPK1-regulated_brain_endothel",
+      "path": "02_Fontes/Papers/2026_Hadjilaou_42993832_CD8+_T_cells_induce_RIPK1-regulated_brain_endothel.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Hadjilaou_42993832_CD8%2B_T_cells_induce_RIPK1-regulated_brain_endothel"
+    },
+    "43010056": {
+      "id": "2026_Hape_43010056_Fitness_traits_and_genetic_characterization_of_a_n",
+      "path": "02_Fontes/Papers/2026_Hape_43010056_Fitness_traits_and_genetic_characterization_of_a_n.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Hape_43010056_Fitness_traits_and_genetic_characterization_of_a_n"
+    },
+    "43077712": {
+      "id": "2026_Harju_43077712_Natural_Infection_Induces_Antibodies_Targeting_Pfs",
+      "path": "02_Fontes/Papers/2026_Harju_43077712_Natural_Infection_Induces_Antibodies_Targeting_Pfs.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Harju_43077712_Natural_Infection_Induces_Antibodies_Targeting_Pfs"
+    },
+    "43043974": {
+      "id": "2026_Hartner_43043974_The_effects_of_environmental_temperature_on_the_ex",
+      "path": "02_Fontes/Papers/2026_Hartner_43043974_The_effects_of_environmental_temperature_on_the_ex.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Hartner_43043974_The_effects_of_environmental_temperature_on_the_ex"
+    },
+    "42964434": {
+      "id": "2026_Hassaan_42964434_Cerebral_Malaria_Due_to_Plasmodium_Vivax_An_Unexpe",
+      "path": "02_Fontes/Papers/2026_Hassaan_42964434_Cerebral_Malaria_Due_to_Plasmodium_Vivax_An_Unexpe.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Hassaan_42964434_Cerebral_Malaria_Due_to_Plasmodium_Vivax_An_Unexpe"
+    },
+    "43063246": {
+      "id": "2026_Henriques-Santos_43063246_Biostable_insect_kinin_mimetics_in_either_blood_or",
+      "path": "02_Fontes/Papers/2026_Henriques-Santos_43063246_Biostable_insect_kinin_mimetics_in_either_blood_or.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Henriques-Santos_43063246_Biostable_insect_kinin_mimetics_in_either_blood_or"
+    },
+    "43046336": {
+      "id": "2026_Heu_43046336_Fitness_costs_and_effects_on_the_peritrophic_matri",
+      "path": "02_Fontes/Papers/2026_Heu_43046336_Fitness_costs_and_effects_on_the_peritrophic_matri.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Heu_43046336_Fitness_costs_and_effects_on_the_peritrophic_matri"
+    },
+    "42995426": {
+      "id": "2026_Hildebrand_42995426_Interleukin-15_complex-induced_interleukin-10_acts",
+      "path": "02_Fontes/Papers/2026_Hildebrand_42995426_Interleukin-15_complex-induced_interleukin-10_acts.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Hildebrand_42995426_Interleukin-15_complex-induced_interleukin-10_acts"
+    },
+    "43131571": {
+      "id": "2026_Hitchings_43131571_Spatiotemporal_Variation_in_Dengue_Incidence_in_Be",
+      "path": "02_Fontes/Papers/2026_Hitchings_43131571_Spatiotemporal_Variation_in_Dengue_Incidence_in_Be.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Hitchings_43131571_Spatiotemporal_Variation_in_Dengue_Incidence_in_Be"
+    },
+    "43023846": {
+      "id": "2026_Huang_43023846_Accumulation_of_Polyphosphate_Inhibits_Biofilm_For",
+      "path": "02_Fontes/Papers/2026_Huang_43023846_Accumulation_of_Polyphosphate_Inhibits_Biofilm_For.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Huang_43023846_Accumulation_of_Polyphosphate_Inhibits_Biofilm_For"
+    },
+    "43008729": {
+      "id": "2026_Ibrasheva_43008729_Plasmodium_falciparum_Hsp90_supports_DNA_replicati",
+      "path": "02_Fontes/Papers/2026_Ibrasheva_43008729_Plasmodium_falciparum_Hsp90_supports_DNA_replicati.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Ibrasheva_43008729_Plasmodium_falciparum_Hsp90_supports_DNA_replicati"
+    },
+    "43132962": {
+      "id": "2026_Indriani_43132962_Long-term_dengue_control_in_a_hyperendemic_setting",
+      "path": "02_Fontes/Papers/2026_Indriani_43132962_Long-term_dengue_control_in_a_hyperendemic_setting.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Indriani_43132962_Long-term_dengue_control_in_a_hyperendemic_setting"
+    },
+    "42968153": {
+      "id": "2026_Issiaka_42968153_Clinical_presentation_of_severe_malaria_in_childre",
+      "path": "02_Fontes/Papers/2026_Issiaka_42968153_Clinical_presentation_of_severe_malaria_in_childre.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Issiaka_42968153_Clinical_presentation_of_severe_malaria_in_childre"
+    },
+    "10.648982026.08.12.744368": {
+      "id": "2026_Jabre_10.648982026.08.12.744368_Lactylated_histones_mark_virulence_gene_families_i",
+      "path": "02_Fontes/Papers/2026_Jabre_10.648982026.08.12.744368_Lactylated_histones_mark_virulence_gene_families_i.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Jabre_10.648982026.08.12.744368_Lactylated_histones_mark_virulence_gene_families_i"
+    },
+    "43097721": {
+      "id": "2026_Jasper_43097721_Molecular_genetics_of_Aedes_aegypti_historical_adv",
+      "path": "02_Fontes/Papers/2026_Jasper_43097721_Molecular_genetics_of_Aedes_aegypti_historical_adv.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Jasper_43097721_Molecular_genetics_of_Aedes_aegypti_historical_adv"
+    },
+    "43198523": {
+      "id": "2026_Jeevanandam_43198523_Immunometabolic_consequences_of_bacterial_transloc",
+      "path": "02_Fontes/Papers/2026_Jeevanandam_43198523_Immunometabolic_consequences_of_bacterial_transloc.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Jeevanandam_43198523_Immunometabolic_consequences_of_bacterial_transloc"
+    },
+    "43038290": {
+      "id": "2026_Jia_43038290_NF-κBDif-driven_miR-1000_feedback_restrains_toll_s",
+      "path": "02_Fontes/Papers/2026_Jia_43038290_NF-κBDif-driven_miR-1000_feedback_restrains_toll_s.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Jia_43038290_NF-%CE%BABDif-driven_miR-1000_feedback_restrains_toll_s"
+    },
+    "43077510": {
+      "id": "2026_Jiang_43077510_Immunometabolic_basis_of_glutamine_supplementation",
+      "path": "02_Fontes/Papers/2026_Jiang_43077510_Immunometabolic_basis_of_glutamine_supplementation.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Jiang_43077510_Immunometabolic_basis_of_glutamine_supplementation"
+    },
+    "43039802": {
+      "id": "2026_Johnson_43039802_Life-history_trade-offs_the_constraints_underlying",
+      "path": "02_Fontes/Papers/2026_Johnson_43039802_Life-history_trade-offs_the_constraints_underlying.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Johnson_43039802_Life-history_trade-offs_the_constraints_underlying"
+    },
+    "42968523": {
+      "id": "2026_Kabbashi_42968523_Beyond_the_Microbial_Hypothesis_Shared_Genetic,_Os",
+      "path": "02_Fontes/Papers/2026_Kabbashi_42968523_Beyond_the_Microbial_Hypothesis_Shared_Genetic,_Os.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Kabbashi_42968523_Beyond_the_Microbial_Hypothesis_Shared_Genetic%2C_Os"
+    },
+    "43015033": {
+      "id": "2026_Kakulu_43015033_Mosquito_vector_abundance,_spatial_distribution_an",
+      "path": "02_Fontes/Papers/2026_Kakulu_43015033_Mosquito_vector_abundance,_spatial_distribution_an.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Kakulu_43015033_Mosquito_vector_abundance%2C_spatial_distribution_an"
+    },
+    "42926992": {
+      "id": "2026_Kalyetsi_42926992_Diversity,_Distribution,_and_Plasmodium_falciparum_Sporozoite_Infectivity_of_Ano",
+      "path": "02_Fontes/Papers/2026_Kalyetsi_42926992_Diversity,_Distribution,_and_Plasmodium_falciparum_Sporozoite_Infectivity_of_Ano.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Kalyetsi_42926992_Diversity%2C_Distribution%2C_and_Plasmodium_falciparum_Sporozoite_Infectivity_of_Ano"
+    },
+    "42922745": {
+      "id": "2026_Kappe_42922745_Parasite_and_host_factors_associated_with_malaria_parasite_liver_stage_latency.",
+      "path": "02_Fontes/Papers/2026_Kappe_42922745_Parasite_and_host_factors_associated_with_malaria_parasite_liver_stage_latency..md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Kappe_42922745_Parasite_and_host_factors_associated_with_malaria_parasite_liver_stage_latency."
+    },
+    "43214534": {
+      "id": "2026_Karnauskas_43214534_Diversity_in_the_Strength_and_Timing_of_the_Dengue",
+      "path": "02_Fontes/Papers/2026_Karnauskas_43214534_Diversity_in_the_Strength_and_Timing_of_the_Dengue.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Karnauskas_43214534_Diversity_in_the_Strength_and_Timing_of_the_Dengue"
+    },
+    "43072377": {
+      "id": "2026_Karunakaran_43072377_A_gut-brain_axis_for_aversive_interoception_drives",
+      "path": "02_Fontes/Papers/2026_Karunakaran_43072377_A_gut-brain_axis_for_aversive_interoception_drives.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Karunakaran_43072377_A_gut-brain_axis_for_aversive_interoception_drives"
+    },
+    "43008025": {
+      "id": "2026_Kawaguchi_43008025_N-terminal_integrity_governs_heptamer_assembly_and",
+      "path": "02_Fontes/Papers/2026_Kawaguchi_43008025_N-terminal_integrity_governs_heptamer_assembly_and.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Kawaguchi_43008025_N-terminal_integrity_governs_heptamer_assembly_and"
+    },
+    "43171432": {
+      "id": "2026_Kawiecki_43171432_Temporal_associations_between_Aedes_aegypti_infect",
+      "path": "02_Fontes/Papers/2026_Kawiecki_43171432_Temporal_associations_between_Aedes_aegypti_infect.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Kawiecki_43171432_Temporal_associations_between_Aedes_aegypti_infect"
+    },
+    "42975102": {
+      "id": "2026_Kharal_42975102_Axon_Content_of_the_Circumpapillary_Nerve_Fiber_La",
+      "path": "02_Fontes/Papers/2026_Kharal_42975102_Axon_Content_of_the_Circumpapillary_Nerve_Fiber_La.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Kharal_42975102_Axon_Content_of_the_Circumpapillary_Nerve_Fiber_La"
+    },
+    "43019102": {
+      "id": "2026_Kiam_43019102_Complex_non-transmission_and_widespread_insecticid",
+      "path": "02_Fontes/Papers/2026_Kiam_43019102_Complex_non-transmission_and_widespread_insecticid.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Kiam_43019102_Complex_non-transmission_and_widespread_insecticid"
+    },
+    "43210891": {
+      "id": "2026_Kucharowski_43210891_Insulin-like_peptide_secretion_is_mediated_by_pero",
+      "path": "02_Fontes/Papers/2026_Kucharowski_43210891_Insulin-like_peptide_secretion_is_mediated_by_pero.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Kucharowski_43210891_Insulin-like_peptide_secretion_is_mediated_by_pero"
+    },
+    "43118628": {
+      "id": "2026_Kumar_43118628_Developmental_cadmium_exposure_induces_multigenera",
+      "path": "02_Fontes/Papers/2026_Kumar_43118628_Developmental_cadmium_exposure_induces_multigenera.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Kumar_43118628_Developmental_cadmium_exposure_induces_multigenera"
+    },
+    "43044838": {
+      "id": "2026_Lakshminarayanan_43044838_Modelling_modified_insect_release_interventions_fo",
+      "path": "02_Fontes/Papers/2026_Lakshminarayanan_43044838_Modelling_modified_insect_release_interventions_fo.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Lakshminarayanan_43044838_Modelling_modified_insect_release_interventions_fo"
+    },
+    "43222398": {
+      "id": "2026_Lazzaro_43222398_Infection_outcome_is_determined_by_reciprocal_effe",
+      "path": "02_Fontes/Papers/2026_Lazzaro_43222398_Infection_outcome_is_determined_by_reciprocal_effe.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Lazzaro_43222398_Infection_outcome_is_determined_by_reciprocal_effe"
+    },
+    "43201490": {
+      "id": "2026_Ledwith_43201490_Obesity,_inflammation_and_immunity_trained_innate_",
+      "path": "02_Fontes/Papers/2026_Ledwith_43201490_Obesity,_inflammation_and_immunity_trained_innate_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Ledwith_43201490_Obesity%2C_inflammation_and_immunity_trained_innate_"
+    },
+    "43169016": {
+      "id": "2026_Leleu_43169016_Gut_microbiota_remodeling_is_associated_with_neuro",
+      "path": "02_Fontes/Papers/2026_Leleu_43169016_Gut_microbiota_remodeling_is_associated_with_neuro.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Leleu_43169016_Gut_microbiota_remodeling_is_associated_with_neuro"
+    },
+    "43019107": {
+      "id": "2026_Li_43019107_The_prediction_of_Aedes_mosquito_abundance_using_r",
+      "path": "02_Fontes/Papers/2026_Li_43019107_The_prediction_of_Aedes_mosquito_abundance_using_r.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Li_43019107_The_prediction_of_Aedes_mosquito_abundance_using_r"
+    },
+    "43083712": {
+      "id": "2026_Li_43083712_Down-Regulation_of_eIF3L_Is_Associated_with_Decrea",
+      "path": "02_Fontes/Papers/2026_Li_43083712_Down-Regulation_of_eIF3L_Is_Associated_with_Decrea.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Li_43083712_Down-Regulation_of_eIF3L_Is_Associated_with_Decrea"
+    },
+    "43149149": {
+      "id": "2026_Li_43149149_Transient_Cry1Ac_expression_in_Hydrilla_verticilla",
+      "path": "02_Fontes/Papers/2026_Li_43149149_Transient_Cry1Ac_expression_in_Hydrilla_verticilla.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Li_43149149_Transient_Cry1Ac_expression_in_Hydrilla_verticilla"
+    },
+    "43224502": {
+      "id": "2026_Li_43224502_The_potential_flight_capacity_of_Aedes_albopictus.",
+      "path": "02_Fontes/Papers/2026_Li_43224502_The_potential_flight_capacity_of_Aedes_albopictus..md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Li_43224502_The_potential_flight_capacity_of_Aedes_albopictus."
+    },
+    "43161487": {
+      "id": "2026_Lim_43161487_Rapid_global_growth_and_intensification_of_dengue_",
+      "path": "02_Fontes/Papers/2026_Lim_43161487_Rapid_global_growth_and_intensification_of_dengue_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Lim_43161487_Rapid_global_growth_and_intensification_of_dengue_"
+    },
+    "43015982": {
+      "id": "2026_Limonta_43015982_Heterogeneous_Permissiveness_of_Chicken_Cells_and_",
+      "path": "02_Fontes/Papers/2026_Limonta_43015982_Heterogeneous_Permissiveness_of_Chicken_Cells_and_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Limonta_43015982_Heterogeneous_Permissiveness_of_Chicken_Cells_and_"
+    },
+    "43045759": {
+      "id": "2026_Lisicki_43045759_Staggered_cryo-plasma_FIB_milling_enables_high-thr",
+      "path": "02_Fontes/Papers/2026_Lisicki_43045759_Staggered_cryo-plasma_FIB_milling_enables_high-thr.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Lisicki_43045759_Staggered_cryo-plasma_FIB_milling_enables_high-thr"
+    },
+    "42945163": {
+      "id": "2026_Loh_42945163_fruitless_is_essential_for_male_Aedes_aegypti_mosquito_attraction_to_female_flig",
+      "path": "02_Fontes/Papers/2026_Loh_42945163_fruitless_is_essential_for_male_Aedes_aegypti_mosquito_attraction_to_female_flig.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Loh_42945163_fruitless_is_essential_for_male_Aedes_aegypti_mosquito_attraction_to_female_flig"
+    },
+    "43149648": {
+      "id": "2026_Lombardi_43149648_JNK_signaling_regulates_reproductive_trade-offs_af",
+      "path": "02_Fontes/Papers/2026_Lombardi_43149648_JNK_signaling_regulates_reproductive_trade-offs_af.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Lombardi_43149648_JNK_signaling_regulates_reproductive_trade-offs_af"
+    },
+    "42962859": {
+      "id": "2026_Lou_42962859_The_EF1A2-PABP-E75_axis_coordinates_metabolic_repr",
+      "path": "02_Fontes/Papers/2026_Lou_42962859_The_EF1A2-PABP-E75_axis_coordinates_metabolic_repr.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Lou_42962859_The_EF1A2-PABP-E75_axis_coordinates_metabolic_repr"
+    },
+    "43003214": {
+      "id": "2026_Luthuli_43003214_Geldanamycin_and_novobiocin_induce_unique_conforma",
+      "path": "02_Fontes/Papers/2026_Luthuli_43003214_Geldanamycin_and_novobiocin_induce_unique_conforma.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Luthuli_43003214_Geldanamycin_and_novobiocin_induce_unique_conforma"
+    },
+    "10.648982026.12.20.775655": {
+      "id": "2026_Lynch_10.648982026.12.20.775655_Unsupplemented_human_plasma_supports_long-term_col",
+      "path": "02_Fontes/Papers/2026_Lynch_10.648982026.12.20.775655_Unsupplemented_human_plasma_supports_long-term_col.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Lynch_10.648982026.12.20.775655_Unsupplemented_human_plasma_supports_long-term_col"
+    },
+    "43049932": {
+      "id": "2026_Maidin_43049932_Microbial_Shifts_in_Metisa_plana_(Lepidoptera_Psyc",
+      "path": "02_Fontes/Papers/2026_Maidin_43049932_Microbial_Shifts_in_Metisa_plana_(Lepidoptera_Psyc.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Maidin_43049932_Microbial_Shifts_in_Metisa_plana_%28Lepidoptera_Psyc"
+    },
+    "43206912": {
+      "id": "2026_Maleki-Ravasan_43206912_Temporal_and_form-dependent_dynamics_of_culturable",
+      "path": "02_Fontes/Papers/2026_Maleki-Ravasan_43206912_Temporal_and_form-dependent_dynamics_of_culturable.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Maleki-Ravasan_43206912_Temporal_and_form-dependent_dynamics_of_culturable"
+    },
+    "42933403": {
+      "id": "2026_Mallen_42933403_Amyloid-mediated_RNA_uptake_by_sperm_for_embryonic_delivery.",
+      "path": "02_Fontes/Papers/2026_Mallen_42933403_Amyloid-mediated_RNA_uptake_by_sperm_for_embryonic_delivery..md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Mallen_42933403_Amyloid-mediated_RNA_uptake_by_sperm_for_embryonic_delivery."
+    },
+    "42933572": {
+      "id": "2026_Mallick_42933572_Inositol_hexakisphosphate_kinase_1_regulates_polyphosphate_synthesis_by_maintain",
+      "path": "02_Fontes/Papers/2026_Mallick_42933572_Inositol_hexakisphosphate_kinase_1_regulates_polyphosphate_synthesis_by_maintain.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Mallick_42933572_Inositol_hexakisphosphate_kinase_1_regulates_polyphosphate_synthesis_by_maintain"
+    },
+    "43160626": {
+      "id": "2026_Mani_43160626_A_comparative_review_of_insect_serpins,_with_empha",
+      "path": "02_Fontes/Papers/2026_Mani_43160626_A_comparative_review_of_insect_serpins,_with_empha.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Mani_43160626_A_comparative_review_of_insect_serpins%2C_with_empha"
+    },
+    "42922156": {
+      "id": "2026_Manyaka-Tientcheu_42922156_Lack_of_fitness_cost_associated_to_CYP9K1-mediated_insecticide_resistance_in_Ano",
+      "path": "02_Fontes/Papers/2026_Manyaka-Tientcheu_42922156_Lack_of_fitness_cost_associated_to_CYP9K1-mediated_insecticide_resistance_in_Ano.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Manyaka-Tientcheu_42922156_Lack_of_fitness_cost_associated_to_CYP9K1-mediated_insecticide_resistance_in_Ano"
+    },
+    "43093894": {
+      "id": "2026_Marceló-Díaz_43093894_Spatiotemporal_Modeling_of_Aedes_aegypti_in_La_Gua",
+      "path": "02_Fontes/Papers/2026_Marceló-Díaz_43093894_Spatiotemporal_Modeling_of_Aedes_aegypti_in_La_Gua.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Marcel%C3%B3-D%C3%ADaz_43093894_Spatiotemporal_Modeling_of_Aedes_aegypti_in_La_Gua"
+    },
+    "43113747": {
+      "id": "2026_Martinez_43113747_mRNA_delivery_of_Plasmodium_vivax_circumsporozoite",
+      "path": "02_Fontes/Papers/2026_Martinez_43113747_mRNA_delivery_of_Plasmodium_vivax_circumsporozoite.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Martinez_43113747_mRNA_delivery_of_Plasmodium_vivax_circumsporozoite"
+    },
+    "43040049": {
+      "id": "2026_Michieletto_43040049_Maternal_and_early_life_obesity_programs_CD4T_cell",
+      "path": "02_Fontes/Papers/2026_Michieletto_43040049_Maternal_and_early_life_obesity_programs_CD4T_cell.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Michieletto_43040049_Maternal_and_early_life_obesity_programs_CD4T_cell"
+    },
+    "10.648982026.11.19.767790": {
+      "id": "2026_Miot_10.648982026.11.19.767790_A_standardized_mosquito-to-mouse_transmission_assa",
+      "path": "02_Fontes/Papers/2026_Miot_10.648982026.11.19.767790_A_standardized_mosquito-to-mouse_transmission_assa.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Miot_10.648982026.11.19.767790_A_standardized_mosquito-to-mouse_transmission_assa"
+    },
+    "43113009": {
+      "id": "2026_Montgomery_43113009_Genomic_sentinels_anticipatory_invasive-mosquito_s",
+      "path": "02_Fontes/Papers/2026_Montgomery_43113009_Genomic_sentinels_anticipatory_invasive-mosquito_s.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Montgomery_43113009_Genomic_sentinels_anticipatory_invasive-mosquito_s"
+    },
+    "43047261": {
+      "id": "2026_Morin-Poulard_43047261_Dynamics_of_Drosophila_immune_stress_hematopoiesis",
+      "path": "02_Fontes/Papers/2026_Morin-Poulard_43047261_Dynamics_of_Drosophila_immune_stress_hematopoiesis.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Morin-Poulard_43047261_Dynamics_of_Drosophila_immune_stress_hematopoiesis"
+    },
+    "43171350": {
+      "id": "2026_Mosha_43171350_Integrated_serological_and_entomological_surveys_r",
+      "path": "02_Fontes/Papers/2026_Mosha_43171350_Integrated_serological_and_entomological_surveys_r.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Mosha_43171350_Integrated_serological_and_entomological_surveys_r"
+    },
+    "43079506": {
+      "id": "2026_Muchiri_43079506_A_national_geocoded_inventory_of_Aedes_mosquitoes_",
+      "path": "02_Fontes/Papers/2026_Muchiri_43079506_A_national_geocoded_inventory_of_Aedes_mosquitoes_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Muchiri_43079506_A_national_geocoded_inventory_of_Aedes_mosquitoes_"
+    },
+    "43090014": {
+      "id": "2026_Murtaza_43090014_RNA_Interference_for_Insect_Pest_Management_Linkin",
+      "path": "02_Fontes/Papers/2026_Murtaza_43090014_RNA_Interference_for_Insect_Pest_Management_Linkin.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Murtaza_43090014_RNA_Interference_for_Insect_Pest_Management_Linkin"
+    },
+    "43086403": {
+      "id": "2026_Mussgnug_43086403_Temperature-sensitive_N^6^-methyladenosine_interac",
+      "path": "02_Fontes/Papers/2026_Mussgnug_43086403_Temperature-sensitive_N^6^-methyladenosine_interac.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Mussgnug_43086403_Temperature-sensitive_N%5E6%5E-methyladenosine_interac"
+    },
+    "43009960": {
+      "id": "2026_Natchema_43009960_Escalating_pyrethroid_resistance_in_Anopheles_fune",
+      "path": "02_Fontes/Papers/2026_Natchema_43009960_Escalating_pyrethroid_resistance_in_Anopheles_fune.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Natchema_43009960_Escalating_pyrethroid_resistance_in_Anopheles_fune"
+    },
+    "10.648982026.12.13.773716": {
+      "id": "2026_Naung_10.648982026.12.13.773716_Genomic_signatures_of_immune_escape_identify_share",
+      "path": "02_Fontes/Papers/2026_Naung_10.648982026.12.13.773716_Genomic_signatures_of_immune_escape_identify_share.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Naung_10.648982026.12.13.773716_Genomic_signatures_of_immune_escape_identify_share"
+    },
+    "43100030": {
+      "id": "2026_Ngui_43100030_Detection_of_Wolbachia_(Rickettsiales_Anaplasmatac",
+      "path": "02_Fontes/Papers/2026_Ngui_43100030_Detection_of_Wolbachia_(Rickettsiales_Anaplasmatac.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Ngui_43100030_Detection_of_Wolbachia_%28Rickettsiales_Anaplasmatac"
+    },
+    "43181932": {
+      "id": "2026_Noel_43181932_Sublethal_insecticide_exposure_and_temperature_int",
+      "path": "02_Fontes/Papers/2026_Noel_43181932_Sublethal_insecticide_exposure_and_temperature_int.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Noel_43181932_Sublethal_insecticide_exposure_and_temperature_int"
+    },
+    "43204538": {
+      "id": "2026_Nwankwo_43204538_Characterization_of_exopolyphosphatase_and_vacuola",
+      "path": "02_Fontes/Papers/2026_Nwankwo_43204538_Characterization_of_exopolyphosphatase_and_vacuola.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Nwankwo_43204538_Characterization_of_exopolyphosphatase_and_vacuola"
+    },
+    "43017112": {
+      "id": "2026_Okumura_43017112_Individual_variation_in_food_odor_sensitivity_is_r",
+      "path": "02_Fontes/Papers/2026_Okumura_43017112_Individual_variation_in_food_odor_sensitivity_is_r.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Okumura_43017112_Individual_variation_in_food_odor_sensitivity_is_r"
+    },
+    "43005284": {
+      "id": "2026_Olafusi_43005284_Microbiota-mediated_blocking_ofsporozoites_in_a_sy",
+      "path": "02_Fontes/Papers/2026_Olafusi_43005284_Microbiota-mediated_blocking_ofsporozoites_in_a_sy.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Olafusi_43005284_Microbiota-mediated_blocking_ofsporozoites_in_a_sy"
+    },
+    "42922707": {
+      "id": "2026_Orfano_42922707_Identification_of_genetic_variants_in_Pfs25_and_functional_evaluation_in_mosquit",
+      "path": "02_Fontes/Papers/2026_Orfano_42922707_Identification_of_genetic_variants_in_Pfs25_and_functional_evaluation_in_mosquit.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Orfano_42922707_Identification_of_genetic_variants_in_Pfs25_and_functional_evaluation_in_mosquit"
+    },
+    "43023858": {
+      "id": "2026_Ortiz-Severín_43023858_Polyphosphate_Metabolism_and_Pyoverdine_Production",
+      "path": "02_Fontes/Papers/2026_Ortiz-Severín_43023858_Polyphosphate_Metabolism_and_Pyoverdine_Production.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Ortiz-Sever%C3%ADn_43023858_Polyphosphate_Metabolism_and_Pyoverdine_Production"
+    },
+    "42935373": {
+      "id": "2026_Ouyang_42935373_Microsatellite_expansion_redirects_chromatin_modifiers_to_confer_insect_resistan",
+      "path": "02_Fontes/Papers/2026_Ouyang_42935373_Microsatellite_expansion_redirects_chromatin_modifiers_to_confer_insect_resistan.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Ouyang_42935373_Microsatellite_expansion_redirects_chromatin_modifiers_to_confer_insect_resistan"
+    },
+    "43084354": {
+      "id": "2026_Palmer_43084354_Large_deletion_variants_in_a_Plasmodium_falciparum",
+      "path": "02_Fontes/Papers/2026_Palmer_43084354_Large_deletion_variants_in_a_Plasmodium_falciparum.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Palmer_43084354_Large_deletion_variants_in_a_Plasmodium_falciparum"
+    },
+    "43167794": {
+      "id": "2026_Pan_43167794_Spatial_genetic_structure_and_distribution_of_knoc",
+      "path": "02_Fontes/Papers/2026_Pan_43167794_Spatial_genetic_structure_and_distribution_of_knoc.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Pan_43167794_Spatial_genetic_structure_and_distribution_of_knoc"
+    },
+    "43022950": {
+      "id": "2026_Paul_43022950_A_climate-driven_mechanistic_transmission_model_to",
+      "path": "02_Fontes/Papers/2026_Paul_43022950_A_climate-driven_mechanistic_transmission_model_to.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Paul_43022950_A_climate-driven_mechanistic_transmission_model_to"
+    },
+    "43145799": {
+      "id": "2026_Paz_43145799_Insect_pest_community_structure_in_Bt_and_non-Bt_s",
+      "path": "02_Fontes/Papers/2026_Paz_43145799_Insect_pest_community_structure_in_Bt_and_non-Bt_s.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Paz_43145799_Insect_pest_community_structure_in_Bt_and_non-Bt_s"
+    },
+    "43149158": {
+      "id": "2026_Peláez-Aguilar_43149158_Transgenic_expression_of_the_Spodoptera_frugiperda",
+      "path": "02_Fontes/Papers/2026_Peláez-Aguilar_43149158_Transgenic_expression_of_the_Spodoptera_frugiperda.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Pel%C3%A1ez-Aguilar_43149158_Transgenic_expression_of_the_Spodoptera_frugiperda"
+    },
+    "42999527": {
+      "id": "2026_Perkins_42999527_Integrated_Plasmodium_falciparum_Transcriptomics_R",
+      "path": "02_Fontes/Papers/2026_Perkins_42999527_Integrated_Plasmodium_falciparum_Transcriptomics_R.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Perkins_42999527_Integrated_Plasmodium_falciparum_Transcriptomics_R"
+    },
+    "43058765": {
+      "id": "2026_Piccinno_43058765_Provenance_and_competence_for_CHIKV_and_DENV_of_Ae",
+      "path": "02_Fontes/Papers/2026_Piccinno_43058765_Provenance_and_competence_for_CHIKV_and_DENV_of_Ae.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Piccinno_43058765_Provenance_and_competence_for_CHIKV_and_DENV_of_Ae"
+    },
+    "43021434": {
+      "id": "2026_Potdar_43021434_Evaluation_of_the_role_of_P2_neurons_on_female_pos",
+      "path": "02_Fontes/Papers/2026_Potdar_43021434_Evaluation_of_the_role_of_P2_neurons_on_female_pos.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Potdar_43021434_Evaluation_of_the_role_of_P2_neurons_on_female_pos"
+    },
+    "42926553": {
+      "id": "2026_Press_42926553_Repeated_malaria_exposure_reprograms_Vδ2+_γδ_T_cell_chromatin_accessibility_and_",
+      "path": "02_Fontes/Papers/2026_Press_42926553_Repeated_malaria_exposure_reprograms_Vδ2+_γδ_T_cell_chromatin_accessibility_and_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Press_42926553_Repeated_malaria_exposure_reprograms_V%CE%B42%2B_%CE%B3%CE%B4_T_cell_chromatin_accessibility_and_"
+    },
+    "43117622": {
+      "id": "2026_Priyanka_43117622_Identification,_Molecular_Cloning_and_Functional_C",
+      "path": "02_Fontes/Papers/2026_Priyanka_43117622_Identification,_Molecular_Cloning_and_Functional_C.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Priyanka_43117622_Identification%2C_Molecular_Cloning_and_Functional_C"
+    },
+    "43082089": {
+      "id": "2026_Qi_43082089_Sulfakinin_Signaling_Regulates_Feeding_and_Energy_",
+      "path": "02_Fontes/Papers/2026_Qi_43082089_Sulfakinin_Signaling_Regulates_Feeding_and_Energy_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Qi_43082089_Sulfakinin_Signaling_Regulates_Feeding_and_Energy_"
+    },
+    "43143557": {
+      "id": "2026_Quan_43143557_Development_as_risk_infrastructure_transitions_dri",
+      "path": "02_Fontes/Papers/2026_Quan_43143557_Development_as_risk_infrastructure_transitions_dri.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Quan_43143557_Development_as_risk_infrastructure_transitions_dri"
+    },
+    "42976849": {
+      "id": "2026_Randel_42976849_Brain-wide_activity_imaging_with_electron_microsco",
+      "path": "02_Fontes/Papers/2026_Randel_42976849_Brain-wide_activity_imaging_with_electron_microsco.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Randel_42976849_Brain-wide_activity_imaging_with_electron_microsco"
+    },
+    "43117594": {
+      "id": "2026_Rathore_43117594_Climatic_suitability_of_Aedes_aegypti_in_India_pre",
+      "path": "02_Fontes/Papers/2026_Rathore_43117594_Climatic_suitability_of_Aedes_aegypti_in_India_pre.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Rathore_43117594_Climatic_suitability_of_Aedes_aegypti_in_India_pre"
+    },
+    "43148437": {
+      "id": "2026_Recio-Tótoro_43148437_An_integrative_redox_perspective_on_the_ookinete-t",
+      "path": "02_Fontes/Papers/2026_Recio-Tótoro_43148437_An_integrative_redox_perspective_on_the_ookinete-t.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Recio-T%C3%B3toro_43148437_An_integrative_redox_perspective_on_the_ookinete-t"
+    },
+    "43044588": {
+      "id": "2026_Repollés-de-Dalmau_43044588_Microglial_SUCNR1_senses_metabolic_state_to_regula",
+      "path": "02_Fontes/Papers/2026_Repollés-de-Dalmau_43044588_Microglial_SUCNR1_senses_metabolic_state_to_regula.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Repoll%C3%A9s-de-Dalmau_43044588_Microglial_SUCNR1_senses_metabolic_state_to_regula"
+    },
+    "43027914": {
+      "id": "2026_Reytor-González_43027914_Immunometabolic_Memory_in_Obesity_Nutritional_Driv",
+      "path": "02_Fontes/Papers/2026_Reytor-González_43027914_Immunometabolic_Memory_in_Obesity_Nutritional_Driv.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Reytor-Gonz%C3%A1lez_43027914_Immunometabolic_Memory_in_Obesity_Nutritional_Driv"
+    },
+    "43086222": {
+      "id": "2026_Richardson_43086222_Coevolutionary_constraints_of_Zika_virus_nonstruct",
+      "path": "02_Fontes/Papers/2026_Richardson_43086222_Coevolutionary_constraints_of_Zika_virus_nonstruct.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Richardson_43086222_Coevolutionary_constraints_of_Zika_virus_nonstruct"
+    },
+    "10.648982026.11.06.764883": {
+      "id": "2026_Robin-Champgneul_10.648982026.11.06.764883_Polyphosphate_metabolism_genes_are_associated_with",
+      "path": "02_Fontes/Papers/2026_Robin-Champgneul_10.648982026.11.06.764883_Polyphosphate_metabolism_genes_are_associated_with.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Robin-Champgneul_10.648982026.11.06.764883_Polyphosphate_metabolism_genes_are_associated_with"
+    },
+    "42995941": {
+      "id": "2026_Roedel_42995941_Brain_microvascular_endothelial_cell_dysfunction_d",
+      "path": "02_Fontes/Papers/2026_Roedel_42995941_Brain_microvascular_endothelial_cell_dysfunction_d.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Roedel_42995941_Brain_microvascular_endothelial_cell_dysfunction_d"
+    },
+    "43132383": {
+      "id": "2026_Rubio_43132383_Dengue_Transmission_Modelling_Assessing_the_Effect",
+      "path": "02_Fontes/Papers/2026_Rubio_43132383_Dengue_Transmission_Modelling_Assessing_the_Effect.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Rubio_43132383_Dengue_Transmission_Modelling_Assessing_the_Effect"
+    },
+    "43228614": {
+      "id": "2026_Rund_43228614_It_is_about_timeless_mosquito_fitness_and_malaria_",
+      "path": "02_Fontes/Papers/2026_Rund_43228614_It_is_about_timeless_mosquito_fitness_and_malaria_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Rund_43228614_It_is_about_timeless_mosquito_fitness_and_malaria_"
+    },
+    "43066088": {
+      "id": "2026_Sachdeva_43066088_Metabolic_profiling_of_brain_and_cerebrospinal_flu",
+      "path": "02_Fontes/Papers/2026_Sachdeva_43066088_Metabolic_profiling_of_brain_and_cerebrospinal_flu.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Sachdeva_43066088_Metabolic_profiling_of_brain_and_cerebrospinal_flu"
+    },
+    "43021904": {
+      "id": "2026_Saha_43021904_Optimized_protocol_for_single-cell_and_bulk_transc",
+      "path": "02_Fontes/Papers/2026_Saha_43021904_Optimized_protocol_for_single-cell_and_bulk_transc.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Saha_43021904_Optimized_protocol_for_single-cell_and_bulk_transc"
+    },
+    "43015880": {
+      "id": "2026_Schrieke_43015880_Optimizing_bacterial_enrichment_procedures_to_impr",
+      "path": "02_Fontes/Papers/2026_Schrieke_43015880_Optimizing_bacterial_enrichment_procedures_to_impr.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Schrieke_43015880_Optimizing_bacterial_enrichment_procedures_to_impr"
+    },
+    "10.648982026.12.07.771897": {
+      "id": "2026_Shrestha_10.648982026.12.07.771897_Prolonged_Exposure_to_Extracellular_Polyphosphate_",
+      "path": "02_Fontes/Papers/2026_Shrestha_10.648982026.12.07.771897_Prolonged_Exposure_to_Extracellular_Polyphosphate_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Shrestha_10.648982026.12.07.771897_Prolonged_Exposure_to_Extracellular_Polyphosphate_"
+    },
+    "43225523": {
+      "id": "2026_Singh_43225523_The_hidden_ecosystem_within_How_mosquito_microbiot",
+      "path": "02_Fontes/Papers/2026_Singh_43225523_The_hidden_ecosystem_within_How_mosquito_microbiot.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Singh_43225523_The_hidden_ecosystem_within_How_mosquito_microbiot"
+    },
+    "43037379": {
+      "id": "2026_Sinha_43037379_Evolutionary_Events_Underlying_Vector_Competence_a",
+      "path": "02_Fontes/Papers/2026_Sinha_43037379_Evolutionary_Events_Underlying_Vector_Competence_a.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Sinha_43037379_Evolutionary_Events_Underlying_Vector_Competence_a"
+    },
+    "43086285": {
+      "id": "2026_Stevens_43086285_Mitochondrial_dynamics_in_orthoflavivirus_infectio",
+      "path": "02_Fontes/Papers/2026_Stevens_43086285_Mitochondrial_dynamics_in_orthoflavivirus_infectio.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Stevens_43086285_Mitochondrial_dynamics_in_orthoflavivirus_infectio"
+    },
+    "43063265": {
+      "id": "2026_Su_43063265_Structural_basis_of_Anopheles_mosquito_salivary_pr",
+      "path": "02_Fontes/Papers/2026_Su_43063265_Structural_basis_of_Anopheles_mosquito_salivary_pr.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Su_43063265_Structural_basis_of_Anopheles_mosquito_salivary_pr"
+    },
+    "43198213": {
+      "id": "2026_Sun_43198213_Metabolic,_epigenetic,_and_redox_reprogramming_of_",
+      "path": "02_Fontes/Papers/2026_Sun_43198213_Metabolic,_epigenetic,_and_redox_reprogramming_of_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Sun_43198213_Metabolic%2C_epigenetic%2C_and_redox_reprogramming_of_"
+    },
+    "43045701": {
+      "id": "2026_Tan_43045701_Production_of_abundant_defective_viral_genomes_by_",
+      "path": "02_Fontes/Papers/2026_Tan_43045701_Production_of_abundant_defective_viral_genomes_by_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Tan_43045701_Production_of_abundant_defective_viral_genomes_by_"
+    },
+    "10.648982026.11.19.767835": {
+      "id": "2026_Tang_10.648982026.11.19.767835_The_ACDC_domains_of_AP2-O3_and_FD3_contribute_to_p",
+      "path": "02_Fontes/Papers/2026_Tang_10.648982026.11.19.767835_The_ACDC_domains_of_AP2-O3_and_FD3_contribute_to_p.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Tang_10.648982026.11.19.767835_The_ACDC_domains_of_AP2-O3_and_FD3_contribute_to_p"
+    },
+    "43100745": {
+      "id": "2026_Tang_43100745_The_ACDC_domains_of_AP2-O3_and_FD3_contribute_to_p",
+      "path": "02_Fontes/Papers/2026_Tang_43100745_The_ACDC_domains_of_AP2-O3_and_FD3_contribute_to_p.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Tang_43100745_The_ACDC_domains_of_AP2-O3_and_FD3_contribute_to_p"
+    },
+    "43013819": {
+      "id": "2026_Tchouatieu_43013819_Preventing_Malaria_Infections_and_Moving_toward_Ma",
+      "path": "02_Fontes/Papers/2026_Tchouatieu_43013819_Preventing_Malaria_Infections_and_Moving_toward_Ma.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Tchouatieu_43013819_Preventing_Malaria_Infections_and_Moving_toward_Ma"
+    },
+    "43079774": {
+      "id": "2026_Tennakoon_43079774_Extracellular_Polyphosphate_at_the_Host-Pathogen_I",
+      "path": "02_Fontes/Papers/2026_Tennakoon_43079774_Extracellular_Polyphosphate_at_the_Host-Pathogen_I.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Tennakoon_43079774_Extracellular_Polyphosphate_at_the_Host-Pathogen_I"
+    },
+    "43134556": {
+      "id": "2026_Tennakoon_43134556_RNA-seq_Analysis_Identifies_Host_Pathways_Linked_t",
+      "path": "02_Fontes/Papers/2026_Tennakoon_43134556_RNA-seq_Analysis_Identifies_Host_Pathways_Linked_t.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Tennakoon_43134556_RNA-seq_Analysis_Identifies_Host_Pathways_Linked_t"
+    },
+    "43231137": {
+      "id": "2026_Terhzaz_43231137_Oropouche_virus_infection_and_dissemination_in_lab",
+      "path": "02_Fontes/Papers/2026_Terhzaz_43231137_Oropouche_virus_infection_and_dissemination_in_lab.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Terhzaz_43231137_Oropouche_virus_infection_and_dissemination_in_lab"
+    },
+    "10.648982026.12.07.772115": {
+      "id": "2026_Torres_10.648982026.12.07.772115_A_nanobody-based_system_to_induce_proximity_betwee",
+      "path": "02_Fontes/Papers/2026_Torres_10.648982026.12.07.772115_A_nanobody-based_system_to_induce_proximity_betwee.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Torres_10.648982026.12.07.772115_A_nanobody-based_system_to_induce_proximity_betwee"
+    },
+    "42992273": {
+      "id": "2026_Turco_42992273_Deficiency_of_peripheral_serotonin_caused_by_Tph1_",
+      "path": "02_Fontes/Papers/2026_Turco_42992273_Deficiency_of_peripheral_serotonin_caused_by_Tph1_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Turco_42992273_Deficiency_of_peripheral_serotonin_caused_by_Tph1_"
+    },
+    "43197764": {
+      "id": "2026_Ulgherait_43197764_Directed_evolution_of_the_Drosophila_microbiome_im",
+      "path": "02_Fontes/Papers/2026_Ulgherait_43197764_Directed_evolution_of_the_Drosophila_microbiome_im.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Ulgherait_43197764_Directed_evolution_of_the_Drosophila_microbiome_im"
+    },
+    "10.648982026.11.16.766917": {
+      "id": "2026_Vanalli_10.648982026.11.16.766917_Synergistic_mechanistic_and_deep_learning_approach",
+      "path": "02_Fontes/Papers/2026_Vanalli_10.648982026.11.16.766917_Synergistic_mechanistic_and_deep_learning_approach.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Vanalli_10.648982026.11.16.766917_Synergistic_mechanistic_and_deep_learning_approach"
+    },
+    "42996130": {
+      "id": "2026_Vega-Rodríguez_42996130_Mammalian_Hemopexin_Protects_Blood-Feeding_Diptera",
+      "path": "02_Fontes/Papers/2026_Vega-Rodríguez_42996130_Mammalian_Hemopexin_Protects_Blood-Feeding_Diptera.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Vega-Rodr%C3%ADguez_42996130_Mammalian_Hemopexin_Protects_Blood-Feeding_Diptera"
+    },
+    "43024619": {
+      "id": "2026_Veloz_43024619_GM-CSF_and_M-CSF_driven_differentiation_differenti",
+      "path": "02_Fontes/Papers/2026_Veloz_43024619_GM-CSF_and_M-CSF_driven_differentiation_differenti.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Veloz_43024619_GM-CSF_and_M-CSF_driven_differentiation_differenti"
+    },
+    "10.648982026.05.30.728996": {
+      "id": "2026_Vijayakumar_10.648982026.05.30.728996_A_nanoscale_atlas_of_extracellular_vesicles_and_pa",
+      "path": "02_Fontes/Papers/2026_Vijayakumar_10.648982026.05.30.728996_A_nanoscale_atlas_of_extracellular_vesicles_and_pa.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Vijayakumar_10.648982026.05.30.728996_A_nanoscale_atlas_of_extracellular_vesicles_and_pa"
+    },
+    "43123163": {
+      "id": "2026_Vijayakumar_43123163_A_nanoscale_atlas_of_extracellular_vesicles_and_pa",
+      "path": "02_Fontes/Papers/2026_Vijayakumar_43123163_A_nanoscale_atlas_of_extracellular_vesicles_and_pa.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Vijayakumar_43123163_A_nanoscale_atlas_of_extracellular_vesicles_and_pa"
+    },
+    "43052311": {
+      "id": "2026_Wang_43052311_Human_hemoglobin_protects_the_parasite_cytoskeleto",
+      "path": "02_Fontes/Papers/2026_Wang_43052311_Human_hemoglobin_protects_the_parasite_cytoskeleto.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Wang_43052311_Human_hemoglobin_protects_the_parasite_cytoskeleto"
+    },
+    "43057226": {
+      "id": "2026_Wang_43057226_A_natural_mutation_of_timeless_enhances_mosquito_t",
+      "path": "02_Fontes/Papers/2026_Wang_43057226_A_natural_mutation_of_timeless_enhances_mosquito_t.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Wang_43057226_A_natural_mutation_of_timeless_enhances_mosquito_t"
+    },
+    "43069274": {
+      "id": "2026_Wang_43069274_A_synaptic_mitochondrion-ribbon-vesicle_complex_or",
+      "path": "02_Fontes/Papers/2026_Wang_43069274_A_synaptic_mitochondrion-ribbon-vesicle_complex_or.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Wang_43069274_A_synaptic_mitochondrion-ribbon-vesicle_complex_or"
+    },
+    "43138405": {
+      "id": "2026_Wang_43138405_Single-cell_atlases_of_the_midgut_of_four_mosquito",
+      "path": "02_Fontes/Papers/2026_Wang_43138405_Single-cell_atlases_of_the_midgut_of_four_mosquito.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Wang_43138405_Single-cell_atlases_of_the_midgut_of_four_mosquito"
+    },
+    "43186983": {
+      "id": "2026_Wang_43186983_The_hormone-responsive_zinc-finger_transcription_f",
+      "path": "02_Fontes/Papers/2026_Wang_43186983_The_hormone-responsive_zinc-finger_transcription_f.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Wang_43186983_The_hormone-responsive_zinc-finger_transcription_f"
+    },
+    "43223717": {
+      "id": "2026_Wang_43223717_Chemoproteomic_Mapping_of_Polyphosphate-Sensitive_",
+      "path": "02_Fontes/Papers/2026_Wang_43223717_Chemoproteomic_Mapping_of_Polyphosphate-Sensitive_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Wang_43223717_Chemoproteomic_Mapping_of_Polyphosphate-Sensitive_"
+    },
+    "10.648982026.12.09.772626": {
+      "id": "2026_Weiss_10.648982026.12.09.772626_Rapid_reshaping_of_mosquito_olfactory_circuits_dur",
+      "path": "02_Fontes/Papers/2026_Weiss_10.648982026.12.09.772626_Rapid_reshaping_of_mosquito_olfactory_circuits_dur.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Weiss_10.648982026.12.09.772626_Rapid_reshaping_of_mosquito_olfactory_circuits_dur"
+    },
+    "43014523": {
+      "id": "2026_Wumba_43014523_An_integrative_model_of_cholesterol_gradients_in_e",
+      "path": "02_Fontes/Papers/2026_Wumba_43014523_An_integrative_model_of_cholesterol_gradients_in_e.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Wumba_43014523_An_integrative_model_of_cholesterol_gradients_in_e"
+    },
+    "42977110": {
+      "id": "2026_Xu_42977110_MIF_deficiency_exacerbates_Plasmodium_berghei_ANKA",
+      "path": "02_Fontes/Papers/2026_Xu_42977110_MIF_deficiency_exacerbates_Plasmodium_berghei_ANKA.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Xu_42977110_MIF_deficiency_exacerbates_Plasmodium_berghei_ANKA"
+    },
+    "43024828": {
+      "id": "2026_Yassin_43024828_Variation_in_the_composition_of_nutrients_in_the_b",
+      "path": "02_Fontes/Papers/2026_Yassin_43024828_Variation_in_the_composition_of_nutrients_in_the_b.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Yassin_43024828_Variation_in_the_composition_of_nutrients_in_the_b"
+    },
+    "43105253": {
+      "id": "2026_Yensii_43105253_Nanoparticle-mediated_delivery_of_RNAi_triggers_fo",
+      "path": "02_Fontes/Papers/2026_Yensii_43105253_Nanoparticle-mediated_delivery_of_RNAi_triggers_fo.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Yensii_43105253_Nanoparticle-mediated_delivery_of_RNAi_triggers_fo"
+    },
+    "43003696": {
+      "id": "2026_Yu_43003696_Reduced_susceptibility_of_Cry1Ac-_and_Cry2Ab-resis",
+      "path": "02_Fontes/Papers/2026_Yu_43003696_Reduced_susceptibility_of_Cry1Ac-_and_Cry2Ab-resis.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Yu_43003696_Reduced_susceptibility_of_Cry1Ac-_and_Cry2Ab-resis"
+    },
+    "43224875": {
+      "id": "2026_Yu_43224875_Distinct_midgut_injury_patterns_and_bacterial_comm",
+      "path": "02_Fontes/Papers/2026_Yu_43224875_Distinct_midgut_injury_patterns_and_bacterial_comm.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Yu_43224875_Distinct_midgut_injury_patterns_and_bacterial_comm"
+    },
+    "43059454": {
+      "id": "2026_Zezza-Torriani_43059454_Detection_of_dengue_virus_in_Aedes_albopictus_foll",
+      "path": "02_Fontes/Papers/2026_Zezza-Torriani_43059454_Detection_of_dengue_virus_in_Aedes_albopictus_foll.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zezza-Torriani_43059454_Detection_of_dengue_virus_in_Aedes_albopictus_foll"
+    },
+    "42961998": {
+      "id": "2026_Zhang_42961998_Functional_dissection_of_conserved_RNAi_pathways_i",
+      "path": "02_Fontes/Papers/2026_Zhang_42961998_Functional_dissection_of_conserved_RNAi_pathways_i.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zhang_42961998_Functional_dissection_of_conserved_RNAi_pathways_i"
+    },
+    "43031333": {
+      "id": "2026_Zhang_43031333_No_cross-resistance_to_cry_toxins_and_strong_fitne",
+      "path": "02_Fontes/Papers/2026_Zhang_43031333_No_cross-resistance_to_cry_toxins_and_strong_fitne.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zhang_43031333_No_cross-resistance_to_cry_toxins_and_strong_fitne"
+    },
+    "43044585": {
+      "id": "2026_Zhang_43044585_Innate_immune_memory_of_past_hepatic_injury_promot",
+      "path": "02_Fontes/Papers/2026_Zhang_43044585_Innate_immune_memory_of_past_hepatic_injury_promot.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zhang_43044585_Innate_immune_memory_of_past_hepatic_injury_promot"
+    },
+    "43062890": {
+      "id": "2026_Zhang_43062890_Blood-derived_dietary_protein_promotes_sleep_in_th",
+      "path": "02_Fontes/Papers/2026_Zhang_43062890_Blood-derived_dietary_protein_promotes_sleep_in_th.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zhang_43062890_Blood-derived_dietary_protein_promotes_sleep_in_th"
+    },
+    "43092384": {
+      "id": "2026_Zhang_43092384_Infection_with_the_Entomopathogenic_Fungus_Metarhi",
+      "path": "02_Fontes/Papers/2026_Zhang_43092384_Infection_with_the_Entomopathogenic_Fungus_Metarhi.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zhang_43092384_Infection_with_the_Entomopathogenic_Fungus_Metarhi"
+    },
+    "43100293": {
+      "id": "2026_Zhang_43100293_Artifact-guided_restoration_improves_visualization",
+      "path": "02_Fontes/Papers/2026_Zhang_43100293_Artifact-guided_restoration_improves_visualization.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zhang_43100293_Artifact-guided_restoration_improves_visualization"
+    },
+    "43149172": {
+      "id": "2026_Zhang_43149172_Fraxinol_exerts_larvicidal_activity_against_emeral",
+      "path": "02_Fontes/Papers/2026_Zhang_43149172_Fraxinol_exerts_larvicidal_activity_against_emeral.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zhang_43149172_Fraxinol_exerts_larvicidal_activity_against_emeral"
+    },
+    "43171394": {
+      "id": "2026_Zhang_43171394_Envelope_adaptation_drives_dengue_virus_spread_in_",
+      "path": "02_Fontes/Papers/2026_Zhang_43171394_Envelope_adaptation_drives_dengue_virus_spread_in_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zhang_43171394_Envelope_adaptation_drives_dengue_virus_spread_in_"
+    },
+    "43201115": {
+      "id": "2026_Zhang_43201115_Micro-level_effects_of_hydrometeorological_factors",
+      "path": "02_Fontes/Papers/2026_Zhang_43201115_Micro-level_effects_of_hydrometeorological_factors.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zhang_43201115_Micro-level_effects_of_hydrometeorological_factors"
+    },
+    "43160313": {
+      "id": "2026_Zhi_43160313_MsdsRNase-mediated_dsRNA_degradation_limits_RNAi_e",
+      "path": "02_Fontes/Papers/2026_Zhi_43160313_MsdsRNase-mediated_dsRNA_degradation_limits_RNAi_e.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zhi_43160313_MsdsRNase-mediated_dsRNA_degradation_limits_RNAi_e"
+    },
+    "43123924": {
+      "id": "2026_Zhou_43123924_The_E3_ligase_KCTD6_restricts_TBEV_infection_by_pr",
+      "path": "02_Fontes/Papers/2026_Zhou_43123924_The_E3_ligase_KCTD6_restricts_TBEV_infection_by_pr.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zhou_43123924_The_E3_ligase_KCTD6_restricts_TBEV_infection_by_pr"
+    },
+    "43081930": {
+      "id": "2026_Zongo_43081930_Developmental_site_type,_larval_productivity,_and_",
+      "path": "02_Fontes/Papers/2026_Zongo_43081930_Developmental_site_type,_larval_productivity,_and_.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_Zongo_43081930_Developmental_site_type%2C_larval_productivity%2C_and_"
+    },
+    "43015419": {
+      "id": "2026_de_43015419_Strain-Specific_Reduction_of_Ndel1_Enzymatic_Activ",
+      "path": "02_Fontes/Papers/2026_de_43015419_Strain-Specific_Reduction_of_Ndel1_Enzymatic_Activ.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_de_43015419_Strain-Specific_Reduction_of_Ndel1_Enzymatic_Activ"
+    },
+    "43112609": {
+      "id": "2026_de_43112609_Use_of_Medication_by_Insects_Evidence,_Mechanisms,",
+      "path": "02_Fontes/Papers/2026_de_43112609_Use_of_Medication_by_Insects_Evidence,_Mechanisms,.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_de_43112609_Use_of_Medication_by_Insects_Evidence%2C_Mechanisms%2C"
+    },
+    "10.648982026.12.11.773426": {
+      "id": "2026_van_10.648982026.12.11.773426_Circulation,_transmission,_and_West_Nile_virus_int",
+      "path": "02_Fontes/Papers/2026_van_10.648982026.12.11.773426_Circulation,_transmission,_and_West_Nile_virus_int.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2026_van_10.648982026.12.11.773426_Circulation%2C_transmission%2C_and_West_Nile_virus_int"
+    },
+    "42969196": {
+      "id": "2027_Contreras_42969196_A_Glial_Interplay_Regulates_Junctional_Architectur",
+      "path": "02_Fontes/Papers/2027_Contreras_42969196_A_Glial_Interplay_Regulates_Junctional_Architectur.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2027_Contreras_42969196_A_Glial_Interplay_Regulates_Junctional_Architectur"
+    },
+    "42965799": {
+      "id": "2027_Ruhwedel_42965799_Blocks,_Pins,_and_Heavy_Metal_Optimized_Sample_Pre",
+      "path": "02_Fontes/Papers/2027_Ruhwedel_42965799_Blocks,_Pins,_and_Heavy_Metal_Optimized_Sample_Pre.md",
+      "uri": "obsidian://open?vault=LUCHM_Brain&file=02_Fontes/Papers/2027_Ruhwedel_42965799_Blocks%2C_Pins%2C_and_Heavy_Metal_Optimized_Sample_Pre"
+    }
+  }
+}
