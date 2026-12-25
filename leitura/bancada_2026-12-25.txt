@@ -1,0 +1,66 @@
+Bancada Comentada — 25 de dezembro de 2026
+
+1. Gut Microbiota of Aedes vittatus: A Multi-Stage Analysis of Community Structure, Identification, and Resistome Mapping.
+
+Gut Microbiota of Aedes vittatus: A Multi-Stage Analysis of Community Structure, Identification, and Resistome Mapping.. Khan H e colaboradores, Acta Trop, 2026.
+
+Racional. Aedes vittatus é vetor emergente de dengue, febre amarela, Zika e chikungunya, e sua microbiota intestinal é pouco descrita frente ao que já se conhece de Aedes aegypti. A microbiota do intestino médio interfere na competência vetorial e na resposta imune do mosquito, de modo que a ausência de linha de base para essa espécie é uma lacuna mecanística concreta. O problema biológico adicional é se o vetor funciona como reservatório de bactérias resistentes a antimicrobianos de uso clínico. Os autores investigaram composição e padrões de resistência da microbiota intestinal em uma população de campo no Paquistão, ao longo de estágios do ciclo de vida.
+
+Método. Larvas de Ae. vittatus foram coletadas em oito sítios do Território da Capital Islamabad e criadas em condições controladas de laboratório. A caracterização usou abordagem dependente de cultivo, com identificação por MALDI-TOF e impressão digital proteômica por espectrometria de massas. Foram amostrados três estágios: larvas, adultos alimentados com sangue e adultos não alimentados. A diversidade foi avaliada por análise de diversidade alfa, e os isolados passaram por perfil de resistência frente a penicilina, cefalosporinas, vancomicina e colistina. [A COMPLETAR — número de indivíduos dissecados por estágio e número de isolados testados não constam do resumo]
+
+Resultados. A microbiota do intestino médio foi dominada por bastonetes Gram-negativos, com Enterobacter cloacae, Enterobacter kobei, Klebsiella pneumoniae, Acinetobacter baumannii e Pseudomonas aeruginosa entre os táxons recuperados. A diversidade alfa caiu do estágio larval para o adulto, com as larvas apresentando a maior riqueza e a distribuição mais equilibrada de espécies. O perfil de resistência identificou isolados multirresistentes e extensivamente resistentes nos gêneros Enterobacter, Klebsiella e Acinetobacter. Os autores concluem que o vetor pode atuar na disseminação de resistência antimicrobiana, leitura que vai além do que o desenho de cultivo e detecção sustenta, já que não houve ensaio de transmissão. A abordagem dependente de cultivo também recupera apenas a fração cultivável da comunidade.
+
+Conexões no acervo. The hidden ecosystem within: How mosquito microbiota shapes vector biology and disease transmission, Current research in parasitology & vector-borne diseases, 2026, que entrou no acervo em 22 de dezembro de 2026. Revisão sobre como a microbiota de Anopheles, Aedes e Culex é adquirida (ambiente, mãe, parceiros de cópula), como se distribui entre intestino médio, glândulas salivares, trato reprodutivo, túbulos de Malpighi e cutícula, e como afeta a colonização por patógenos e os traços de vetor. Distinct midgut injury patterns and bacterial community shifts in surviving Aedes aegypti larvae following acute exposure to spinosad and ivermectin, Pest management science, 2026, que entrou no acervo em 22 de dezembro de 2026. Larvas sobreviventes de Aedes aegypti de terceiro ínstar, expostas a spinosad ou ivermectina em concentrações de mortalidade equivalente (cerca de 52 por cento em 24 h), mostram lesão do epitélio do intestino médio e vacúolos à microscopia eletrônica, com mais marcação de apoptose em ambos.
+
+História do grupo. O autor sênior é Rahman RU, com 43 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Exploring (+)JQ1 binding and differential effects on full-length BET family proteins, em J Biol Chem, 2026; Leveraging artificial intelligence and large language models to enhance intrinsic capacity research in older adults, em Exp Gerontol, 2026; Prevalence and sociodemographic correlates of mental and behavioural disorders in Pakistan: findings from the first nationally representative cross-sectional survey, em BMJ Public Health, 2026.
+
+2. Geographical variation drives balancing selection of the Plasmodium falciparum sickle-associated mutations.
+
+Geographical variation drives balancing selection of the Plasmodium falciparum sickle-associated mutations.. Python A e colaboradores, Nat Microbiol, 2026.
+
+Racional. A hemoglobina S confere proteção parcial contra malária grave por Plasmodium falciparum, e parasitos carregam mutações associadas à anemia falciforme, chamadas Pfsa+, que contornam parte dessa proteção. As forças evolutivas que mantêm esses alelos polimórficos nas populações africanas não tinham descrição quantitativa. A lacuna mecanística está em saber se a frequência de HbS no hospedeiro humano é o que seleciona os alelos Pfsa+ e em que escala geográfica essa pressão opera. Os autores testaram a hipótese de que a variação geográfica dessa pressão seletiva explica tanto a distribuição dos alelos Pfsa+ quanto a correlação entre locos situados em regiões genômicas separadas.
+
+Método. O trabalho é de genética de populações, sem bancada úmida própria. Os autores desenvolveram um modelo estatístico para comparar frequências de genótipos HbS humanos e de alelos Pfsa+ do parasito em populações de áreas endêmicas de malária. Modelagem evolutiva e análise de padrões haplotípicos locais foram usadas para distinguir seleção positiva de manutenção por seleção balanceadora. As comparações foram conduzidas em múltiplas escalas geográficas, com dados de coortes africanas e de consórcios de genômica de P. falciparum. [A COMPLETAR — tamanho amostral por população e critérios de inclusão das coortes não constam do resumo]
+
+Resultados. A associação entre frequências de HbS e de alelos Pfsa+ se mostrou robusta em múltiplas escalas geográficas, o que os autores leem como seleção positiva de Pfsa+ movida por HbS. A modelagem evolutiva e os haplótipos locais atribuem o polimorfismo disseminado nas populações africanas, e a correlação entre locos em regiões genômicas distintas, à variação geográfica dessa pressão seletiva. Os dados também são compatíveis com manutenção por seleção balanceadora em escala de tempo comparável à idade do próprio alelo HbS. O efeito previsto dessa interação hospedeiro-parasito sobre desfechos clínicos varia entre populações. [A COMPLETAR — frequências alélicas e intervalos de confiança não constam do resumo]
+
+Conexões no acervo. Genetic variation in Plasmodium falciparum CX3CL1-binding protein genes and their association with severe malaria in Thailand, Malaria journal, 2026, que entrou no acervo em 22 de dezembro de 2026. Em 473 isolados tailandeses de P. Genetic diversity of saglin in Anopheles stephensi: insights from Iranian isolates for malaria transmission-blocking vaccine development, Malar J, 2026, que entrou no acervo em 15 de dezembro de 2026. Análise de genética de populações do gene saglin (receptor salivar do esporozoito) em 30 Anopheles stephensi de três regiões endêmicas do Irã: 9 haplótipos e 5 SNPs sinônimos, Tajima D e dN-dS negativos, sem seleção positiva.
+
+História do grupo. O autor sênior é Band G, com 112 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: hlafactor: a tool for multi-layer functional annotation of HLA variation, em Bioinformatics, 2026; Paralogous mutations in the Plasmodium falciparum surface anion channel associate with reduced protection due to sickle hemoglobin, em Cell Rep, 2026; Sickle cell haemoglobin status shapes malaria parasite genotype in asymptomatic infections, em Nat Microbiol, 2026.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Sex-associated gut microbiome and host transcriptome responses to dietary phytochemicals in Drosophila.. Alvarado-Mata LY e colaboradores, NPJ Sci Food, 2026. Em Drosophila, curcumina, capsaicina, resveratrol e timoquinona alteram microbioma e transcriptoma intestinal de forma distinta entre sexos; o sexo é o principal eixo de variação. Capsaicina em machos aumentou genes ligados à via IMD (DptB) junto de microbioma rico em Acetobacter.
+
+Alveolar macrophage glycolysis and metabolism-inflammation imbalance in COPD.. Liu B e colaboradores, Front Immunol, 2026. Revisão do papel da glicólise de macrófago alveolar na DPOC: HIF-1α, PKM2 e PI3K/Akt/mTOR ligam metabolismo e inflamação, mas os papéis causais seguem em aberto e o fenótipo depende do contexto, com reserva glicolítica reduzida em macrófagos de DPOC.
+
+Novel_circ_002691 regulates food wanting through the miR-375-3p/Ddc axis in Apis mellifera.. Wu Z e colaboradores, Insect Biochem Mol Biol, 2026. No cérebro de abelhas alimentadas e em jejum, 142 de 7.317 circRNAs variam; o circ_002691 esponja o miR-375-3p e libera Ddc, elevando dopamina cerebral e a motivação alimentar. Silenciar o circRNA reduz consumo e aprendizado apetitivo; inibir o miRNA resgata.
+
+Molecular co-occurrence of Leishmania (Mundinia) spp., Wolbachia, and Cardinium in cave-associated phlebotomine sand flies from Northern Thailand: genetic diversity and endosymbiont-parasite associations.. Somwang P e colaboradores, Parasit Vectors, 2026. Em 298 flebotomíneos, Wolbachia em 76,5 por cento e Leishmania em 26,2 por cento. Só-Wolbachia teve menor chance de detecção de Leishmania (OR 0,49; intervalo de confiança de 95 por cento 0,25-0,97), mas a associação global não foi significativa (P = 0,083).
+
+Warm Temperature Impedes the Spread of a Heritable Manipulative Symbiont Community in Spider Populations.. White JA e colaboradores, Mol Ecol, 2026. Em aranhas, 29 C reduziu feminização e incompatibilidade citoplasmática, diminuiu a transmissão vertical e destruiu o consórcio de co-infecção (Wolbachia + Rickettsiella + Tisiphia); a 21 C a feminização levou a co-infecção a 88 por cento. Rickettsiella isolada ainda aumentou.
+
+Colonic microbiota community diversity and structure in wild Northern Raccoons (Procyon lotor) with high Trypanosoma cruzi infection prevalence, Texas, USA.. Mosley IA e colaboradores, J Mammal, 2026. Em guaxinins selvagens, 88,9 por cento infectados por T. cruzi; a infecção explicou 8-12 por cento da variação da microbiota colônica aderida à mucosa, com menos Helicobacteraceae e Erysipelotrichaceae nos infectados.
+
+Referências
+
+Referências dos trabalhos citados.
+
+Gut Microbiota of Aedes vittatus: A Multi-Stage Analysis of Community Structure, Identification, and Resistome Mapping.. Khan H e colaboradores, Acta Trop, 2026. DOI 10.1016/j.actatropica.2026.108455.
+
+Geographical variation drives balancing selection of the Plasmodium falciparum sickle-associated mutations.. Python A e colaboradores, Nat Microbiol, 2026. DOI 10.1038/s41564-026-02566-2.
+
+Sex-associated gut microbiome and host transcriptome responses to dietary phytochemicals in Drosophila.. Alvarado-Mata LY e colaboradores, NPJ Sci Food, 2026. DOI 10.1038/s41538-026-01174-y.
+
+Alveolar macrophage glycolysis and metabolism-inflammation imbalance in COPD.. Liu B e colaboradores, Front Immunol, 2026. DOI 10.3389/fimmu.2026.1987739.
+
+Novel_circ_002691 regulates food wanting through the miR-375-3p/Ddc axis in Apis mellifera.. Wu Z e colaboradores, Insect Biochem Mol Biol, 2026. DOI 10.1016/j.ibmb.2026.104714.
+
+Molecular co-occurrence of Leishmania (Mundinia) spp., Wolbachia, and Cardinium in cave-associated phlebotomine sand flies from Northern Thailand: genetic diversity and endosymbiont-parasite associations.. Somwang P e colaboradores, Parasit Vectors, 2026. DOI 10.1186/s13071-026-07727-0.
+
+Warm Temperature Impedes the Spread of a Heritable Manipulative Symbiont Community in Spider Populations.. White JA e colaboradores, Mol Ecol, 2026. DOI 10.1111/mec.70720.
+
+Colonic microbiota community diversity and structure in wild Northern Raccoons (Procyon lotor) with high Trypanosoma cruzi infection prevalence, Texas, USA.. Mosley IA e colaboradores, J Mammal, 2026. DOI 10.1093/jmammal/gyag096.
+
