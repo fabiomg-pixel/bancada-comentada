@@ -57,6 +57,7 @@ MODEL_CANDIDATES = [
     os.environ.get("GEMINI_MODEL", "").strip(),
     "gemini-3.8-flash",
     "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
 ]
 MODEL_CANDIDATES = [m for m in dict.fromkeys(MODEL_CANDIDATES) if m]
 
@@ -171,6 +172,11 @@ Gere APENAS um objeto JSON com estas 6 chaves exatas:
             except urllib.error.HTTPError as e:
                 if e.code == 404:
                     break  # Tenta próximo modelo candidato
+                if e.code == 429:
+                    if attempt == 0:
+                        time.sleep(5)
+                        continue
+                    break  # Limite do free tier nesse modelo: tenta próximo modelo
                 if e.code in (401, 402, 403):
                     with QUOTA_LOCK:
                         if not QUOTA_EXHAUSTED:
@@ -249,7 +255,7 @@ def main():
             return aid
         return None
 
-    with ThreadPoolExecutor(max_workers=4) as executor:
+    with ThreadPoolExecutor(max_workers=2) as executor:
         futures = [executor.submit(worker, item) for item in alvos]
         for fut in as_completed(futures):
             res_id = fut.result()
