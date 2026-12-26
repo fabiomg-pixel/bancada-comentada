@@ -11,6 +11,10 @@ on:
     branches: [main]
     paths:
       - 'data/captura_v6/**'
+  schedule:
+    # Diariamente às 19h30 BRT (22h30 UTC), após a janela da captura v6 (~18h45 BRT).
+    # Se não houver depósito novo da v6, importar_v6.py sai com código 10 e nada é regravado.
+    - cron: '30 22 * * *'
   workflow_dispatch: # Permite disparar manualmente pelo botão "Run workflow" no GitHub
 
 permissions:
