@@ -1,0 +1,110 @@
+Bancada Comentada — 28 de dezembro de 2026
+
+1. Sex differentiation regulatory systems define sexually dimorphic mosquito hearing properties.
+
+Sex differentiation regulatory systems define sexually dimorphic mosquito hearing properties.. Loh YM e colaboradores, Neuroscience research, 2026.
+
+Racional. Machos de várias espécies de mosquito localizam fêmeas pelo som do voo, e o comportamento equivalente de atração acústica não foi encontrado nas fêmeas conspecíficas. A base molecular dessa assimetria começou a ser mapeada pela via de diferenciação sexual que atua no sistema auditivo. Esta revisão reúne o progresso recente no entendimento do dimorfismo auditivo entre espécies de mosquito e na identificação dos genes de diferenciação sexual que o moldam. Trata-se de revisão narrativa, sem dado primário novo.
+
+Método. Revisão narrativa da literatura recente sobre dimorfismo sexual do sistema auditivo em diferentes espécies de mosquito. Os autores organizam o campo em torno dos genes doublesex e fruitless e de seus efeitos sobre o órgão de Johnston, a mecanotransdução auditiva, o processamento auditivo e a maquinaria de motilidade ciliar. Nenhum experimento, cepa ou medida própria é relatado no resumo. A leitura cruza espécies, de modo que os achados citados vêm de delineamentos heterogêneos.
+
+Resultados. A revisão consolida a atração de machos pelo tom de voo da fêmea como padrão repetido entre espécies, sem contrapartida comportamental documentada nas fêmeas. Os genes doublesex e fruitless aparecem como determinantes das diferenças sexuais no sistema auditivo. Não há números, tamanhos de efeito ou comparações estatísticas no resumo, porque o trabalho não gera dado primário. O estado da arte apresentado é qualitativo.
+
+Conexões no acervo. Mosquito (Diptera: Culicidae) Genome Sequencing: A Review of Achievable Genomic Outputs, The American journal of tropical medicine and hygiene, 2026, que entrou no acervo em 16 de dezembro de 2026. Revisão dos produtos genômicos que sequenciamento de mosquitos pode entregar (montagens, variação, anotação), com foco em Culicidae. Sexual dimorphisms in the hearing systems of Malaya genurostris mosquitoes, iScience, 2026, que entrou no acervo em 21 de dezembro de 2026. Estudo voltado à caracterização mecanística e funcional abordada em «Sexual dimorphisms in the hearing systems of Malaya genurostris mosquitoes», no contexto de Imunidade de Vetores & RNAi.
+
+História do grupo. O autor sênior é Kamikouchi A, com 64 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Sexual dimorphisms in the hearing systems of Malaya genurostris mosquitoes, em iScience, 2026; fruitless is essential for male Aedes aegypti mosquito attraction to female flight sounds, em PLoS Biol, 2026; Erratum: Mating status-dependent dopaminergic modulation of auditory sensory neurons in Drosophila, em iScience, 2026.
+
+2. sNPF Signaling Coordinates Reproduction and Starvation Metabolism through Inter-Organ Crosstalk in a Capital-Breeding Moth.
+
+sNPF Signaling Coordinates Reproduction and Starvation Metabolism through Inter-Organ Crosstalk in a Capital-Breeding Moth.. Zhao Q e colaboradores, Advanced science (Weinheim, Baden-Wurttemberg, Germany), 2026.
+
+Racional. Reprodutores de capital sustentam a reprodução com reserva endógena acumulada antes da maturidade, e o mecanismo que coordena alocação de energia e reprodução nesses insetos permanece desconhecido. O acasalamento impõe demanda de proliferação de células germinativas que pode conflitar com a privação alimentar. Os autores testam se a via do neuropeptídeo F curto (sNPF) atua como integrador sistêmico entre reprodução e metabolismo na traça Plutella xylostella, ligando intestino médio, corpo gorduroso e linhagem germinativa.
+
+Método. Perda de função e silenciamento da via sNPF em P. xylostella, com leitura após acasalamento e sob privação alimentar. Foi medida a liberação de neuropeptídeo F (NPF) por células enteroendócrinas do intestino médio e sua dependência da sinalização sNPF e do estado nutricional. No corpo gorduroso, foram avaliados triglicérides, gotículas lipídicas, expressão de Bmm (lipase) e o módulo FOXO-Pxilp6. A proliferação de células germinativas após o acasalamento foi acompanhada em paralelo, assim como a homeostase de peptídeos semelhantes à insulina (ILP).
+
+Resultados. O acasalamento estimulou liberação de NPF pelas células enteroendócrinas do intestino médio de modo dependente da sinalização sNPF. Essa liberação foi independente do estado nutricional, e a proliferação de células germinativas pós-acasalamento manteve-se sob privação de alimento. A sinalização sNPF manteve a homeostase de ILP e promoveu mobilização lipídica sustentando a expressão de Bmm, o que evitou acúmulo excessivo de triglicérides e de gotículas lipídicas na ausência de alimento. Em paralelo, um módulo FOXO-Pxilp6 no corpo gorduroso restringiu o estoque lipídico local, acoplando estado nutricional ao manejo de lipídio.
+
+Conexões no acervo. Sulfakinin Signaling Regulates Feeding and Energy Homeostasis in Hyphantria cunea: A Viable Target for Oral RNAi-Based Pest Control, Journal of agricultural and food chemistry, 2026, que entrou no acervo em 25 de novembro de 2026. Em Hyphantria cunea, o eixo sulfakinina (SK)/receptor (SKR) varia com o estado nutricional; silenciá-lo altera a homeostase energética, aumenta o consumo, esgota reservas, reduz a tolerância ao estresse e prejudica a reprodução. A gut-brain axis for aversive interoception drives innate and anticipatory emesis in Drosophila, Curr Biol, 2026, que entrou no acervo em 24 de novembro de 2026. Em Drosophila, toxina ingerida lesa enterócitos do intestino médio, que geram ROS; o canal TrpA1 de células enteroendócrinas detecta o ROS e libera neuropeptídeos, que atuam em neurônios serotoninérgicos e dopaminérgicos e chegam aos corpos pedunculados.
+
+3. Microfluidic-assisted assembly of HACC/dsRNA nanocarriers enhances RNA interference efficacy against Spodoptera exigua.
+
+Microfluidic-assisted assembly of HACC/dsRNA nanocarriers enhances RNA interference efficacy against Spodoptera exigua.. Zhang J e colaboradores, Pest management science, 2026.
+
+Racional. O RNAi é estratégia específica de sequência para manejo de praga, e a aplicação em campo esbarra na instabilidade ambiental do dsRNA nu e na baixa captação celular. Nanocarreadores melhoram a entrega, mas a fabricação em batelada convencional gera partículas heterogêneas, com reprodutibilidade e escalabilidade limitadas. Os autores testam se a montagem contínua em micromisturador microfluídico produz nanopartículas uniformes de dsRNA com quitosana quaternizada e se essa uniformidade se traduz em maior eficácia de silenciamento.
+
+Método. Montagem contínua de nanopartículas de quitosana cloreto de hidroxipropil trimetil amônio carregadas com dsRNA (dsRNA@HACC) em micromisturador de espinha de peixe escalonada. A caracterização incluiu tamanho médio e reprodutibilidade entre lotes, ensaio de proteção contra degradação por nuclease e medida de molhabilidade e retenção foliar em folha de repolho. Microscopia confocal de varredura a laser avaliou a captação em tecido vegetal e em células Sf9. Bioensaios de alimentação em larvas de Spodoptera exigua usaram dsRNA dirigido à quitina sintase B (CHSB), com dsRNA nu como comparador.
+
+Resultados. O processo microfluídico produziu partículas uniformes com tamanho médio em torno de 250 nm e reprodutibilidade entre lotes melhorada. A matriz HACC protegeu o dsRNA da degradação por nuclease e aumentou molhabilidade e retenção foliar em repolho. A confocal confirmou captação aumentada de dsRNA@HACC em tecido vegetal e em células Sf9, e o tratamento associou-se a expressão aumentada de Dicer-2 e Argonauta-2. Nos bioensaios de alimentação, o dsRNA contra CHSB entregue por HACC elevou de forma significativa a inibição de crescimento e a mortalidade larval frente ao dsRNA nu; o resumo não traz os valores percentuais de mortalidade.
+
+Conexões no acervo. Enhanced efficacy of biorational pesticides against fall armyworm, Spodoptera frugiperda (J. E. Smith) [Lepidoptera: Noctuidae], through imidacloprid seed treatment in maize, PloS one, 2026, que entrou no acervo em 21 de dezembro de 2026. Estudo voltado à caracterização mecanística e funcional abordada em «Enhanced efficacy of biorational pesticides against fall armyworm, Spodoptera frugiperda (J. Identification, Molecular Cloning and Functional Characterization of Five New Recombinant Vip3Aa Proteins Against Four Major Economically Important Lepidopteran Insect Pests, Applied biochemistry and biotechnology, 2026, que entrou no acervo em 2 de dezembro de 2026. Cinco novas variantes de Vip3A (Vip3Aa95 a 99) de cepas nativas de Bacillus thuringiensis foram clonadas, expressas e testadas contra quatro lepidópteros-praga (CL50 de 1,10 a 26,69 ppm conforme proteína e inseto), com efeitos subletais em crescimento, pupação e emergência.
+
+4. Linking climate anomalies and oviposition of Aedes aegypti during 2021-2024 in a temperate city of Argentina.
+
+Linking climate anomalies and oviposition of Aedes aegypti during 2021-2024 in a temperate city of Argentina.. Palavecino CC e colaboradores, Medical and veterinary entomology, 2026.
+
+Racional. Temperatura e precipitação governam sobrevivência e atividade reprodutiva de Aedes aegypti, e a mudança climática aumenta a frequência de anomalias nessas variáveis. Em cidade temperada, a janela de oviposição é curta e o efeito de um desvio térmico pode se expressar com semanas de atraso. Os autores perguntam se anomalias de temperatura máxima, mínima e de precipitação se associam à oviposição ao longo de três temporadas consecutivas, cobrindo período epidêmico e interepidêmico de dengue. A hipótese testada é que o desvio em relação à média histórica, e não o valor absoluto da variável, se associa à contagem de ovos.
+
+Método. Monitoramento semanal de 61 ovitrampas em Santo Tomé (Santa Fe, Argentina), de outubro a maio, por três temporadas de atividade de oviposição. Anomalias de temperatura máxima (Tmax), mínima (Tmin) e de precipitação foram calculadas contra a média histórica. Modelos aditivos generalizados compararam os desvios climáticos entre temporadas. Modelos não lineares de defasagem distribuída avaliaram efeitos retardados e não lineares das anomalias sobre a contagem de ovos.
+
+Resultados. Tmin apresentou os desvios positivos mais acentuados em relação à média histórica; as anomalias de Tmax variaram mais ao longo do tempo. As anomalias de precipitação foram majoritariamente negativas e não diferiram entre temporadas. A oviposição atingiu o pico mais cedo nas temporadas epidêmicas que nas interepidêmicas. Anomalias positivas de Tmin associaram-se a aumento relativo na contagem predita de ovos, e as negativas a redução, com defasagem de 5 a 7 semanas; as anomalias de precipitação não mostraram efeito defasado significativo.
+
+Conexões no acervo. Fungal Infection Impacts Oviposition and Lipid Dynamics in Aedes aegypti, Archives of insect biochemistry and physiology, 2026, que entrou no acervo em 1 de dezembro de 2026. Metarhizium anisopliae CG153 aplicado antes ou depois do repasto reduz a oviposição de Aedes aegypti, desorganiza o ovário e acumula triacilglicerol no corpo gorduroso (histopatologia + cromatografia em camada fina), sem afetar o repasto. Overlooked Oviposition on Water Surfaces: A Potential Source of Bias in Aedes aegypti Surveillance Programs, Journal of arthropod-borne diseases, 2026, que entrou no acervo em 21 de dezembro de 2026. Estudo voltado à caracterização mecanística e funcional abordada em «Overlooked Oviposition on Water Surfaces: A Potential Source of Bias in Aedes aegypti Surveillance Programs», no contexto de Repasto Sanguíneo HFHS & Metabolismo do Vetor.
+
+História do grupo. O autor sênior é López MS, com 122 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Tonic dopamine regulates cell-type-specific PKA activity and motivated behavior, em bioRxiv, 2026; Integrated serological, entomological, and environmental assessment of Chagas disease in a post-control area of Argentina, em Trans R Soc Trop Med Hyg, 2026; Cutting regimes modulate foliar fungal diseases and seed pathogen incidence in Lolium multiflorum L, em Fungal Biol, 2026.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Integrated multi-omics analysis reveals distinct microbial and metabolic remodeling patterns in Escherichia coli O78-Infected chickens following high-fat/high-sugar diet or doxycycline pretreatment.. Gu X e colaboradores, Poultry science, 2026. Pintinhos pré-tratados com dieta HFHS ou doxiciclina e desafiados com E. coli O78: 16S e metabolômica fecal/hepática mostram padrões inflamatórios, microbianos e metabólicos distintos entre os pré-tratamentos.
+
+DENV-2, Pre-Existing Hematological Disease, and Age-Specific Dengue Mortality in Brazil: A Nationwide Molecularly Confirmed Cohort Study.. Sardinha DM e colaboradores, Journal of medical virology, 2026. Coorte nacional brasileira com DENV-2 confirmado molecularmente: doença hematológica prévia e idade associadas à mortalidade por dengue.
+
+Shared and divergent burden geographies of dengue, malaria, and yellow fever across 142 countries: implications for integrated vector surveillance.. Ma Q e colaboradores, Tropical biomedicine, 2026. Modelo bayesiano de componente compartilhado, rede neural e híbrido em 142 países: 28 hotspots compartilhados (todos na África subsaariana) para dengue, malária e febre amarela; dengue correlaciona negativamente com malária (r = −0.22) e não com o componente compartilhado.
+
+Climatic Drivers of Malaria Transmission in Kano Metropolis, Nigeria: A Nine-Year Statistical Modelling Study.. Abdullahi HG e colaboradores, Nigerian journal of clinical practice, 2026. Modelagem estatística de nove anos de dados de malária em Kano (Nigéria) e seus condutores climáticos.
+
+Agentic control of cryo-FIB-SEM for autonomous lamella preparation. Cleeve P e colaboradores, bioRxiv (preprint), 2026. Preprint: controle agêntico de cryo-FIB-SEM para preparo autônomo de lamelas, automatizando uma etapa manual da criomicroscopia.
+
+Split-time inoculation of anaerobically pre-activated PAO inoculant: Biological phosphorus sequestration effect in compost and its PHB-Poly-P metabolic association.. Li K e colaboradores, Bioresource technology, 2026. Inóculo de PAO pré-ativado em compostagem: sequestro biológico de fósforo e associação metabólica PHB–polifosfato.
+
+The Portable Microhaplotype Object and Tools.. Hathaway NJ e colaboradores, Bioinformatics (Oxford, England), 2026. Padrão de dados (PMO, JSON) e pacote pmotools-python para armazenar sequenciamento direcionado faseado (microhaplótipos, amplicons/MIP), com exemplos em Plasmodium e Anopheles.
+
+PHENOTYPIC SUSCEPTIBILITY AND RESISTANCE INTENSITY TO PUBLIC HEALTH INSECTICIDES IN CULEX QUINQUEFASCIATUS FROM LETICIA, AMAZONAS, COLOMBIA.. Vega-Suárez CA e colaboradores, Journal of the American Mosquito Control Association, 2026. Suscetibilidade e intensidade de resistência a inseticidas de saúde pública em Culex quinquefasciatus de Letícia (Amazonas, Colômbia).
+
+Impact of knock down resistance (kdr) mutations in the voltage-sensitive sodium channels on the contact repellency of pyrethroids to Aedes aegypti (L.).. Kawada H e colaboradores, Japanese journal of infectious diseases, 2026. Mutações kdr em canal de sódio e repelência por contato a piretroides em Ae. aegypti.
+
+Phenotypic dynamics of pyrethroid resistance across successive generations of Aedes aegypti under deltamethrin selection and insecticide withdrawal.. Norlaili M e colaboradores, Tropical biomedicine, 2026. Aedes aegypti sob seleção com deltametrina ao longo de gerações e depois da retirada do inseticida: dinâmica fenotípica da resistência a piretroide.
+
+Referências
+
+Referências dos trabalhos citados.
+
+Sex differentiation regulatory systems define sexually dimorphic mosquito hearing properties.. Loh YM e colaboradores, Neuroscience research, 2026. DOI 10.1016/j.neures.2026.105180.
+
+sNPF Signaling Coordinates Reproduction and Starvation Metabolism through Inter-Organ Crosstalk in a Capital-Breeding Moth.. Zhao Q e colaboradores, Advanced science (Weinheim, Baden-Wurttemberg, Germany), 2026. DOI 10.1002/advs.79471.
+
+Microfluidic-assisted assembly of HACC/dsRNA nanocarriers enhances RNA interference efficacy against Spodoptera exigua.. Zhang J e colaboradores, Pest management science, 2026. DOI 10.1002/ps.71593.
+
+Linking climate anomalies and oviposition of Aedes aegypti during 2021-2024 in a temperate city of Argentina.. Palavecino CC e colaboradores, Medical and veterinary entomology, 2026. DOI 10.1111/mve.70167.
+
+Integrated multi-omics analysis reveals distinct microbial and metabolic remodeling patterns in Escherichia coli O78-Infected chickens following high-fat/high-sugar diet or doxycycline pretreatment.. Gu X e colaboradores, Poultry science, 2026. DOI 10.1016/j.psj.2026.108161.
+
+DENV-2, Pre-Existing Hematological Disease, and Age-Specific Dengue Mortality in Brazil: A Nationwide Molecularly Confirmed Cohort Study.. Sardinha DM e colaboradores, Journal of medical virology, 2026. DOI 10.1002/jmv.71248.
+
+Shared and divergent burden geographies of dengue, malaria, and yellow fever across 142 countries: implications for integrated vector surveillance.. Ma Q e colaboradores, Tropical biomedicine, 2026. DOI 10.47665/tb.43.4.012.
+
+Climatic Drivers of Malaria Transmission in Kano Metropolis, Nigeria: A Nine-Year Statistical Modelling Study.. Abdullahi HG e colaboradores, Nigerian journal of clinical practice, 2026. DOI 10.4103/njcp.njcp_439_26.
+
+Agentic control of cryo-FIB-SEM for autonomous lamella preparation. Cleeve P e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.22.776183.
+
+Split-time inoculation of anaerobically pre-activated PAO inoculant: Biological phosphorus sequestration effect in compost and its PHB-Poly-P metabolic association.. Li K e colaboradores, Bioresource technology, 2026. DOI 10.1016/j.biortech.2026.136576.
+
+The Portable Microhaplotype Object and Tools.. Hathaway NJ e colaboradores, Bioinformatics (Oxford, England), 2026. DOI 10.1093/bioinformatics/btag958.
+
+PHENOTYPIC SUSCEPTIBILITY AND RESISTANCE INTENSITY TO PUBLIC HEALTH INSECTICIDES IN CULEX QUINQUEFASCIATUS FROM LETICIA, AMAZONAS, COLOMBIA.. Vega-Suárez CA e colaboradores, Journal of the American Mosquito Control Association, 2026. DOI 10.2987/26-7321.
+
+Impact of knock down resistance (kdr) mutations in the voltage-sensitive sodium channels on the contact repellency of pyrethroids to Aedes aegypti (L.).. Kawada H e colaboradores, Japanese journal of infectious diseases, 2026. DOI 10.7883/yoken.JJID.2026.070.
+
+Phenotypic dynamics of pyrethroid resistance across successive generations of Aedes aegypti under deltamethrin selection and insecticide withdrawal.. Norlaili M e colaboradores, Tropical biomedicine, 2026. DOI 10.47665/tb.43.4.017.
+
