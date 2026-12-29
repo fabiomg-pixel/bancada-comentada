@@ -1,0 +1,134 @@
+Bancada Comentada — 29 de dezembro de 2026
+
+1. Impact of thermal variation on the transcriptome of Plasmodium falciparum infected Anopheles stephensi
+
+Impact of thermal variation on the transcriptome of Plasmodium falciparum infected Anopheles stephensi. Pathak A e colaboradores, bioRxiv, 2026.
+
+Racional. A temperatura é determinante da transmissão de malária e influencia tanto o desenvolvimento do parasito quanto a fisiologia do mosquito, com mecanismos pouco compreendidos. A lacuna mecanística está em saber se a queda de infecção observada em temperaturas desfavoráveis decorre de efeito direto sobre o parasito ou de alteração da resposta do vetor. O problema biológico é que temperatura e tempo pós-repasto movem o transcriptoma inteiro, o que dificulta isolar a assinatura atribuível à infecção. Os autores testaram como temperatura e tempo modulam a expressão gênica em Anopheles stephensi infectado com Plasmodium falciparum.
+
+Método. Os autores fizeram RNA-seq de intestino médio e de carcaça de An. stephensi de 1 a 19 dias após o repasto sanguíneo. Foram usados três regimes térmicos — 20, 24 e 28 C — com flutuação diurna de 9 C, desenho que aproxima a condição de campo em vez de temperatura constante. As respostas locais à infecção foram lidas no intestino médio e as sistêmicas na carcaça, com prevalência e densidade de oocistos medidas em paralelo. A análise incluiu enriquecimento funcional dos genes associados aos três fatores e análise de rede por centralidade de intermediação (betweenness).
+
+Resultados. A prevalência e a densidade de oocistos caíram ao longo do gradiente térmico, com dinâmica temporal distinta e não linear nas taxas de desenvolvimento do parasito. A infecção contribuiu pouco para a variação global de expressão em comparação com temperatura e tempo, e 24 genes de carcaça e 104 genes de intestino médio se associaram aos três fatores simultaneamente. No intestino médio, esses genes mostraram resposta transcricional coordenada enriquecida em funções extracelulares, proteolíticas, imunes e metabólicas, e a queda de oocistos ao longo do gradiente acompanhou a redução de expressão de genes imunes conhecidos por regular P. falciparum. A análise de rede identificou seis proteínas com alta centralidade de intermediação, conectando processos imunes, metabólicos e reprodutivos e vias de sinalização associadas a função neuronal.
+
+Conexões no acervo. Unsupplemented human plasma supports long-term colony maintenance and Plasmodium falciparum infection in Anopheles stephensi, bioRxiv (preprint), 2026, que entrou no acervo em 22 de dezembro de 2026. Colônia de Anopheles stephensi mantida com plasma humano sem suplemento por 42 gerações (plasma congelado por até 27 meses): alimentação acima de 95 por cento nas duas colônias, cerca de um terço menos ovos, pupação e tamanho adulto semelhantes. Temporal and form-dependent dynamics of culturable midgut bacteria in Anopheles stephensi during Plasmodium berghei infection, Malaria journal, 2026, que entrou no acervo em 21 de dezembro de 2026. Em Anopheles stephensi alimentados em camundongos com P.
+
+História do grupo. O autor sênior é Murdock C, com 205 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Advances toward high-throughput and accurate mosquito age prediction using surface-enhanced Raman spectroscopy (SERS) and artificial neural networks (ANNs), em Talanta, 2026; Life-history trade-offs: the constraints underlying mosquito-borne pathogen transmission, em Trends Parasitol, 2026; Temperature-dependent bloodmeal retention is associated with altered midgut ROS homeostasis in Aedes aegypti, em Insect Mol Biol, 2026.
+
+2. A Novel Low-Volume Hemolymph Drop Assay for Quantitative Analysis of Drosophila Hemolymph Clotting
+
+A Novel Low-Volume Hemolymph Drop Assay for Quantitative Analysis of Drosophila Hemolymph Clotting. Sharma H e colaboradores, Bio Protoc, 2026.
+
+Racional. A coagulação é importante para cicatrização e proteção contra infecção em organismos diversos, e insetos dependem apenas de imunidade inata, o que torna a coagulação da hemolinfa primeira linha de defesa contra infecção e perda de fluido após lesão. Vários fatores de coagulação são conservados entre insetos e mamíferos, o que sustenta o uso do sistema como modelo. A lacuna metodológica é que os métodos existentes para estudar coagulação de hemolinfa em insetos raramente fornecem medida quantitativa. Os autores desenvolveram um ensaio de gota de hemolinfa de baixo volume para quantificar parâmetros de coágulo em Drosophila.
+
+Método. O ensaio usa 2 a 3 μL de hemolinfa de larva de Drosophila, reunida a partir de no mínimo 10 larvas, depositada em gota e observada em microscópio de campo claro ou estereoscópio, sem equipamento especializado. São quantificados quatro parâmetros independentes: número de fibras, comprimento de fibra, pontos de ramificação e tempo de coagulação, com imageamento sequencial para acompanhar a formação ao longo do tempo. Para validar o método, os autores examinaram esses parâmetros em mutantes ou condições de knockdown de transglutaminase, pró-fenoloxidase 2 (PPO2) e gelsolina. Testaram ainda a eficácia do ensaio diante da adição de cálcio e de polifosfato inorgânico.
+
+Resultados. O ensaio detectou alterações de estrutura de coágulo nas três condições genéticas testadas, o que os autores apresentam como validação do método contra alvos de coagulação já conhecidos. A adição de cálcio e de polifosfato inorgânico modulou os parâmetros medidos, mostrando que o ensaio capta modulação farmacológica além da genética. Os quatro parâmetros são quantificados simultaneamente na mesma gota, e o imageamento sequencial permite acompanhar a cinética. [A COMPLETAR — magnitude das diferenças por genótipo, concentrações de cálcio e de polifosfato e número de réplicas não constam do resumo; checar no texto do protocolo]
+
+Conexões no acervo. Integrated proteomics and PTM analysis reveal early molecular connectivity alterations in congenital Zika syndrome mice models, Molecular & cellular proteomics : MCP, 2026, que entrou no acervo em 21 de dezembro de 2026. Proteômica e PTMômica em modelos murinos de síndrome congênita do Zika, leve e grave: alterações de dinâmica de microtúbulos nos dois, tubulina diretamente modulada nos graves, alterações em organização de sinapse química e, no leve, menor comprimento e ramificação dendrítica. Developmental cadmium exposure induces multigenerational immune impairments in Drosophila melanogaster, Chemosphere, 2026, que entrou no acervo em 3 de dezembro de 2026. Larvas de Drosophila expostas a CdCl2 por três gerações geram prole não exposta com menos hemócitos, menos fagocitose, coagulação mais lenta, Drosomycin e Toll-9 reduzidos, Upd2/Upd3 aumentados e Dnmt2 e G9a induzidos; a infecção por Salmonella mata mais a prole do grupo exposto.
+
+História do grupo. O autor sênior é Jaiswal M, com 438 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2026 e 2027: Accurate wall shear stress in immersed flow analysis with application to point cloud-based CFD, em Comput Methods Appl Mech Eng, 2027; Effects of Equiosmolar 3 por cento Hypertonic Saline, 8.4 por cento Sodium Bicarbonate and 20 por cento Mannitol on Intracranial Pressure and Metabolic Changes in Patients Undergoing Supratentorial Craniotomy and Tumor Excision: A Prospective, Randomized Controlled Study, em Ann Afr Med, 2026; From Silver Nanoparticles to Stacked Nanoplates: Aging-Induced Structural Evolution Governs the Enhanced Antibacterial Activity against Escherichia coli, em ACS Appl Bio Mater, 2026.
+
+3. Paperclip RNA outperforms dsRNA for insecticidal gene silencing in fall armyworm (Spodoptera frugiperda)
+
+Paperclip RNA outperforms dsRNA for insecticidal gene silencing in fall armyworm (Spodoptera frugiperda). de Moura SM e colaboradores, Front Insect Sci, 2026.
+
+Racional. Spodoptera frugiperda é praga maior da agricultura global, e o silenciamento gênico inseticida por RNA de interferência induzido por RNA de fita dupla é proposto como estratégia sustentável de manejo. A eficácia de RNAi contra essa espécie esbarra em barreiras fisiológicas, entre elas degradação rápida por nucleases intestinais e disponibilidade citosólica reduzida após captação. A lacuna mecanística está em saber se alterar a estrutura secundária do RNA, em vez do alvo, resolve essas duas barreiras. O RNA paperclip é um dsRNA estruturalmente otimizado com maior estabilidade e captação independente de clatrina já descrita em células de mosquito e de lepidóptero.
+
+Método. Os autores produziram pcRNA, caracterizaram sua estrutura in silico e o compararam a outras estruturas de dsRNA. A estabilidade foi medida em ensaios ex vivo com fluido intestinal de larva. A atividade foi testada em bioensaios com disco foliar de soja e em dieta merídica, com análise quantitativa da expressão do gene alvo. Os alvos foram o gene da proteína de junção septada de membrana (MESH) e, em mistura multiplexada, os genes da quitina sintase 2 (CHS2), acetilcolinesterase 1 (ACE1) e juvenil hormônio esterase (JHE), com GFP-pcRNA e água como controles negativos.
+
+Resultados. As análises in silico previram estrutura funcional confiável e acessível para as moléculas de pcRNA. Nos ensaios com fluido intestinal de larva e nos bioensaios com disco foliar de soja, para o mesmo gene alvo, o pcRNA teve maior estabilidade e induziu mortalidade significativamente maior do que dsRNA linear, hpRNA e siRNA. Contra o gene MESH, o pcRNA induziu silenciamento forte e específico e mortalidade maior que a dos controles negativos em bioensaio de dieta, embora a mortalidade não tenha diferido significativamente da induzida por dsRNA linear. A mistura multiplexada contra CHS2, ACE1 e JHE causou mais de 50 por cento de mortalidade em bioensaio de dieta, comparável ao melhor pcRNA isolado contra MESH.
+
+Conexões no acervo. Microfluidic-assisted assembly of HACC/dsRNA nanocarriers enhances RNA interference efficacy against Spodoptera exigua, Pest management science, 2026, que entrou no acervo em 28 de dezembro de 2026. Nanopartículas de dsRNA com quitosana quaternizada (HACC) montadas por micromisturador microfluídico (herringbone) saíram com cerca de 250 nm, reprodutíveis, protegeram o dsRNA de nucleases e aumentaram retenção em folha de repolho e captação em células Sf9; o dsRNA contra quitina sintase B elevou mortalidade e. MsdsRNase-mediated dsRNA degradation limits RNAi efficiency following both feeding and injection in the sugarcane aphid, Melanaphis sacchari, Insect Biochem Mol Biol, 2026, que entrou no acervo em 11 de dezembro de 2026. No pulgão da cana (Melanaphis sacchari) o RNAi funciona mal: dsRNA contra CHS1 por alimentação não silenciou o gene e a injeção deu cerca de 30 por cento de knockdown, porque o fluido intestinal e a hemolinfa degradam o dsRNA.
+
+História do grupo. O autor sênior é Jurat-Fuentes JL, com 118 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Midgut lyophilization affects Vip3Aa but not Cry1Ac binding to midgut brush border membrane vesicles, em J Invertebr Pathol, 2026; New tools for an old pest: HiPlex targeted sequencing for Bt corn resistance screening in Ostrinia nubilalis (Lepidoptera: Crambidae) from Canada, em J Econ Entomol, 2026; Pyramiding of cry genes in high-dose transgenic eucalyptus provides control of Thyrinteina arnobia (Lepidoptera: Geometridae) and reduces the risk of resistance, em GM Crops Food, 2026.
+
+4. Etoposide Induces Dose-Dependent Cell Cycle Arrest and Apoptosis in Aedes aegypti Aag2 Cells
+
+Etoposide Induces Dose-Dependent Cell Cycle Arrest and Apoptosis in Aedes aegypti Aag2 Cells. Dos Santos DDG e colaboradores, Arch Insect Biochem Physiol, 2026.
+
+Racional. Aedes aegypti é vetor primário de arbovírus de importância em saúde pública, entre eles os agentes de dengue, Zika, chikungunya e febre amarela urbana. A topoisomerase do tipo II é enzima essencial para a decatenação de DNA durante a divisão celular e já é alvo validado em quimioterapia, mas sua caracterização funcional no mosquito era escassa. A lacuna está em demonstrar que a enzima do vetor é inibível por um composto conhecido e que essa inibição tem consequência celular mensurável. Os autores testaram se o etoposídeo inibe a topoisomerase II de Ae. aegypti e induz parada de ciclo e morte celular programada na linhagem embrionária Aag2.
+
+Método. Extratos nucleares de células Aag2 foram usados em ensaio in vitro de decatenação de kDNA para demonstrar atividade específica de topoisomerase do tipo II e testar sua inibição por etoposídeo a 100 μM. A viabilidade foi medida por ensaio colorimétrico de MTT em 24 e 48 h. A morfologia celular foi avaliada por microscopia óptica, e a morte celular programada foi confirmada por fragmentação internucleossomal de DNA e por externalização de fosfatidilserina. A progressão do ciclo celular foi analisada por citometria de fluxo com coloração por iodeto de propídio, comparando concentrações na faixa de 10 μM e de 100 μM.
+
+Resultados. O extrato nuclear de Aag2 mostrou atividade de decatenação de kDNA específica de topoisomerase do tipo II, inteiramente inibida por etoposídeo a 100 μM. Os valores de IC50 por MTT foram 121,45 μM em 24 h e 64,78 μM em 48 h. Etoposídeo na faixa de 10 μM induziu parada de ciclo em G2/M com morte celular mínima e surgimento de população poliploide substancial. A 100 μM, o tratamento produziu parada em G1 e morte celular extensa, com fragmentação internucleossomal de DNA e externalização de fosfatidilserina confirmando apoptose.
+
+Conexões no acervo. Oropouche virus infection and dissemination in laboratory populations of Culex quinquefasciatus and Aedes aegypti, mSphere, 2026, que entrou no acervo em 23 de dezembro de 2026. Sistemas de genética reversa para duas cepas brasileiras de OROV de 2024 e comparação com a cepa protótipo em Culex quinquefasciatus e duas populações de Aedes aegypti: Aedes disseminou a infecção e o vírus infeccioso foi recuperado de 10 por cento das glândulas salivares da. Distinct midgut injury patterns and bacterial community shifts in surviving Aedes aegypti larvae following acute exposure to spinosad and ivermectin, Pest management science, 2026, que entrou no acervo em 22 de dezembro de 2026. Larvas sobreviventes de Aedes aegypti de terceiro ínstar, expostas a spinosad ou ivermectina em concentrações de mortalidade equivalente (cerca de 52 por cento em 24 h), mostram lesão do epitélio do intestino médio e vacúolos à microscopia eletrônica, com mais marcação de apoptose em ambos.
+
+História do grupo. O autor sênior é Moraes J, com 984 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2026 e 2027: Classification Systems in Wound Care: Useful for Whom, and for What?, em Int Wound J, 2027; Amorphous calcium-containing cyclotriphosphate improves enamel resistance to erosive softening and mineral loss, em Arch Oral Biol, 2027; Acute toxic hepatopathy associated with spontaneous Cycas revoluta poisoning in sheep, em Toxicon, 2026.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Dietary itaconate primes innate immune responses, reshapes gut microbiota, and enhances protection against VHSV in turbot (Scophthalmus maximus). Pereiro P e colaboradores, Front Immunol, 2026. Itaconato na dieta por um mês melhora a sobrevida de rodovírus em linguado e muda a microbiota intestinal, sem efeito antiviral direto in vitro. Sugere priming por aumento basal de histonas e da resposta oxidativa de leucócitos.
+
+Trained Immunity and Susceptibility for Severe Infections. Razmi Bagtash H e colaboradores, Semin Respir Crit Care Med, 2026. Revisão sobre imunidade treinada e suscetibilidade a infecções graves, com autoria do grupo de Netea. Contexto de mamífero para a definição operacional de priming.
+
+Slit-Robo signaling controls axon guidance during mushroom body development in Drosophila melanogaster. González-Ramírez MC e colaboradores, iScience, 2026. Slit-Robo guia axônios do corpo pedunculado durante o desenvolvimento em Drosophila. Neurodesenvolvimento de inseto, sem ligação direta com vetor.
+
+Sex-specific invasion of macrophages into the Drosophila brain. Klämbt C e colaboradores, bioRxiv, 2026. Em modelo de neuroinflamação de Drosophila, macrófagos invadem mais o cérebro de machos; o viés nasce na barreira hematoencefálica, na interação entre glia perineurial e subperineurial. Ecdisona sistêmica e miogliana (TGF-β) cerebral modulam a permeabilidade de forma sexo-específica.
+
+NeuroGraphBench: interacting with Drosophila connectomes at scale for exploring the functional logic of neural circuits. Lazar AA e colaboradores, Front Comput Neurosci, 2026. Plataforma para consultar e simular conectomas de Drosophila em escala. Ferramenta de análise de circuitos, sem dado novo de mosquito.
+
+Macroclimate and microclimate drive contrasting thermal niche responses in insects. Rothacher J e colaboradores, bioRxiv, 2026. Macroclima e microclima geram respostas contrastantes de nicho térmico em insetos. Relevante para modelagem de distribuição de vetores.
+
+Panel data modelling for determining climate change impact on dengue in India from 1997-2024: A data science project. Singh G e colaboradores, J Vector Borne Dis, 2026. Modelo de dados em painel do efeito do clima sobre a dengue na Índia entre 1997 e 2024. Modelagem de risco com dado agregado.
+
+Cryo-EM structures of spider and insect vitellogenins repurposed for green camouflage. Egorkin NA e colaboradores, bioRxiv, 2026. Estruturas de crio-EM de vitelogeninas de aranha e inseto. Estrutura de proteína de reprodução de inseto.
+
+U-Net ensembles for segmentation of high-density cell populations and organelles. Fulton SJ e colaboradores, Front Bioinform, 2026. Pipeline de U-Net 2D em múltiplos planos para segmentar células e organelas em volume EM, validado no desafio CREMI e em FIB-SEM de plaquetas de coágulo murino. Roda em estação de trabalho comum, com notebook Jupyter e protocolos Amira.
+
+Implementation of new strategies for urban arboviruses prevention and control in Brazil: perspectives and challenges. Chalegre KDM (1 autor) e colaboradores, Front Public Health, 2026. Revisão sobre novas estratégias de controle de arboviroses urbanas no Brasil, incluindo Wolbachia, e seus desafios de implementação.
+
+Zoonotic potential of no-known-vector orthoflaviviruses. Donaire-Carpio S e colaboradores, Curr Opin Virol, 2026. Revisão sobre orthoflavivírus sem vetor conhecido. O bloqueio de replicação é pós-entrada e heterogêneo: o vírus do morcego Entebbe replica em linhagens de Aedes mas é restrito no intestino médio do mosquito.
+
+Editorial: Modulation of mosquito microbiome: implications for disease control. Kassegne K e colaboradores, Front Microbiol, 2026. Editorial de coleção sobre modulação do microbioma de mosquito (Wolbachia, competência vetorial). Sem resumo disponível no PubMed; serve de índice dos artigos da coleção.
+
+Converging evidence for odorant-binding protein-mediated insecticide sequestration in the Colorado potato beetle, Leptinotarsa decemlineata. Abendroth JA e colaboradores, bioRxiv, 2026. Proteínas ligadoras de odorante sequestram inseticida no besouro-da-batata, mecanismo de resistência por sequestro. Praga agrícola fora de lepidóptero.
+
+Molecular characterization and population genetics of culicine mosquitoes (Diptera: Culicidae) in Algeria. Mekhneche D e colaboradores, Parasite Epidemiol Control, 2026. Caracterização molecular e genética de populações de culicíneos na Argélia. Genômica populacional de vetor, sem mecanismo imune.
+
+Exploring the roles of feminization-1 homologs in the reproduction of Plutella xylostella. Munir F e colaboradores, Front Insect Sci, 2026. Homólogos de feminization-1 na reprodução da traça-das-crucíferas. Lepidóptero-praga, genética de reprodução, sem ângulo de imunidade.
+
+Referências
+
+Referências dos trabalhos citados.
+
+Impact of thermal variation on the transcriptome of Plasmodium falciparum infected Anopheles stephensi. Pathak A e colaboradores, bioRxiv, 2026. DOI 10.64898/2026.07.17.739141.
+
+A Novel Low-Volume Hemolymph Drop Assay for Quantitative Analysis of Drosophila Hemolymph Clotting. Sharma H e colaboradores, Bio Protoc, 2026. DOI 10.21769/BioProtoc.5923.
+
+Paperclip RNA outperforms dsRNA for insecticidal gene silencing in fall armyworm (Spodoptera frugiperda). de Moura SM e colaboradores, Front Insect Sci, 2026. DOI 10.3389/finsc.2026.2000146.
+
+Etoposide Induces Dose-Dependent Cell Cycle Arrest and Apoptosis in Aedes aegypti Aag2 Cells. Dos Santos DDG e colaboradores, Arch Insect Biochem Physiol, 2026. DOI 10.1002/arch.70247.
+
+Dietary itaconate primes innate immune responses, reshapes gut microbiota, and enhances protection against VHSV in turbot (Scophthalmus maximus). Pereiro P e colaboradores, Front Immunol, 2026. DOI 10.3389/fimmu.2026.2017362.
+
+Trained Immunity and Susceptibility for Severe Infections. Razmi Bagtash H e colaboradores, Semin Respir Crit Care Med, 2026. DOI 10.1055/a-3039-8445.
+
+Slit-Robo signaling controls axon guidance during mushroom body development in Drosophila melanogaster. González-Ramírez MC e colaboradores, iScience, 2026. DOI 10.1016/j.isci.2026.118271.
+
+Sex-specific invasion of macrophages into the Drosophila brain. Klämbt C e colaboradores, bioRxiv, 2026. DOI 10.64898/2026.12.21.775720.
+
+NeuroGraphBench: interacting with Drosophila connectomes at scale for exploring the functional logic of neural circuits. Lazar AA e colaboradores, Front Comput Neurosci, 2026. DOI 10.3389/fncom.2026.1975699.
+
+Macroclimate and microclimate drive contrasting thermal niche responses in insects. Rothacher J e colaboradores, bioRxiv, 2026. DOI 10.64898/2026.12.25.776736.
+
+Panel data modelling for determining climate change impact on dengue in India from 1997-2024: A data science project. Singh G e colaboradores, J Vector Borne Dis, 2026. DOI 10.4103/jvbd.jvbd_357_25.
+
+Cryo-EM structures of spider and insect vitellogenins repurposed for green camouflage. Egorkin NA e colaboradores, bioRxiv, 2026. DOI 10.64898/2026.12.23.776443.
+
+U-Net ensembles for segmentation of high-density cell populations and organelles. Fulton SJ e colaboradores, Front Bioinform, 2026. DOI 10.3389/fbinf.2026.1979678.
+
+Implementation of new strategies for urban arboviruses prevention and control in Brazil: perspectives and challenges. Chalegre KDM (1 autor) e colaboradores, Front Public Health, 2026. DOI 10.3389/fpubh.2026.2021559.
+
+Zoonotic potential of no-known-vector orthoflaviviruses. Donaire-Carpio S e colaboradores, Curr Opin Virol, 2026. DOI 10.1016/j.coviro.2026.101611.
+
+Editorial: Modulation of mosquito microbiome: implications for disease control. Kassegne K e colaboradores, Front Microbiol, 2026. DOI 10.3389/fmicb.2026.2048536.
+
+Converging evidence for odorant-binding protein-mediated insecticide sequestration in the Colorado potato beetle, Leptinotarsa decemlineata. Abendroth JA e colaboradores, bioRxiv, 2026. DOI 10.64898/2026.12.27.777010.
+
+Molecular characterization and population genetics of culicine mosquitoes (Diptera: Culicidae) in Algeria. Mekhneche D e colaboradores, Parasite Epidemiol Control, 2026. DOI 10.1016/j.parepi.2026.e00587.
+
+Exploring the roles of feminization-1 homologs in the reproduction of Plutella xylostella. Munir F e colaboradores, Front Insect Sci, 2026. DOI 10.3389/finsc.2026.2023817.
+
