@@ -1,0 +1,122 @@
+Bancada Comentada — 30 de dezembro de 2026
+
+1. Trained immunity: Methodologies and applicability
+
+Trained immunity: Methodologies and applicability. Escalhão CCM e colaboradores, J Immunol Methods, 2026.
+
+Racional. Imunidade treinada designa a capacidade de células imunes inatas responderem de forma diferente a um estímulo secundário, com aumento de proteção contra patógenos. Tolerância a endotoxina é o outro fenótipo de memória inata, com restrição da reação inflamatória, e os dois compartilham mecanismos moleculares embora sejam induzidos por protocolos específicos. A confusão entre os dois fenótipos, e entre eles e ativação prolongada, decorre em boa parte da falta de padronização dos protocolos de indução e de avaliação. A revisão trata dessa padronização.
+
+Método. Revisão metodológica dos protocolos descritos para induzir e avaliar imunidade treinada em diferentes tipos de célula imune inata. Os autores examinam como molécula indutora, sua pureza e sua concentração influenciam o protocolo de treinamento. Consideram o impacto de idade, dieta, microbiota e infecções prévias sobre o fenótipo obtido. Contrastam imunidade treinada com tolerância a endotoxina em termos de protocolo de indução e de leitura.
+
+Resultados. A revisão estabelece que imunidade treinada pode ser induzida por metabólitos e citocinas que reprogramam o metabolismo e, por consequência, o cenário epigenético das células inatas. Registra que, ao contrário da memória adaptativa, a imunidade treinada confere resistência a microrganismos distintos daquele que primou as células. Trata pureza e concentração do estímulo como determinantes do fenótipo obtido, o que implica que protocolos aparentemente equivalentes produzem resultados diferentes. Idade, dieta, microbiota e infecções aparecem como variáveis que modificam a resposta ao protocolo de treinamento.
+
+Conexões no acervo. Trained Immunity in Health and Diseases, MedComm, 2026, que entrou no acervo em 21 de dezembro de 2026. Revisão que discute quando assinaturas imunometabólicas e epigenéticas são imunidade treinada de fato e quando são reprogramação semelhante, tolerância ou inflamação persistente, integrando contextos protetores e patológicos (PRR, rewiring metabólico, cromatina, progenitores hematopoiéticos). Cellular Reservoirs of Trained Immunity: From Myeloid and Lymphoid Cells to Endothelial and Epithelial Barriers, Journal of infection in developing countries, 2026, que entrou no acervo em 21 de dezembro de 2026. Revisão dos reservatórios celulares da imunidade treinada: ILCs, NK, monócitos, macrófagos, neutrófilos, células dendríticas, células-tronco hematopoiéticas e barreiras endotelial e epitelial, por mecanismos epigenéticos, metabólicos e transcricionais.
+
+História do grupo. O autor sênior é Silva RCMC, com 27 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Macrophages as targets for adoptive cell therapy against solid tumors, em Inflamm Res, 2026; Editorial: Cytokines in inflammatory, infectious and noninfectious diseases, em Front Immunol, 2026; Amino Acids as Targets for Immunotherapy against Solid Tumors, em Cell Biochem Biophys, 2026.
+
+2. The larval fly CNS connectome: first draft
+
+The larval fly CNS connectome: first draft. Mohinta S e colaboradores, bioRxiv (preprint), 2026.
+
+Racional. A segmentação de volumes de microscopia eletrônica continua sendo o gargalo entre a aquisição e a medida morfométrica. Redes de segmentação treinadas em um tecido não transferem bem para outro, e conjuntos de treino anotados de sistema nervoso completo de invertebrado são escassos. A lacuna aqui é de dado anotado em escala, não de algoritmo. Os autores testam se um volume FIB-SEM de SNC inteiro, segmentado de forma quase inteiramente automática, já serve como referência de treino e de avaliação.
+
+Método. FIB-SEM do sistema nervoso central completo de larva de primeiro instar de Drosophila melanogaster. Segmentação automática de neurônios, mitocôndrias, sinapses e glia, com revisão manual pontual restrita às sinapses e ao sistema pré-motor e proprioceptivo. Os autores liberam o volume e as segmentações, além dos métodos. [A COMPLETAR — resolução de voxel, protocolo de fixação e contrastação, e métricas de acurácia da segmentação não constam do resumo disponível; o preprint não tem registro no PubMed.]
+
+Resultados. O conjunto cobre o SNC inteiro da larva com segmentações de quatro classes de estrutura. A revisão manual ficou concentrada em sinapses e no circuito pré-motor e proprioceptivo, de modo que o restante do volume carrega o erro da segmentação automática. Os autores apresentam o material como primeira versão, não como conectoma revisado. [A COMPLETAR — números de neurônios, sinapses e taxa de erro por classe não estão no resumo disponível.]
+
+Conexões no acervo. Where Pretrained Models Fall Short: Domain-specific Deep Learning for Mitochondria and Cristae Segmentation in Volume EM, bioRxiv (preprint), 2026, que entrou no acervo em 4 de dezembro de 2026. Modelos pré-treinados (MitoNet, microSAM, SynapseNet) falharam em FIB-SEM neuropatológico e em tomogramas de sinapses; U-Nets 3D treinadas com algumas centenas de mitocôndrias anotadas segmentaram a maioria corretamente; primeiro método totalmente automático de segmentação de cristas em tomogramas; vieses dependentes de genótipo na morfometria apesar do. Volume Electron Microscopy of Cortical Organoids: Methods for Region Identification, Connectome Reconstruction, and Organelle Segmentation, Cellular and molecular neurobiology, 2026, que entrou no acervo em 25 de novembro de 2026. Fluxo de trabalho de vEM em organoides corticais humanos: CLEM, mosaico SEM de grande área, FIB-SEM e validação por TEM.
+
+História do grupo. O autor sênior é Cardona A, com 664 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Clinical characteristics and survival of patients with advanced non-small-cell lung cancer harboring EGFR exon 20 insertions treated in Latin America, Spain and the United States: A multicenter cohort study, em Cancer Treat Res Commun, 2026; Brain-wide activity imaging with electron microscopy reveals a distributed brain network for processing threatening somatosensory stimuli, em Curr Biol, 2026; L-SVECV-f12: DLPNO-CCSD(T) Composite Method for Accurate Barrier Heights and Rate Constants of Atmospheric Reactions, em J Comput Chem, 2026.
+
+3. Drosophila Ec promotes the IMD antibacterial immune defense through UCH domain-dependent deubiquitination of Dredd
+
+Drosophila Ec promotes the IMD antibacterial immune defense through UCH domain-dependent deubiquitination of Dredd. Usama M e colaboradores, Front Immunol, 2026.
+
+Racional. A via IMD de Drosophila controla a indução de peptídeos antimicrobianos contra bactérias Gram-negativas, e a caspase Dredd é o nó que cliva Relish para disparar essa indução. A estabilidade de Dredd depende de ubiquitinação, mas as desubiquitinases que a contrabalançam estavam mal definidas. O gene echinus, conhecido por atuar no desenvolvimento da retina pupal como proteína ligante de fosfatase PP1, carrega um domínio de hidrolase de C-terminal de ubiquitina sem função imune atribuída. Os autores testam se Ec regula a defesa antibacteriana e se o faz por esse domínio.
+
+Método. Moscas mutantes de perda de função de ec foram infectadas com patógenos bacterianos e avaliadas quanto a sobrevida, clearance bacteriano e indução de genes de peptídeo antimicrobiano a jusante da via IMD. Expressão de ec dirigida ao corpo gorduroso foi usada em experimento de resgate, com versões mutadas para testar a exigência do domínio UCH. As subunidades catalíticas de PP1 foram silenciadas em paralelo para separar a atividade de Ec de sua função conhecida como ligante de PP1. Ensaios de interação identificaram Dredd como parceiro de Ec, e o nível proteico e o estado de ubiquitinação de Dredd foram acompanhados em função de Ec. Expressão de Dredd no corpo gorduroso foi usada como resgate epistático nos mutantes de ec.
+
+Resultados. Mutantes de perda de função de ec sobreviveram mal à infecção e eliminaram as bactérias de forma ineficiente, e a indução de vários genes de peptídeo antimicrobiano a jusante de IMD ficou impedida. A expressão de ec no corpo gorduroso restaurou indução de AMP, sobrevida e clearance, e essa atividade exigiu o domínio UCH. O silenciamento das subunidades catalíticas de PP1 deixou a resposta IMD inalterada, o que coloca Ec nessa via de modo independente de PP1. Ec limitou a ubiquitinação de Dredd e sustentou seu nível proteico de maneira dependente do domínio UCH, e a expressão de Dredd no corpo gorduroso resgatou os três fenótipos nos mutantes de ec.
+
+Conexões no acervo. Infection with the Entomopathogenic Fungus Metarhizium robertsii Suppresses Cellular Immunity and Activates Humoral Antibacterial Responses in Spodoptera frugiperda, Microorganisms, 2026, que entrou no acervo em 26 de novembro de 2026. Metarhizium robertsii é altamente virulento para Spodoptera frugiperda: induz apoptose e necrose de hemócitos e reduz o número de hemócitos circulantes, prejudica a dispersão dos plasmatócitos e suprime fagocitose, nodulação e encapsulação; ao mesmo tempo eleva pró-fenoloxidase nos hemócitos, a atividade de fenoloxidase na hemolinfa. Infection outcome is determined by reciprocal effects of D. melanogaster AMP-mediated immunity and S. marcescens anti-AMP counter-defenses, PLoS pathogens, 2026, que entrou no acervo em 23 de dezembro de 2026. Em Drosophila infectada por Serratia marcescens, a imunidade depende de peptídeos antimicrobianos, sobretudo Attacinas; a bactéria depende do sistema PhoPQ para resistir a eles, e o sistema de secreção T1SS protege in vitro, mas pouco in vivo.
+
+4. A Climatology Baseline Outperforms Complex Models in Predicting the Oviposition Index of Aedes albopictus in Shanghai
+
+A Climatology Baseline Outperforms Complex Models in Predicting the Oviposition Index of Aedes albopictus in Shanghai. Zhang Y e colaboradores, J Vis Exp, 2026.
+
+Racional. Previsão de atividade de vetor orienta alerta precoce de dengue, e a validação independente dos modelos preditivos publicados é escassa. Modelos complexos são comparados entre si com frequência e raramente contra uma referência trivial, o que impede saber se a complexidade compra desempenho. O estudo avalia quatro modelos de previsão do índice de oviposição de Aedes albopictus contra uma linha de base de climatologia, em validação temporal independente.
+
+Método. Dados de vigilância entomológica e meteorológicos do distrito de Baoshan, em Xangai, de 2018 a 2024, foram usados para desenvolvimento de modelo, com 39 observações mensais, e dados independentes de 2025 para validação temporal, com 6 observações mensais. Foram avaliados um modelo não linear de defasagem distribuída, floresta aleatória, potencialização de gradiente baseada em histograma e regressão linear múltipla. A linha de base de climatologia foi definida como a média do índice de oviposição do conjunto de treino. O desempenho foi medido por raiz do erro quadrático médio, com intervalos de confiança de 95 por cento por bootstrap, e por R² fora da amostra.
+
+Resultados. Nenhum dos quatro modelos preditivos alcançou erro quadrático médio menor que a linha de base de climatologia, cujo valor foi 2,60; a floresta aleatória foi o melhor modelo complexo, com 4,04. Os intervalos de confiança de 95 por cento por bootstrap se sobrepuseram entre os modelos, e os autores registram que a amostra pequena de validação limita a precisão dessas estimativas. O modelo de potencialização de gradiente teve desempenho de treino quase perfeito, com R² próximo de 1,00, e R² de validação fora da amostra negativo, padrão compatível com sobreajuste. Todos os modelos apresentaram viés médio de previsão positivo na validação, e o índice médio de 2025 ficou 0,76 desvio-padrão abaixo da média de treino, com R² fora da amostra negativo para todos.
+
+Conexões no acervo. Micro-level effects of hydrometeorological factors on the abundance of Aedes albopictus in Shanghai, China, Frontiers in public health, 2026, que entrou no acervo em 17 de dezembro de 2026. Efeitos em microescala de fatores hidrometeorológicos sobre a abundância de Aedes albopictus em Xangai. Detection of Wolbachia (Rickettsiales: Anaplasmataceae) strain in Aedes albopictus (Diptera: Culicidae) from diverse breeding habitats in Sarawak, Malaysian Borneo: First report on baseline data for dengue vector control strategies, Medical and veterinary entomology, 2026, que entrou no acervo em 27 de novembro de 2026. Estudo transversal em 21 locais de um campus em Sarawak (março a maio de 2025): 277 imaturos de 32 criadouros, com detecção de Wolbachia por PCR do gene wsp (cepas A e B) e de dengue por RT-PCR em Ae.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Memory-like NK cells in cancer immunotherapy: from epigenetic and metabolic reprogramming to clinical translation. Shi H e colaboradores, Front Immunol, 2026. Revisão de células NK com memória e do reprogramamento metabólico e epigenético que as sustenta, em imunoterapia de câncer.
+
+Implant-associated infection induces systemic immune reprogramming. Yuan W e colaboradores, Med Rev (2021), 2026. Modelo em três fases para infecção associada a implante: sinais locais chegam à medula e reprogramam metabólica e epigeneticamente progenitores hematopoéticos, com viés mieloide e exaustão de linfócitos T.
+
+Vaccines beyond their targets: the science and consequences of non-specific effects. Vashishtha VM e colaboradores, Expert Rev Vaccines, 2026. Revisão dos efeitos não específicos de vacinas, ligados à imunidade treinada.
+
+Genome-editing to select single variant Plasmodium falciparum lines and enable reverse genetic studies of adhesion in live parasites. Otoboh SE e colaboradores, PNAS Nexus, 2026. CRISPR/Cas9 que explora a expressão mutuamente exclusiva dos genes var para gerar linhagens de P. falciparum com um único var e mutações dirigidas. Em IT4VAR60, mutações pontuais reduziram o rosetting e o knockout o aboliu; alguns resultados diferem dos obtidos com proteína recombinante.
+
+Temperature and malaria in Peru, 2000-2023: species-specific associations and model-estimated attributable burden. Zeng Z e colaboradores, Front Public Health, 2026. Associações específicas por espécie entre temperatura e malária no Peru (2000-2023) e carga atribuível estimada por modelo.
+
+Neural Networks for Dengue Forecasting: A Systematic Review. Lober L e colaboradores, J Trop Med, 2026. Revisão sistemática de redes neurais para previsão de dengue.
+
+Beyond epigenetics: functional landscape and therapeutic potential of protein methyltransferases in Plasmodium falciparum. Sohlot R e colaboradores, Front Parasitol, 2026. Revisão de PRMTs e metiltransferases de lisina em P. falciparum como reguladores pós-traducionais e alvos terapêuticos.
+
+A Practical Workflow for Clean Handling of Cryo-Electron Tomography Samples. Xu M e colaboradores, J Vis Exp, 2026. Fluxo prático para manuseio limpo de amostras de crio-ET, contra contaminação por gelo em cryo-FIB.
+
+Cross-study meta-analysis of 21 RNA-seq datasets identifies a small recurrent gene core, including CYP9 cytochrome P450s, within largely study-specific insecticide resistance transcriptomes of Aedes and Anopheles mosquitoes. Anjum H e colaboradores, bioRxiv (preprint), 2026. Meta-análise de 21 conjuntos de RNA-seq de resistência a inseticida em Aedes e Anopheles: pequeno núcleo recorrente (incluindo CYP9) dentro de transcriptomas em grande parte específicos de cada estudo.
+
+Insecticide Susceptibility and Species Composition of Arboviral Mosquito Vectors in Gombe, Northeastern Nigeria. Abubakar N e colaboradores, bioRxiv (preprint), 2026. Suscetibilidade a inseticidas e composição de espécies de vetores de arbovírus em Gombe, Nigéria.
+
+Dengue virus quasispecies and potential correlation with severity. Tulakarnwong S e colaboradores, Virulence, 2026. Quasispécies do vírus da dengue e possível correlação com gravidade.
+
+Detection of Arboviruses in Invasive Aedes Species: Evidence from Türkiye. Öztürk M e colaboradores, Turkiye Parazitol Derg, 2026. Detecção de arbovírus em Aedes invasores na Turquia.
+
+Microplastic exposure and bioenergetic stress in insects: integrating mitochondrial function, redox homeostasis, and metabolic responses. Amir M e colaboradores, Front Insect Sci, 2026. Revisão de estresse bioenergético por microplástico em insetos: função mitocondrial, homeostase redox e respostas metabólicas.
+
+Referências
+
+Referências dos trabalhos citados.
+
+Trained immunity: Methodologies and applicability. Escalhão CCM e colaboradores, J Immunol Methods, 2026. DOI 10.1016/j.jim.2026.114227.
+
+The larval fly CNS connectome: first draft. Mohinta S e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.09.28.754924.
+
+Drosophila Ec promotes the IMD antibacterial immune defense through UCH domain-dependent deubiquitination of Dredd. Usama M e colaboradores, Front Immunol, 2026. DOI 10.3389/fimmu.2026.2029035.
+
+A Climatology Baseline Outperforms Complex Models in Predicting the Oviposition Index of Aedes albopictus in Shanghai. Zhang Y e colaboradores, J Vis Exp, 2026. DOI 10.3791/74934.
+
+Memory-like NK cells in cancer immunotherapy: from epigenetic and metabolic reprogramming to clinical translation. Shi H e colaboradores, Front Immunol, 2026. DOI 10.3389/fimmu.2026.1982797.
+
+Implant-associated infection induces systemic immune reprogramming. Yuan W e colaboradores, Med Rev (2021), 2026. DOI 10.1515/mr-2026-0039.
+
+Vaccines beyond their targets: the science and consequences of non-specific effects. Vashishtha VM e colaboradores, Expert Rev Vaccines, 2026. DOI 10.1080/14760584.2026.2784016.
+
+Genome-editing to select single variant Plasmodium falciparum lines and enable reverse genetic studies of adhesion in live parasites. Otoboh SE e colaboradores, PNAS Nexus, 2026. DOI 10.1093/pnasnexus/pgag436.
+
+Temperature and malaria in Peru, 2000-2023: species-specific associations and model-estimated attributable burden. Zeng Z e colaboradores, Front Public Health, 2026. DOI 10.3389/fpubh.2026.1992780.
+
+Neural Networks for Dengue Forecasting: A Systematic Review. Lober L e colaboradores, J Trop Med, 2026. DOI 10.1155/jotm/2705119.
+
+Beyond epigenetics: functional landscape and therapeutic potential of protein methyltransferases in Plasmodium falciparum. Sohlot R e colaboradores, Front Parasitol, 2026. DOI 10.3389/fpara.2026.1904113.
+
+A Practical Workflow for Clean Handling of Cryo-Electron Tomography Samples. Xu M e colaboradores, J Vis Exp, 2026. DOI 10.3791/73729.
+
+Cross-study meta-analysis of 21 RNA-seq datasets identifies a small recurrent gene core, including CYP9 cytochrome P450s, within largely study-specific insecticide resistance transcriptomes of Aedes and Anopheles mosquitoes. Anjum H e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.20.775556.
+
+Insecticide Susceptibility and Species Composition of Arboviral Mosquito Vectors in Gombe, Northeastern Nigeria. Abubakar N e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.28.777239.
+
+Dengue virus quasispecies and potential correlation with severity. Tulakarnwong S e colaboradores, Virulence, 2026. DOI 10.1080/21505594.2026.2774609.
+
+Detection of Arboviruses in Invasive Aedes Species: Evidence from Türkiye. Öztürk M e colaboradores, Turkiye Parazitol Derg, 2026. DOI 10.4274/tpd.galenos.2026.61224.
+
+Microplastic exposure and bioenergetic stress in insects: integrating mitochondrial function, redox homeostasis, and metabolic responses. Amir M e colaboradores, Front Insect Sci, 2026. DOI 10.3389/finsc.2026.2047304.
+
