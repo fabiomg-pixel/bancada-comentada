@@ -1,0 +1,146 @@
+Bancada Comentada — 31 de dezembro de 2026
+
+1. Mayaro virus is virulent in sugar-starved Aedes aegypti reared under dehydrating conditions
+
+Mayaro virus is virulent in sugar-starved Aedes aegypti reared under dehydrating conditions. WAHAAB A e colaboradores, bioRxiv (preprint), 2026.
+
+Racional. A competência vetorial costuma ser medida por infecção, disseminação e transmissão, e o estado nutricional do mosquito entra pouco nesse cálculo. Dessecação e privação de açúcar são condições comuns no campo e alteram o orçamento energético da fêmea, com efeito desconhecido sobre o desfecho de uma infecção por arbovírus. Falta separar o que o estresse nutricional faz à replicação viral do que faz à sobrevivência do vetor infectado. O trabalho testa essa separação em Aedes aegypti infectado com vírus Mayaro.
+
+Método. Aedes aegypti criados sob umidade normal ou condição de dessecação, com acesso a açúcar ou com dieta exclusivamente sanguínea, e infectados com vírus Mayaro. Foram medidas sobrevivência e as quatro leituras de competência: taxa de infecção, disseminação, transmissão e título viral. O desenho cruza estresse hídrico e fonte de nutriente no mesmo experimento. O depósito não traz n por grupo, dose infectante, dias pós-infecção das leituras nem os testes estatísticos. [A COMPLETAR — n, dose, tempos e estatística; preprint sem registro no PubMed.]
+
+Resultados. Mosquitos infectados com Mayaro morreram mais sob estresse de dessecação, sem alteração de infecção, disseminação, transmissão ou título viral nos mosquitos privados de açúcar. A dieta exclusivamente sanguínea aumentou a mortalidade em relação à dieta exclusivamente de açúcar, com ou sem estresse de umidade. A virulência apareceu na sobrevivência do hospedeiro sem contrapartida na carga viral. Os valores de mortalidade, os intervalos e a estatística não constam do depósito. [A COMPLETAR — curvas de sobrevivência e valores de título.]
+
+Conexões no acervo. Enhancing salivary gland siRNA activity through transgenic Dicer-2 overexpression restricts arbovirus transmission in Aedes aegypti, Nature communications, 2026, que entrou no acervo em 7 de dezembro de 2026. Em Ae. Circulation, transmission, and West Nile virus interference of insect-specific viruses in Culex pipiens in vivo, bioRxiv (preprint), 2026, que entrou no acervo em 15 de dezembro de 2026. Dois vírus inseto-específicos (alphamesonivirus 1 e um virus do clado Negev) isolados de Culex pipiens holandeses e amplamente distribuídos.
+
+História do grupo. O autor sênior é Rasgon JL, com 143 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes entre 2025 e 2026: Hologenomic Analysis of Bacterial and Fungal Communities in the West Nile Virus Vector Culex tarsalis, em Environ Microbiol, 2026; Infectious transgenesis in arthropods, em bioRxiv, 2026; Sindbis virus is suppressed in the yellow fever mosquito Aedes aegypti by Atg6/BECN1 (autophagy-related 6)-mediated activation of autophagy, em Autophagy, 2025.
+
+2. A multiscale developmental atlas of malaria parasite sporogony
+
+A multiscale developmental atlas of malaria parasite sporogony. Darif N e colaboradores, bioRxiv (preprint), 2026.
+
+Racional. A esporogonia de Plasmodium acontece dentro do oocisto, na parede do intestino médio do mosquito, e é um dos estágios de menor acesso experimental do ciclo. Os oocistos são raros e dispersos no tecido, o que impede amostragem dirigida por microscopia eletrônica de volume, cuja janela de aquisição é pequena. Falta um atlas que estadie a esporogonia com resolução ultraestrutural e que resolva o problema de localizar o evento raro dentro do órgão inteiro. O trabalho constrói esse atlas acoplando tomografia de raios X a microscopia eletrônica de volume.
+
+Método. Microscopia correlativa de raios X e elétrons em intestinos médios inteiros de mosquito: tomografia de raios X por HiTT em síncrotron para localizar e selecionar oocistos no órgão completo, seguida de reimageamento dirigido por SBF-SEM e FIB-SEM nos estágios definidos. Os volumes de organelas foram quantificados nas reconstruções tridimensionais. Foram comparados parasitos de tipo selvagem e mutantes sem a fibra de raiz do citoesqueleto. O depósito não traz as cepas, o número de oocistos reconstruídos por estágio nem as resoluções de voxel. [A COMPLETAR — cepas, n por estágio e resolução; preprint sem registro no PubMed.]
+
+Resultados. O atlas define os estágios da esporogonia no oocisto e mostra parada prematura do desenvolvimento nos mutantes sem a fibra de raiz do citoesqueleto. A quantificação de volumes revelou um efeito sobre o volume nuclear que os autores classificam como inesperado. Os conjuntos de dados foram disponibilizados abertamente. Os valores de volume, o número de oocistos por condição e a estatística das comparações não constam do depósito. [A COMPLETAR — valores de volume nuclear e de organelas por estágio.]
+
+Conexões no acervo. An integrative redox perspective on the ookinete-to-oocyst transition in Plasmodium, Protist, 2026, que entrou no acervo em 8 de dezembro de 2026. Revisão que propõe o estado redox como camada reguladora da transição ookinete→oocisto, extracelular e sob pressão imune no intestino médio do mosquito. A natural mutation of timeless enhances mosquito thermal adaptation and malaria parasite transmission, Cell, 2026, que entrou no acervo em 20 de novembro de 2026. Em colônia de An.
+
+História do grupo. O autor sênior é Frischknecht F, com 189 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Plasmodium Actin-Like Proteins 3 and 5a Are Required for Subsequent Steps of Mosquito Infection, em Mol Microbiol, 2026; Essential nucleus-apical pole linkage maintains division fidelity during Plasmodium progeny formation, em EMBO J, 2026; Discovery of an Atypical Arp2/3 Complex in Malaria Parasites Sheds New Light on Nuclear Actin, em Cytoskeleton (Hoboken), 2026.
+
+3. Endocytosis and apoptosis involved in Bacillus thuringiensis Vip3Aa toxin killing mechanism in Helicoverpa armigera.
+
+Endocytosis and apoptosis involved in Bacillus thuringiensis Vip3Aa toxin killing mechanism in Helicoverpa armigera.. Liu L e colaboradores, Insect Biochem Mol Biol, 2026.
+
+Racional. Bacillus thuringiensis produz toxinas inseticidas usadas em culturas transgênicas resistentes a insetos, e a Vip3Aa é central no controle de pragas lepidópteras. O mecanismo pelo qual a Vip3Aa mata difere do das toxinas Cry e não está completamente estabelecido. Internalização celular e morte programada são candidatos a etapas do processo, sem demonstração in vivo de que sejam necessárias. O trabalho testa os papéis da endocitose e da apoptose na toxicidade de Vip3Aa em Helicoverpa armigera.
+
+Método. Larvas de H. armigera ingeriram Vip3Aa e a expressão de genes relacionados a endocitose e apoptose foi medida no intestino médio larval. A internalização da toxina nas células do epitélio do intestino médio foi acompanhada após ligação à membrana de borda em escova. A clorpromazina (CPZ), inibidor farmacológico da endocitose mediada por clatrina (CME), foi comparada a inibidores de endocitose dependente de caveolina e de macropinocitose quanto a internalização e atividade inseticida. A apoptose foi bloqueada farmacologicamente com o inibidor pan-caspase Z-VAD-FMK e geneticamente por nocaute de APAF1. A morte celular foi lida por TUNEL no intestino médio, com e sem inibição de CME.
+
+Resultados. A ingestão de Vip3Aa aumentou a expressão de genes de endocitose e de apoptose no intestino médio larval, e a toxina foi internalizada rapidamente nas células epiteliais após ligação à membrana de borda em escova. A clorpromazina reduziu a internalização e a atividade inseticida de Vip3Aa, enquanto inibidores de endocitose dependente de caveolina e de macropinocitose não tiveram efeito significativo. A inibição da apoptose, por Z-VAD-FMK ou por nocaute de APAF1, reduziu a suscetibilidade das larvas à Vip3Aa. A inibição de CME com CPZ atenuou os sinais TUNEL-positivos no intestino médio, o que sustenta mecanismo sequencial de endocitose seguida de apoptose. Os valores de mortalidade e de CL50 por condição não constam do abstract. [A COMPLETAR — CL50 e magnitudes por braço.]
+
+Conexões no acervo. Distinct midgut injury patterns and bacterial community shifts in surviving Aedes aegypti larvae following acute exposure to spinosad and ivermectin, Pest management science, 2026, que entrou no acervo em 22 de dezembro de 2026. Larvas sobreviventes de Aedes aegypti de terceiro ínstar, expostas a spinosad ou ivermectina em concentrações de mortalidade equivalente (cerca de 52 por cento em 24 h), mostram lesão do epitélio do intestino médio e vacúolos à microscopia eletrônica, com mais marcação de apoptose em ambos. Genome-wide identification and evolutionary analysis of aminopeptidase N genes in lepidoptera with expression profiles in Plutella xylostella and Helicoverpa armigera, Pest management science, 2026, que entrou no acervo em 21 de dezembro de 2026. 162 genes de aminopeptidase N em 12 lepidópteros, em 13 subfamílias: 66,7 por cento GPI-ancoradas, 14,8 por cento transmembrana, 18,5 por cento atípicas; expansão do clado APN1-9 por duplicação em tandem e seleção positiva em APN7 e APN9.
+
+História do grupo. O autor sênior é He YZ, com 279 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Gene-environment interplay in depression: Environmental sensitivity mediates the effect of parental rejection under the moderation of OXTR rs2254298, em Br J Dev Psychol, 2026; Age at first sexual intercourse and frailty: Mendelian randomization and population-based evidence from NHANES and UK Biobank, em Sex Med, 2026; Parental Coordination and Adolescent Antisocial Behavior in the Context of Internal Migration in China, em J Adolesc, 2026.
+
+4. Upd-like/JAK-STAT signaling promotes regeneration and tolerance to bacterial infection in the Aedes aegypti midgut.
+
+Upd-like/JAK-STAT signaling promotes regeneration and tolerance to bacterial infection in the Aedes aegypti midgut.. Vieira PH e colaboradores, Proc Natl Acad Sci U S A, 2026.
+
+Racional. O intestino médio do mosquito controla os micróbios ingeridos e ao mesmo tempo precisa manter um epitélio funcional, e os sinais que coordenam essas duas exigências não estão totalmente descritos. Resistência, que reduz a carga microbiana, e tolerância, que preserva a função do tecido sem reduzir a carga, são componentes separáveis da defesa e raramente medidos no mesmo desenho em Aedes aegypti. O trabalho caracteriza as respostas transcricionais do intestino médio à infecção bacteriana entérica e testa o papel da via JAK-STAT. A pergunta é se a resiliência do tecido contribui para a sobrevivência do mosquito de forma independente do controle bacteriano.
+
+Método. Respostas transcricionais do intestino médio de Ae. aegypti à infecção bacteriana entérica foram caracterizadas e JAK-STAT foi identificada entre as vias responsivas. A fosforilação de STAT foi medida após infecção, e a via foi silenciada por knockdown, com leitura de proliferação epitelial induzida por infecção, sobrevivência do hospedeiro e carga bacteriana. Um candidato a citocina responsiva à infecção, Upd-like, foi testado quanto à capacidade de estimular transcrição responsiva a JAK-STAT de modo dependente de Domeless e de aumentar imunorreatividade a fosfo-STAT em células Aag2 em cultura e em intestinos médios. A depleção de Upd-like e o resgate por meio condicionado por Upd-like foram avaliados, e experimentos de RNAi testaram contribuições de JNK e de um fator de transcrição da família Snail. A origem dos transcritos foi examinada por análise de expressão em populações associadas a progenitores intestinais e em hemócitos.
+
+Resultados. A infecção aumentou a fosforilação de STAT, e o knockdown da via JAK-STAT prejudicou a proliferação epitelial induzida por infecção e reduziu a sobrevivência do hospedeiro sem aumento detectável da carga bacteriana, padrão consistente com contribuição para tolerância à infecção. Upd-like estimulou transcrição responsiva a JAK-STAT de forma dependente de Domeless e aumentou a imunorreatividade a fosfo-STAT em células Aag2 e em intestinos médios. A depleção de Upd-like reduziu proliferação epitelial e sobrevivência após desafio bacteriano, e o tratamento com meio condicionado por Upd-like restaurou parcialmente a proliferação nos mosquitos com knockdown. As análises de expressão implicaram populações associadas a progenitores intestinais e hemócitos como fontes potenciais dos transcritos de Upd-like, e o RNAi identificou contribuições de JNK e de um fator Snail à sua regulação. Os valores de sobrevivência e de proliferação não constam do abstract. [A COMPLETAR — magnitudes e estatística.]
+
+Conexões no acervo. Distinct midgut injury patterns and bacterial community shifts in surviving Aedes aegypti larvae following acute exposure to spinosad and ivermectin, Pest management science, 2026, que entrou no acervo em 22 de dezembro de 2026. Larvas sobreviventes de Aedes aegypti de terceiro ínstar, expostas a spinosad ou ivermectina em concentrações de mortalidade equivalente (cerca de 52 por cento em 24 h), mostram lesão do epitélio do intestino médio e vacúolos à microscopia eletrônica, com mais marcação de apoptose em ambos. Enhancing salivary gland siRNA activity through transgenic Dicer-2 overexpression restricts arbovirus transmission in Aedes aegypti, Nature communications, 2026, que entrou no acervo em 7 de dezembro de 2026. Em Ae.
+
+História do grupo. O autor sênior é Buchon N, com 80 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Infection outcome is determined by reciprocal effects of D. melanogaster AMP-mediated immunity and S. marcescens anti-AMP counter-defenses, em PLoS Pathog, 2026; Shielded by the Dead: How Killed Bacteria Shape the Dynamics and Evolution of Innate Immunity, em Am Nat, 2026; Microbes and diet reshape the Drosophila intestine via distinct cellular dynamics, em Commun Biol, 2026.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Iron deficiency reprograms red pulp macrophages via ferroportin-SYK signaling and BCAA catabolism to enhance erythrophagocytosis.. Mandal PK e colaboradores, Cell Rep, 2026. A deficiência de ferro reprograma macrófagos da polpa vermelha via ferroportina-SYK e catabolismo de BCAA.
+
+A retrospective analysis of 400 publications reveals patterns of irreplicability across an entire life sciences research field.. Lemaitre J e colaboradores, Elife, 2026. Avaliação de 400 trabalhos de imunidade em Drosophila (1959-2011) quanto à replicabilidade conceitual por especialistas; mostra padrões de irreplicabilidade em um campo inteiro.
+
+Assessing the replicability of scientific claims in Drosophila immunity through an analysis of 400 publications.. Westlake H e colaboradores, Elife, 2026. Artigo companheiro: análise da replicabilidade de afirmações em imunidade de Drosophila.
+
+Environmental and anthropogenic stressors in Biomphalaria: ecological, physiological, and immunometabolic responses and implications for Schistosoma mansoni transmission.. Cruz JDS e colaboradores, Acta Trop, 2026. Revisão de respostas ecológicas, fisiológicas e imunometabólicas de Biomphalaria a estressores ambientais.
+
+Glycolytic reprogramming in rheumatoid arthritis: linking adaptive and trained immunity to pharmacological opportunities.. Zhang C e colaboradores, Front Pharmacol, 2026. Reprogramação glicolítica na artrite reumatoide ligando imunidade adaptativa e treinada.
+
+Metabolic and epigenetic memory in acquired venous thrombotic susceptibility.. Kuang Y e colaboradores, Front Immunol, 2026. Memória metabólica e epigenética na suscetibilidade trombótica venosa adquirida.
+
+Refeeding-induced autophagy termination requires AMPK and is uncoupled from TORC1 activity. Formica M e colaboradores, bioRxiv (preprint), 2026. Em Drosophila, o término da autofagia após realimentação requer AMPK e é desacoplado de TORC1.
+
+Longitudinal assessment of cognitive and executive function following non-severe malaria in adults: evidence of persistent neurocognitive impairment.. Chalageri VH e colaboradores, Front Cell Infect Microbiol, 2026. Avaliação longitudinal cognitiva e executiva após malária não grave em adultos.
+
+Dengue beyond endemic regions: surveillance challenges and priorities for public health action.. Yekanipour Z e colaboradores, Infect Dis (Lond), 2026. Dengue fora de regiões endêmicas: desafios de vigilância e prioridades.
+
+Accounting for the Asymptomatic Reservoir: Subnational Malaria Transmission Dynamics and Intervention Effectiveness in Cameroon Using an Age Stratified Model.. Nji AM e colaboradores, medRxiv, 2026. Dinâmica subnacional de transmissão de malária em Camarões com reservatório assintomático.
+
+Leveraging Electronic Health Data to Map West Nile Neuroinvasive Disease Risk in Maryland and Washington DC.. Judson SD e colaboradores, medRxiv, 2026. Mapeamento de risco de doença neuroinvasiva por West Nile em Maryland e DC com dados eletrônicos de saúde.
+
+Expansion of Aedes japonicus and Aedes koreicus (Diptera: Culicidae) in Italy (Emilia-Romagna, 2025).. Grisendi A e colaboradores, Curr Res Parasitol Vector Borne Dis, 2026. Expansão de Aedes japonicus e Ae. koreicus na Emilia-Romagna em 2025.
+
+No consistent signature of selection at the ivermectin target GluCl in malaria vectors across sub-Saharan Africa. Hamid-Adiamoh M e colaboradores, bioRxiv (preprint), 2026. Ausência de assinatura consistente de seleção no alvo da ivermectina (GluCl) em vetores da malária na África subsaariana.
+
+Osmium tetroxide fixation facilitates analysis of the phase-separation nature of bacterial cells.. Miller LA e colaboradores, Microbiol Spectr, 2026. A fixação com tetróxido de ósmio permite analisar a natureza de separação de fases de células bacterianas.
+
+Multiomics Reveal That ATP-Dependent Metabolic Rewiring Restores SAM but Uncouples It from Global Histone Methylation during Methionine Deprivation.. Herring JL e colaboradores, J Proteome Res, 2026. Multiômica mostra que o reajuste metabólico dependente de ATP restaura SAM mas o desacopla da metilação global de histonas, contrariando a ideia de acoplamento direto entre metionina e epigenética.
+
+Selenite Serves as a Versatile Proxy for Investigating Inorganic Phosphorus Homeostasis and Signaling in Plants.. Zhang Q e colaboradores, Adv Sci (Weinh), 2026. O selenito serve de proxy para estudar a homeostase de fósforo inorgânico em plantas.
+
+Vitellogenin orchestrates midgut-to-ovary viral infection and reveals restricted oocyte entry that impedes viral vertical transmission in a reovirus vector.. Li C e colaboradores, Pest Manag Sci, 2026. A vitelogenina orquestra a infecção viral do intestino ao ovário em cigarrinha, com entrada restrita no oócito.
+
+Hormonal Control of Aging in Insects: Linking Developmental Timing to Adult Aging.. Kang P e colaboradores, Curr Opin Insect Sci, 2026. Controle hormonal do envelhecimento em insetos ligando tempo de desenvolvimento à senescência adulta.
+
+Referências
+
+Referências dos trabalhos citados.
+
+Mayaro virus is virulent in sugar-starved Aedes aegypti reared under dehydrating conditions. WAHAAB A e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.30.777608.
+
+A multiscale developmental atlas of malaria parasite sporogony. Darif N e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.30.777484.
+
+Endocytosis and apoptosis involved in Bacillus thuringiensis Vip3Aa toxin killing mechanism in Helicoverpa armigera.. Liu L e colaboradores, Insect Biochem Mol Biol, 2026. DOI 10.1016/j.ibmb.2026.104725.
+
+Upd-like/JAK-STAT signaling promotes regeneration and tolerance to bacterial infection in the Aedes aegypti midgut.. Vieira PH e colaboradores, Proc Natl Acad Sci U S A, 2026. DOI 10.1073/pnas.2529895124.
+
+Iron deficiency reprograms red pulp macrophages via ferroportin-SYK signaling and BCAA catabolism to enhance erythrophagocytosis.. Mandal PK e colaboradores, Cell Rep, 2026. DOI 10.1016/j.celrep.2026.118509.
+
+A retrospective analysis of 400 publications reveals patterns of irreplicability across an entire life sciences research field.. Lemaitre J e colaboradores, Elife, 2026. DOI 10.7554/eLife.108403.
+
+Assessing the replicability of scientific claims in Drosophila immunity through an analysis of 400 publications.. Westlake H e colaboradores, Elife, 2026. DOI 10.7554/eLife.108404.
+
+Environmental and anthropogenic stressors in Biomphalaria: ecological, physiological, and immunometabolic responses and implications for Schistosoma mansoni transmission.. Cruz JDS e colaboradores, Acta Trop, 2026. DOI 10.1016/j.actatropica.2026.108471.
+
+Glycolytic reprogramming in rheumatoid arthritis: linking adaptive and trained immunity to pharmacological opportunities.. Zhang C e colaboradores, Front Pharmacol, 2026. DOI 10.3389/fphar.2026.2004699.
+
+Metabolic and epigenetic memory in acquired venous thrombotic susceptibility.. Kuang Y e colaboradores, Front Immunol, 2026. DOI 10.3389/fimmu.2026.2039936.
+
+Refeeding-induced autophagy termination requires AMPK and is uncoupled from TORC1 activity. Formica M e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.21.772879.
+
+Longitudinal assessment of cognitive and executive function following non-severe malaria in adults: evidence of persistent neurocognitive impairment.. Chalageri VH e colaboradores, Front Cell Infect Microbiol, 2026. DOI 10.3389/fcimb.2026.1954526.
+
+Dengue beyond endemic regions: surveillance challenges and priorities for public health action.. Yekanipour Z e colaboradores, Infect Dis (Lond), 2026. DOI 10.1080/23744235.2026.2774289.
+
+Accounting for the Asymptomatic Reservoir: Subnational Malaria Transmission Dynamics and Intervention Effectiveness in Cameroon Using an Age Stratified Model.. Nji AM e colaboradores, medRxiv, 2026. DOI 10.64898/2026.12.01.26369274.
+
+Leveraging Electronic Health Data to Map West Nile Neuroinvasive Disease Risk in Maryland and Washington DC.. Judson SD e colaboradores, medRxiv, 2026. DOI 10.64898/2026.12.09.26369998.
+
+Expansion of Aedes japonicus and Aedes koreicus (Diptera: Culicidae) in Italy (Emilia-Romagna, 2025).. Grisendi A e colaboradores, Curr Res Parasitol Vector Borne Dis, 2026. DOI 10.1016/j.crpvbd.2026.100463.
+
+No consistent signature of selection at the ivermectin target GluCl in malaria vectors across sub-Saharan Africa. Hamid-Adiamoh M e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.25.776749.
+
+Osmium tetroxide fixation facilitates analysis of the phase-separation nature of bacterial cells.. Miller LA e colaboradores, Microbiol Spectr, 2026. DOI 10.1128/spectrum.02845-26.
+
+Multiomics Reveal That ATP-Dependent Metabolic Rewiring Restores SAM but Uncouples It from Global Histone Methylation during Methionine Deprivation.. Herring JL e colaboradores, J Proteome Res, 2026. DOI 10.1021/acs.jproteome.6c00576.
+
+Selenite Serves as a Versatile Proxy for Investigating Inorganic Phosphorus Homeostasis and Signaling in Plants.. Zhang Q e colaboradores, Adv Sci (Weinh), 2026. DOI 10.1002/advs.79501.
+
+Vitellogenin orchestrates midgut-to-ovary viral infection and reveals restricted oocyte entry that impedes viral vertical transmission in a reovirus vector.. Li C e colaboradores, Pest Manag Sci, 2026. DOI 10.1002/ps.71623.
+
+Hormonal Control of Aging in Insects: Linking Developmental Timing to Adult Aging.. Kang P e colaboradores, Curr Opin Insect Sci, 2026. DOI 10.1016/j.cois.2026.101681.
+
