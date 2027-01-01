@@ -507,6 +507,8 @@ def is_untouched_noise_note(text: str) -> tuple[bool, str]:
         return False, ""
     if "bookmark_bancada: true" in text[:1000]:
         return False, ""
+    if re.search(r"^leitura:\s*integral", text[:2500], re.MULTILINE) or "## Por que está aqui" in text:
+        return False, ""
 
     m_prio = re.search(r'^prioridade_bancada:\s*"?([^"\n]+)"?', text[:1000], re.MULTILINE)
     prio = (m_prio.group(1).strip().lower() if m_prio else "")
@@ -534,6 +536,33 @@ def is_untouched_noise_note(text: str) -> tuple[bool, str]:
                 return False, prio
 
     return True, prio
+
+
+def _frontmatter_lines(text: str) -> list[str]:
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    return m.group(1).splitlines() if m else []
+
+
+def preserve_extra_frontmatter(old_content: str, new_content: str) -> str:
+    """Mantém as chaves de frontmatter que este script não gera (ex.: campos do acervo de artigos:
+    leitura, acesso, pdf, texto_integral, projetos, entrou_em). Sem isso, cada sync apagaria o que
+    outra ferramenta ou o próprio usuário acrescentou ao frontmatter."""
+    old_lines = _frontmatter_lines(old_content)
+    new_lines = _frontmatter_lines(new_content)
+    if not old_lines or not new_lines:
+        return new_content
+    new_keys = {l.split(":", 1)[0].strip() for l in new_lines if re.match(r"^[A-Za-z_]+:", l)}
+    extras: list[str] = []
+    keep = False
+    for line in old_lines:
+        if re.match(r"^[A-Za-z_]+:", line):
+            keep = line.split(":", 1)[0].strip() not in new_keys
+        if keep:
+            extras.append(line)
+    if not extras:
+        return new_content
+    head, rest = new_content.split("\n---\n", 1)
+    return head + "\n" + "\n".join(extras) + "\n---\n" + rest
 
 
 def git_auto_commit(vault_path: Path, msg: str):
@@ -679,6 +708,8 @@ def sync_obsidian(
             status_leitura=status_leitura,
             manual_section=manual_section,
         )
+        if old_content is not None:
+            new_content = preserve_extra_frontmatter(old_content, new_content)
 
         if old_content is None:
             novos += 1
