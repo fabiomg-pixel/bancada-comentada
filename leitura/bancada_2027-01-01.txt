@@ -1,0 +1,72 @@
+Bancada Comentada — 1 de janeiro de 2027
+
+1. Downregulation of lnc161 coordinates a dual ceRNA network to restrain lipid droplet catabolism and enhance antibacterial defense
+
+Downregulation of lnc161 coordinates a dual ceRNA network to restrain lipid droplet catabolism and enhance antibacterial defense. Liu X e colaboradores, PLoS pathogens, 2026.
+
+Racional. Gotas lipídicas deixaram de ser vistas só como reserva e passaram a plataforma imunometabólica na defesa inata, mas o que controla o acúmulo dessas gotas durante a infecção continua pouco definido. O consumo da gota por oxidação peroxissomal e por lipofagia são duas saídas catabólicas distintas, e não se sabia se a célula as freia de modo coordenado. A hipótese é que um único RNA longo não codificante opera as duas saídas ao mesmo tempo, por rede de RNA endógeno competidor, e que a retenção da gota resultante contribui para a defesa antibacteriana. O modelo escolhido foi o fígado de peixe infectado por bactéria.
+
+Método. Peixe-gato amarelo Pelteobagrus fulvidraco foi desafiado com Aeromonas veronii, e o lnc161 foi medido como gene responsivo à infecção. As duas ramificações da rede foram testadas por silenciamento isolado e combinado de ACOX1 e ATG14, com leitura de acúmulo lipídico hepático e de carga bacteriana. A contribuição da gota lipídica em si foi testada por farmacologia em dois sentidos: T863 para limitar o acúmulo e ácido oleico para induzi-lo. As duplas miRNA-alvo envolvidas foram miR-n001-3p sobre ACOX1 e miR-21-y sobre ATG14.
+
+Resultados. O desafio com A. veronii derrubou o lnc161, e essa queda reforçou a repressão de ACOX1 pelo miR-n001-3p e a de ATG14 pelo miR-21-y, freando a oxidação peroxissomal de ácidos graxos e a lipofagia. O silenciamento de qualquer uma das ramificações aumentou o acúmulo lipídico hepático e reduziu a carga bacteriana, e o duplo silenciamento de ACOX1 e ATG14 produziu o maior acúmulo e o fenótipo antibacteriano mais forte. O T863 atenuou de modo substancial o efeito antibacteriano do silenciamento de lnc161, e o ácido oleico reproduziu a redução de carga bacteriana. O abstract não traz os valores de unidades formadoras de colônia nem de conteúdo lipídico.
+
+Conexões no acervo. Immunometabolic basis of glutamine supplementation as a potential host-directed therapy for tuberculosis, Proc Natl Acad Sci U S A, 2026, que entrou no acervo em 25 de novembro de 2026. Em camundongos com TB, metabolômica dirigida e transcriptoma mostram que o controle agudo vem com ativação de mTORC1, glutaminólise, glicólise e metabolismo de arginina e serina; a infecção crônica reduz mTORC1, aumenta o catabolismo de BCAA e baixa a glutamina. Scs3/FIT2 coordinates lipid droplet morphogenesis and ER homeostasis by uncoupling local membrane budding from global phospholipid biosynthesis, The Journal of biological chemistry, 2026, que entrou no acervo em 23 de dezembro de 2026. Estudo voltado à caracterização mecanística e funcional abordada em «Scs3/FIT2 coordinates lipid droplet morphogenesis and ER homeostasis by uncoupling local membrane budding from global phospholipid biosynthesis.», no contexto de Repasto Sanguíneo HFHS & Metabolismo do Vetor.
+
+2. Microbiota composition tunes systemic immunity to blood-stage Plasmodium berghei malaria
+
+Microbiota composition tunes systemic immunity to blood-stage Plasmodium berghei malaria. Schmid M e colaboradores, Cell reports, 2026.
+
+Racional. A microbiota intestinal modula a imunidade sistêmica, e a variação de resposta entre colônias de camundongos infectados por Plasmodium é atribuída com frequência à microbiota sem que se saiba quais comunidades importam. Falta saber se a proteção depende da riqueza da comunidade ou de um conjunto definido de táxons, e por qual braço da resposta ela passa. A hipótese testada é que comunidades microbianas definidas sintonizam seletivamente a imunidade protetora contra a fase sanguínea, em vez de agirem só pelo volume de estímulo microbiano. O desenho gnotobiótico permite testar isso com a comunidade sob controle do experimentador.
+
+Método. Camundongos gnotobióticos colonizados com um consórcio definido de doze membros foram comparados a animais convencionalmente colonizados e a animais livres de germes, todos infectados por Plasmodium berghei na fase sanguínea. A leitura envolveu parasitemia, produção de citocinas inflamatórias, ativação de células mieloides e resposta humoral, com sequenciamento de repertório de anticorpos entre as abordagens declaradas pelos autores. O consórcio foi simplificado para subconjuntos menores, de modo a testar se a proteção se mantém com menos membros. O abstract não informa n por grupo, dose de inóculo nem o intervalo de acompanhamento da parasitemia.
+
+Resultados. Os animais com o consórcio definido de doze membros desenvolveram proteção superior à dos convencionalmente colonizados e montaram resposta de IgM reativa ao parasito mais pronunciada, associada a parasitemia reduzida. Consórcios simplificados mantiveram capacidade protetora, o que indica que o efeito não depende da comunidade inteira. A proteção dependente da microbiota veio acompanhada de alteração de citocinas inflamatórias, ativação mieloide e resposta humoral aumentada. O abstract não traz os valores de parasitemia, títulos de IgM nem número de animais. [A COMPLETAR — magnitudes e n, a extrair do texto completo]
+
+Conexões no acervo. Temporal and form-dependent dynamics of culturable midgut bacteria in Anopheles stephensi during Plasmodium berghei infection, Malaria journal, 2026, que entrou no acervo em 21 de dezembro de 2026. Em Anopheles stephensi alimentados em camundongos com P. mRNA delivery of Plasmodium vivax circumsporozoite protein fused to HBsAg virus-like particles elicits protective immunity in a malaria mouse model, NPJ vaccines, 2026, que entrou no acervo em 1 de dezembro de 2026. mRNA que codifica PvCSP fundida a HBsAg forma VLPs e protege camundongos contra esporozoítos P.
+
+História do grupo. O autor sênior é Ganal-Vonarburg SC, com 43 trabalhos indexados no PubMed sob esse nome, sem desambiguação de homônimos. Os anteriores mais recentes de 2026: Antigen-specific activation of gut immune cells drives autoimmune neuroinflammation, em Gut Microbes, 2026; Tritrichomonas musculus links choline and NLRP3 signaling to mucosal immunity and glucose intolerance in mice, em iScience, 2026; Peri-weaning, diet-induced activation of an IFNγ-mediated regulatory circuit promotes cDC1 maturation and CD8(+) T cell differentiation, em Nat Commun, 2026.
+
+Menções rápidas
+
+Menções rápidas. O que mais entrou hoje, em uma passada.
+
+Trained immunity as a biological substrate of pain priming and recurrence: from myeloid epigenetic memory to nociceptor re-sensitization. Wang Y e colaboradores, Frontiers in immunology, 2027. Revisão que propõe a imunidade treinada mieloide como substrato do priming da dor e da recorrência, com memória epigenética e re-sensibilização de nociceptores.
+
+PCB-77 Disrupts Epigenetic Regulation, Gut Homeostasis, and Neurotransmission in Honeybees. Sun C e colaboradores, Environmental pollution (Barking, Essex : 1987), 2027. PCB-77 em abelhas: sem mortalidade, mas m6A no intestino médio, 5mC no cérebro, alteração de genes sinápticos e olfativos e da microbiota.
+
+Behavioral and Neural Mechanisms of Essential Oil-Mediated Spatial Repellency in Anopheles Mosquitoes. Nguyen MN e colaboradores, bioRxiv (preprint), 2026. Vinte óleos essenciais testados em Anopheles gambiae em três ensaios comportamentais; imageamento de cálcio em neurônios receptores antenais separa repelentes espaciais dos não espaciais; monoterpenos voláteis predizem repelência.
+
+Municipality-level dengue activity and urgent non-dengue hospital admissions among residents of eight Brazilian states: A geographically held-out panel study. Su J e colaboradores, PloS one, 2026. Painéis município-mês em oito estados: picos de dengue não alteraram admissões urgentes não-dengue (IRR 0,98); desenho com conjunto de descoberta e estados retidos.
+
+Mapping 14 million dengue cases in Brazil (2014-2024): Geographical expansion and implications for national health surveillance. do Monte Alves M e colaboradores, PLOS global public health, 2026. 14,3 milhões de casos de dengue no Brasil (2014-2024): o número de municípios com óbito cresceu 19,6 por cento ao ano, com 2024 no pico.
+
+Inferring a novel insecticide resistance metric and exposure variability in mosquito bioassays across Africa. Denz A e colaboradores, PLoS computational biology, 2026. Modelo que incorpora ensaios de dose-intensidade para estimar heterogeneidade de resistência a piretroides em populações selvagens e a exposição em ensaios de cabana.
+
+Qinghao aqueous extract alleviates malaria-associated intestinal injury by reshaping gut microbiota, with Bacteroides acidifaciens supplementation potentiating this protective effect via TNFR1-NF-κB/MAPK and NLRP3 inflammasome inhibition. Zhou F e colaboradores, Journal of ethnopharmacology, 2026. Extrato de Artemisia annua reduz a lesão intestinal da malária em camundongos, remodelando a microbiota (Bacteroides acidifaciens) e inibindo NF-κB/NLRP3.
+
+Functional analysis of the UDP-glycosyltransferases involved in gossypol tolerance in the cotton pest Helicoverpa zea. Lee S e colaboradores, Insect biochemistry and molecular biology, 2027. Quatro UGTs induzidas por gossipol em Helicoverpa zea; RNAi e CRISPR de UGT41B1 reduzem o crescimento em dieta com gossipol.
+
+Referências
+
+Referências dos trabalhos citados.
+
+Downregulation of lnc161 coordinates a dual ceRNA network to restrain lipid droplet catabolism and enhance antibacterial defense. Liu X e colaboradores, PLoS pathogens, 2026. DOI 10.1371/journal.ppat.1014871.
+
+Microbiota composition tunes systemic immunity to blood-stage Plasmodium berghei malaria. Schmid M e colaboradores, Cell reports, 2026. DOI 10.1016/j.celrep.2026.118524.
+
+Trained immunity as a biological substrate of pain priming and recurrence: from myeloid epigenetic memory to nociceptor re-sensitization. Wang Y e colaboradores, Frontiers in immunology, 2027. DOI 10.3389/fimmu.2026.1944972.
+
+PCB-77 Disrupts Epigenetic Regulation, Gut Homeostasis, and Neurotransmission in Honeybees. Sun C e colaboradores, Environmental pollution (Barking, Essex : 1987), 2027. DOI 10.1016/j.envpol.2026.129855.
+
+Behavioral and Neural Mechanisms of Essential Oil-Mediated Spatial Repellency in Anopheles Mosquitoes. Nguyen MN e colaboradores, bioRxiv (preprint), 2026. DOI 10.64898/2026.12.29.777379.
+
+Municipality-level dengue activity and urgent non-dengue hospital admissions among residents of eight Brazilian states: A geographically held-out panel study. Su J e colaboradores, PloS one, 2026. DOI 10.1371/journal.pone.0357477.
+
+Mapping 14 million dengue cases in Brazil (2014-2024): Geographical expansion and implications for national health surveillance. do Monte Alves M e colaboradores, PLOS global public health, 2026. DOI 10.1371/journal.pgph.0007374.
+
+Inferring a novel insecticide resistance metric and exposure variability in mosquito bioassays across Africa. Denz A e colaboradores, PLoS computational biology, 2026. DOI 10.1371/journal.pcbi.1015048.
+
+Qinghao aqueous extract alleviates malaria-associated intestinal injury by reshaping gut microbiota, with Bacteroides acidifaciens supplementation potentiating this protective effect via TNFR1-NF-κB/MAPK and NLRP3 inflammasome inhibition. Zhou F e colaboradores, Journal of ethnopharmacology, 2026. DOI 10.1016/j.jep.2026.122787.
+
+Functional analysis of the UDP-glycosyltransferases involved in gossypol tolerance in the cotton pest Helicoverpa zea. Lee S e colaboradores, Insect biochemistry and molecular biology, 2027. DOI 10.1016/j.ibmb.2026.104726.
+
